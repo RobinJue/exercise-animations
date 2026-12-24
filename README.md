@@ -25,7 +25,7 @@ Seamless loops for apps, websites, videos and print, in light and dark.
 <!-- END hero -->
 
 <p align="center">
-<a href="#gallery">Gallery</a> · <a href="#whats-coming">What's coming</a> · <a href="#formats">Formats</a> · <a href="#exercises">Exercises</a> · <a href="#using-the-files">Using the files</a> · <a href="#licence">Licence</a> · <a href="#api-cost-of-the-exercise-library">API cost</a>
+<a href="#gallery">Gallery</a> · <a href="#roadmap">Roadmap</a> · <a href="#formats">Formats</a> · <a href="#exercises">Exercises</a> · <a href="#using-the-files">Using the files</a> · <a href="#licence">Licence</a> · <a href="#api-cost-of-the-exercise-library">API cost</a>
 </p>
 
 > [!NOTE]
@@ -34,14 +34,14 @@ Seamless loops for apps, websites, videos and print, in light and dark.
 
 ## At a glance
 
-| | Now (0.1) | Planned |
+| | Now · 0.1 | Planned |
 | --- | :---: | :---: |
 | **Exercises** | 5 | **1,324** |
 | **Figures** | one | **woman and man** |
-| **Look** | flat, green highlight | **anatomical**: shaded muscles, fibre lines |
+| **Look** | flat | **anatomical**: shaded muscles, fibre lines |
 | **Themes** | light and dark | light and dark |
 | **Colours** | 1 | **8** |
-| **Formats** | MP4, GIF, thumbnail, strip | the same four, **plus one layered WebP** |
+| **Formats** | MP4 · GIF · thumbnail · strip | the same four **+ layered WebP** |
 
 ## Gallery
 
@@ -59,57 +59,52 @@ Seamless loops for apps, websites, videos and print, in light and dark.
 </table>
 <!-- END gallery -->
 
-### Colour legend
+<sub><img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-177A44?style=flat-square" alt="#177A44"> primary muscles: they do most of the work · <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-7FC39B?style=flat-square" alt="#7FC39B"> secondary muscles: they assist or stabilise. These are the preview's colours; the new look highlights in orange.</sub>
 
-| | Meaning |
-| :---: | --- |
-| $\color{#177A44}\blacksquare$ | **Primary** muscles: they do most of the work |
-| $\color{#7FC39B}\blacksquare$ | **Secondary** muscles: they assist or stabilise |
+## Roadmap
 
-These are the preview's colours. The new look highlights in orange by default (see below).
+| | Step | What |
+| :---: | --- | --- |
+| 🚧 | **1 · The animations** | all 1,324 exercises, each as a **woman** and a **man**, in the new anatomical look, orange, light and dark, as MP4, GIF, thumbnail and strip |
+| ⏳ | **2 · Eight colours** | every exercise in the eight colours below |
+| ⏳ | **3 · Layered WebP** | one file per exercise and figure that an app can show in any colour |
 
-## What's coming
-
-The animations come first, then the colours and the layered format.
-
-### 1 · The animations
-
-All **1,324 exercises**, each drawn as a **woman** and a **man**, in the new anatomical look, highlighted in orange
-`#F07A1E`, in light and dark, as MP4, GIF, thumbnail and strip.
-
-### 2 · Eight colours
+### Eight colours
 
 Every colour is a pair: full strength for the primary muscles, half strength for the secondary ones. The figure and the
 background stay the same.
 
-| | Colour | Primary | | Secondary |
-| :---: | --- | --- | :---: | --- |
-| $\color{#F07A1E}\blacksquare$ | **Orange** (default) | `#F07A1E` | $\color{#F7BC8E}\blacksquare$ | `#F7BC8E` |
-| $\color{#E5484D}\blacksquare$ | Red | `#E5484D` | $\color{#F2A3A6}\blacksquare$ | `#F2A3A6` |
-| $\color{#EBC500}\blacksquare$ | Yellow | `#EBC500` | $\color{#F5E280}\blacksquare$ | `#F5E280` |
-| $\color{#30B36B}\blacksquare$ | Green | `#30B36B` | $\color{#97D9B5}\blacksquare$ | `#97D9B5` |
-| $\color{#14937A}\blacksquare$ | Teal | `#14937A` | $\color{#89C9BC}\blacksquare$ | `#89C9BC` |
-| $\color{#2F7BEA}\blacksquare$ | Blue | `#2F7BEA` | $\color{#97BDF4}\blacksquare$ | `#97BDF4` |
-| $\color{#8B5CF6}\blacksquare$ | Purple | `#8B5CF6` | $\color{#C5ADFA}\blacksquare$ | `#C5ADFA` |
-| $\color{#E64C9A}\blacksquare$ | Pink | `#E64C9A` | $\color{#F2A5CC}\blacksquare$ | `#F2A5CC` |
+| Colour | Primary | Secondary |
+| --- | --- | --- |
+| **Orange** (default) | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F07A1E?style=flat-square" alt="#F07A1E"> `#F07A1E` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F7BC8E?style=flat-square" alt="#F7BC8E"> `#F7BC8E` |
+| **Red** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-E5484D?style=flat-square" alt="#E5484D"> `#E5484D` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F2A3A6?style=flat-square" alt="#F2A3A6"> `#F2A3A6` |
+| **Yellow** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-EBC500?style=flat-square" alt="#EBC500"> `#EBC500` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F5E280?style=flat-square" alt="#F5E280"> `#F5E280` |
+| **Green** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-30B36B?style=flat-square" alt="#30B36B"> `#30B36B` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-97D9B5?style=flat-square" alt="#97D9B5"> `#97D9B5` |
+| **Teal** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-14937A?style=flat-square" alt="#14937A"> `#14937A` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-89C9BC?style=flat-square" alt="#89C9BC"> `#89C9BC` |
+| **Blue** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-2F7BEA?style=flat-square" alt="#2F7BEA"> `#2F7BEA` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-97BDF4?style=flat-square" alt="#97BDF4"> `#97BDF4` |
+| **Purple** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-8B5CF6?style=flat-square" alt="#8B5CF6"> `#8B5CF6` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-C5ADFA?style=flat-square" alt="#C5ADFA"> `#C5ADFA` |
+| **Pink** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-E64C9A?style=flat-square" alt="#E64C9A"> `#E64C9A` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F2A5CC?style=flat-square" alt="#F2A5CC"> `#F2A5CC` |
 
-### 3 · One layered file for apps
+### The layered WebP
 
-One animated WebP per exercise and figure that holds every colour and both themes. Its red, green and blue channels are
-not colours but layers: the body, the primary muscles and the secondary muscles, each with its shading; its
-transparency is the figure. An app turns it into the picture with a single colour matrix (Core Image on iOS,
-`ColorMatrix` on Android): grey body, any highlight colour, over a light or dark background.
+One animated WebP per exercise and figure holds every colour and both themes. Its red, green and blue channels are not
+colours but layers: the body, the primary muscles and the secondary muscles, each with its shading; its transparency is
+the figure. An app turns it into the picture with a single colour matrix (Core Image on iOS, `ColorMatrix` on Android):
+grey body, any highlight colour, over a light or dark background.
 
 ### In numbers
 
-| Per exercise and figure | Files |
-| --- | ---: |
-| 8 colours × light and dark × MP4, GIF, thumbnail, strip | 64 |
-| Layered WebP (every colour, both themes) | 1 |
-| **Together** | **65** |
+<table>
+<tr>
+<td align="center"><h3>1,324</h3><sub>exercises</sub></td>
+<td align="center"><h3>× 2</h3><sub>figures</sub></td>
+<td align="center"><h3>× 65</h3><sub>files each</sub></td>
+<td align="center"><h3>= 172,120</h3><sub>files, about 40 GB</sub></td>
+</tr>
+</table>
 
-The whole library: 1,324 exercises × 2 figures × 65 files = **172,120 files**, roughly 40 GB. That is more than a git
-repository should carry, so most of it will come as downloads on the releases page.
+65 files per exercise and figure: 8 colours × light and dark × MP4, GIF, thumbnail and strip (64), plus the layered WebP
+(1). That is more than a git repository should carry, so most of it will come as downloads on the releases page.
 
 ## Formats
 
@@ -127,123 +122,44 @@ Every exercise comes in a `light` and a `dark` theme. Today's files:
 ## Exercises
 
 <!-- BEGIN exercises -->
-<a id="squat-barbell"></a>
-
-### Barbell Squat
-
-<sub>`squat-barbell` · version 0.0 · 2026-12-24</sub>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark-strip.png"><img src="exercises/squat-barbell/light-strip.png" alt="Barbell Squat: start, halfway, end" width="100%"></picture>
+<sub>Primary muscles in bold, secondary below. The animation follows your light or dark theme.</sub>
 
 <table>
+<tr><th></th><th align="left">Exercise</th><th align="left">Muscles</th><th align="left">Equipment</th><th align="left">Files</th></tr>
 <tr>
-<td width="280"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif"><img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="260"></picture></td>
-<td>
-
-**Primary:** Quads<br>
-**Secondary:** Glutes, Hamstrings, Core<br>
-**Equipment:** Barbell<br>
-**Movement:** Squat
-
-[MP4 light](exercises/squat-barbell/light.mp4) · [MP4 dark](exercises/squat-barbell/dark.mp4) · [GIF light](exercises/squat-barbell/light.gif) · [GIF dark](exercises/squat-barbell/dark.gif)<br>[exercise.json](exercises/squat-barbell/exercise.json)
-
-</td>
+<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif"><img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="88"></picture></td>
+<td><a id="squat-barbell"></a><b>Barbell Squat</b><br><sub><code>squat-barbell</code> · v0.0 · Squat</sub></td>
+<td><b>Quads</b><br><sub>Glutes, Hamstrings, Core</sub></td>
+<td>Barbell</td>
+<td><sub>light: <a href="exercises/squat-barbell/light.mp4">MP4</a> · <a href="exercises/squat-barbell/light.gif">GIF</a> · <a href="exercises/squat-barbell/light-strip.png">strip</a><br>dark: <a href="exercises/squat-barbell/dark.mp4">MP4</a> · <a href="exercises/squat-barbell/dark.gif">GIF</a> · <a href="exercises/squat-barbell/dark-strip.png">strip</a><br><a href="exercises/squat-barbell/exercise.json">exercise.json</a></sub></td>
 </tr>
-</table>
-
-<a id="bench-press-barbell"></a>
-
-### Barbell Bench Press
-
-<sub>`bench-press-barbell` · version 0.0 · 2026-12-24</sub>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark-strip.png"><img src="exercises/bench-press-barbell/light-strip.png" alt="Barbell Bench Press: start, halfway, end" width="100%"></picture>
-
-<table>
 <tr>
-<td width="280"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark.gif"><img src="exercises/bench-press-barbell/light.gif" alt="Barbell Bench Press" width="260"></picture></td>
-<td>
-
-**Primary:** Chest<br>
-**Secondary:** Triceps, Shoulders<br>
-**Equipment:** Barbell, Flat bench<br>
-**Movement:** Horizontal push
-
-[MP4 light](exercises/bench-press-barbell/light.mp4) · [MP4 dark](exercises/bench-press-barbell/dark.mp4) · [GIF light](exercises/bench-press-barbell/light.gif) · [GIF dark](exercises/bench-press-barbell/dark.gif)<br>[exercise.json](exercises/bench-press-barbell/exercise.json)
-
-</td>
+<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark.gif"><img src="exercises/bench-press-barbell/light.gif" alt="Barbell Bench Press" width="88"></picture></td>
+<td><a id="bench-press-barbell"></a><b>Barbell Bench Press</b><br><sub><code>bench-press-barbell</code> · v0.0 · Horizontal push</sub></td>
+<td><b>Chest</b><br><sub>Triceps, Shoulders</sub></td>
+<td>Barbell, Flat bench</td>
+<td><sub>light: <a href="exercises/bench-press-barbell/light.mp4">MP4</a> · <a href="exercises/bench-press-barbell/light.gif">GIF</a> · <a href="exercises/bench-press-barbell/light-strip.png">strip</a><br>dark: <a href="exercises/bench-press-barbell/dark.mp4">MP4</a> · <a href="exercises/bench-press-barbell/dark.gif">GIF</a> · <a href="exercises/bench-press-barbell/dark-strip.png">strip</a><br><a href="exercises/bench-press-barbell/exercise.json">exercise.json</a></sub></td>
 </tr>
-</table>
-
-<a id="pull-up"></a>
-
-### Pull-Up
-
-<sub>`pull-up` · version 0.0 · 2026-12-24</sub>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark-strip.png"><img src="exercises/pull-up/light-strip.png" alt="Pull-Up: start, halfway, end" width="100%"></picture>
-
-<table>
 <tr>
-<td width="280"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark.gif"><img src="exercises/pull-up/light.gif" alt="Pull-Up" width="260"></picture></td>
-<td>
-
-**Primary:** Lats<br>
-**Secondary:** Biceps, Forearms<br>
-**Equipment:** Pull-up bar<br>
-**Movement:** Vertical pull
-
-[MP4 light](exercises/pull-up/light.mp4) · [MP4 dark](exercises/pull-up/dark.mp4) · [GIF light](exercises/pull-up/light.gif) · [GIF dark](exercises/pull-up/dark.gif)<br>[exercise.json](exercises/pull-up/exercise.json)
-
-</td>
+<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark.gif"><img src="exercises/pull-up/light.gif" alt="Pull-Up" width="88"></picture></td>
+<td><a id="pull-up"></a><b>Pull-Up</b><br><sub><code>pull-up</code> · v0.0 · Vertical pull</sub></td>
+<td><b>Lats</b><br><sub>Biceps, Forearms</sub></td>
+<td>Pull-up bar</td>
+<td><sub>light: <a href="exercises/pull-up/light.mp4">MP4</a> · <a href="exercises/pull-up/light.gif">GIF</a> · <a href="exercises/pull-up/light-strip.png">strip</a><br>dark: <a href="exercises/pull-up/dark.mp4">MP4</a> · <a href="exercises/pull-up/dark.gif">GIF</a> · <a href="exercises/pull-up/dark-strip.png">strip</a><br><a href="exercises/pull-up/exercise.json">exercise.json</a></sub></td>
 </tr>
-</table>
-
-<a id="deadlift"></a>
-
-### Deadlift
-
-<sub>`deadlift` · version 0.0 · 2026-12-24</sub>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark-strip.png"><img src="exercises/deadlift/light-strip.png" alt="Deadlift: start, halfway, end" width="100%"></picture>
-
-<table>
 <tr>
-<td width="280"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark.gif"><img src="exercises/deadlift/light.gif" alt="Deadlift" width="260"></picture></td>
-<td>
-
-**Primary:** Hamstrings, Glutes<br>
-**Secondary:** Lower back, Quads, Forearms<br>
-**Equipment:** Barbell<br>
-**Movement:** Hip hinge
-
-[MP4 light](exercises/deadlift/light.mp4) · [MP4 dark](exercises/deadlift/dark.mp4) · [GIF light](exercises/deadlift/light.gif) · [GIF dark](exercises/deadlift/dark.gif)<br>[exercise.json](exercises/deadlift/exercise.json)
-
-</td>
+<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark.gif"><img src="exercises/deadlift/light.gif" alt="Deadlift" width="88"></picture></td>
+<td><a id="deadlift"></a><b>Deadlift</b><br><sub><code>deadlift</code> · v0.0 · Hip hinge</sub></td>
+<td><b>Hamstrings, Glutes</b><br><sub>Lower back, Quads, Forearms</sub></td>
+<td>Barbell</td>
+<td><sub>light: <a href="exercises/deadlift/light.mp4">MP4</a> · <a href="exercises/deadlift/light.gif">GIF</a> · <a href="exercises/deadlift/light-strip.png">strip</a><br>dark: <a href="exercises/deadlift/dark.mp4">MP4</a> · <a href="exercises/deadlift/dark.gif">GIF</a> · <a href="exercises/deadlift/dark-strip.png">strip</a><br><a href="exercises/deadlift/exercise.json">exercise.json</a></sub></td>
 </tr>
-</table>
-
-<a id="curl-dumbbell"></a>
-
-### Dumbbell Curl
-
-<sub>`curl-dumbbell` · version 0.0 · 2026-12-24</sub>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark-strip.png"><img src="exercises/curl-dumbbell/light-strip.png" alt="Dumbbell Curl: start, halfway, end" width="100%"></picture>
-
-<table>
 <tr>
-<td width="280"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark.gif"><img src="exercises/curl-dumbbell/light.gif" alt="Dumbbell Curl" width="260"></picture></td>
-<td>
-
-**Primary:** Biceps<br>
-**Secondary:** Forearms<br>
-**Equipment:** Dumbbells<br>
-**Movement:** Arm curl
-
-[MP4 light](exercises/curl-dumbbell/light.mp4) · [MP4 dark](exercises/curl-dumbbell/dark.mp4) · [GIF light](exercises/curl-dumbbell/light.gif) · [GIF dark](exercises/curl-dumbbell/dark.gif)<br>[exercise.json](exercises/curl-dumbbell/exercise.json)
-
-</td>
+<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark.gif"><img src="exercises/curl-dumbbell/light.gif" alt="Dumbbell Curl" width="88"></picture></td>
+<td><a id="curl-dumbbell"></a><b>Dumbbell Curl</b><br><sub><code>curl-dumbbell</code> · v0.0 · Arm curl</sub></td>
+<td><b>Biceps</b><br><sub>Forearms</sub></td>
+<td>Dumbbells</td>
+<td><sub>light: <a href="exercises/curl-dumbbell/light.mp4">MP4</a> · <a href="exercises/curl-dumbbell/light.gif">GIF</a> · <a href="exercises/curl-dumbbell/light-strip.png">strip</a><br>dark: <a href="exercises/curl-dumbbell/dark.mp4">MP4</a> · <a href="exercises/curl-dumbbell/dark.gif">GIF</a> · <a href="exercises/curl-dumbbell/dark-strip.png">strip</a><br><a href="exercises/curl-dumbbell/exercise.json">exercise.json</a></sub></td>
 </tr>
 </table>
 <!-- END exercises -->
@@ -316,6 +232,8 @@ There is no payment link yet: to buy it, contact me via my
 poses, figure or look, is priced per project. Ask via my [GitHub profile](https://github.com/RobinJue).
 
 The details, and the draft of the commercial licence, are in [LICENSING.md](LICENSING.md).
+
+<p align="center"><sub>© 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0</sub></p>
 
 ---
 
