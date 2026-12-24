@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 224" width="880" height="224" role="img" aria-label="Eight colours, each a primary and a secondary shade: Orange, Red, Yellow, Green, Teal, Blue, Purple, Pink">
+<title>Eight colours, each a primary and a secondary shade: Orange, Red, Yellow, Green, Teal, Blue, Purple, Pink</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.i{fill:#F0F6FC}.m{fill:#9198A1}.b{font-weight:800}.s{font-weight:600}
+@keyframes hop{0%,16%,100%{transform:translateY(0)}6%{transform:translateY(-16px)}}
+.h{animation:hop 8s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="880" height="224" rx="20" fill="#161B22"/>
+<g class="h" style="animation-delay:0s"><rect x="24" y="40" width="90" height="124" rx="45" fill="#F7BC8E"/><path d="M24 122V85a45 45 0 0 1 90 0V122Z" fill="#F07A1E"/></g><text class="i s" x="69" y="200" font-size="20" text-anchor="middle">Orange</text>
+<g class="h" style="animation-delay:1s"><rect x="130" y="40" width="90" height="124" rx="45" fill="#F2A3A6"/><path d="M130 122V85a45 45 0 0 1 90 0V122Z" fill="#E5484D"/></g><text class="i s" x="175" y="200" font-size="20" text-anchor="middle">Red</text>
+<g class="h" style="animation-delay:2s"><rect x="236" y="40" width="90" height="124" rx="45" fill="#F5E280"/><path d="M236 122V85a45 45 0 0 1 90 0V122Z" fill="#EBC500"/></g><text class="i s" x="281" y="200" font-size="20" text-anchor="middle">Yellow</text>
+<g class="h" style="animation-delay:3s"><rect x="342" y="40" width="90" height="124" rx="45" fill="#97D9B5"/><path d="M342 122V85a45 45 0 0 1 90 0V122Z" fill="#30B36B"/></g><text class="i s" x="387" y="200" font-size="20" text-anchor="middle">Green</text>
+<g class="h" style="animation-delay:4s"><rect x="448" y="40" width="90" height="124" rx="45" fill="#89C9BC"/><path d="M448 122V85a45 45 0 0 1 90 0V122Z" fill="#14937A"/></g><text class="i s" x="493" y="200" font-size="20" text-anchor="middle">Teal</text>
+<g class="h" style="animation-delay:5s"><rect x="554" y="40" width="90" height="124" rx="45" fill="#97BDF4"/><path d="M554 122V85a45 45 0 0 1 90 0V122Z" fill="#2F7BEA"/></g><text class="i s" x="599" y="200" font-size="20" text-anchor="middle">Blue</text>
+<g class="h" style="animation-delay:6s"><rect x="660" y="40" width="90" height="124" rx="45" fill="#C5ADFA"/><path d="M660 122V85a45 45 0 0 1 90 0V122Z" fill="#8B5CF6"/></g><text class="i s" x="705" y="200" font-size="20" text-anchor="middle">Purple</text>
+<g class="h" style="animation-delay:7s"><rect x="766" y="40" width="90" height="124" rx="45" fill="#F2A5CC"/><path d="M766 122V85a45 45 0 0 1 90 0V122Z" fill="#E64C9A"/></g><text class="i s" x="811" y="200" font-size="20" text-anchor="middle">Pink</text>
+</svg>

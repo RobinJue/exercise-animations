@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" width="880" height="270" role="img" aria-label="Exercise Animations: see which muscles do the work">
+<title>Exercise Animations: see which muscles do the work</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.i{fill:#1F2328}.m{fill:#59636E}.b{font-weight:800}.s{font-weight:600}
+@keyframes p{0%,9%{fill:#F07A1E}12.5%,21.5%{fill:#E5484D}25%,34%{fill:#EBC500}37.5%,46.5%{fill:#30B36B}50%,59%{fill:#14937A}62.5%,71.5%{fill:#2F7BEA}75%,84%{fill:#8B5CF6}87.5%,96.5%{fill:#E64C9A}100%{fill:#F07A1E}}
+@keyframes q{0%,9%{fill:#F7BC8E}12.5%,21.5%{fill:#F2A3A6}25%,34%{fill:#F5E280}37.5%,46.5%{fill:#97D9B5}50%,59%{fill:#89C9BC}62.5%,71.5%{fill:#97BDF4}75%,84%{fill:#C5ADFA}87.5%,96.5%{fill:#F2A5CC}100%{fill:#F7BC8E}}
+@keyframes o{0%,9%{stroke:#F07A1E}12.5%,21.5%{stroke:#E5484D}25%,34%{stroke:#EBC500}37.5%,46.5%{stroke:#30B36B}50%,59%{stroke:#14937A}62.5%,71.5%{stroke:#2F7BEA}75%,84%{stroke:#8B5CF6}87.5%,96.5%{stroke:#E64C9A}100%{stroke:#F07A1E}}
+.p{fill:#F07A1E;animation:p 16s infinite}.q{fill:#F7BC8E;animation:q 16s infinite}
+.o{stroke:#F07A1E;animation:o 16s infinite}
+@keyframes lift{0%,8%,100%{transform:translateY(0)}45%,58%{transform:translateY(-66px)}}
+@keyframes flex{0%,8%,100%{transform:scale(1.12,.7)}45%,58%{transform:scale(.88,1.28)}}
+@keyframes glow{0%,8%,100%{opacity:.12}45%,58%{opacity:.34}}
+.lift{animation:lift 4s cubic-bezier(.45,0,.35,1) infinite}
+.flex{transform-origin:690px 214px;animation:flex 4s cubic-bezier(.45,0,.35,1) infinite}
+.glow{opacity:.2;animation:glow 4s ease-in-out infinite,p 16s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="880" height="270" rx="20" fill="#FFF7F0"/>
+<text class="i b" x="44" y="106" font-size="64" letter-spacing="-1.5">Exercise</text>
+<text class="i b" x="44" y="172" font-size="64" letter-spacing="-1.5">Animations</text>
+<rect class="p" x="46" y="190" width="120" height="9" rx="4.5"/><rect class="q" x="172" y="190" width="52" height="9" rx="4.5"/>
+<text class="m s" x="46" y="232" font-size="23">See which muscles do the work.</text>
+<circle class="glow" cx="690" cy="140" r="118"/>
+<g class="flex"><path class="p" d="M588 214 Q690 154 792 214 Q690 274 588 214Z"/><path d="M598 214 Q690 180 782 214" fill="none" stroke="#FFF7F0" stroke-width="2.5" opacity=".75"/><path d="M598 214 Q690 202 782 214" fill="none" stroke="#FFF7F0" stroke-width="2.5" opacity=".75"/><path d="M598 214 Q690 226 782 214" fill="none" stroke="#FFF7F0" stroke-width="2.5" opacity=".75"/><path d="M598 214 Q690 248 782 214" fill="none" stroke="#FFF7F0" stroke-width="2.5" opacity=".75"/></g>
+<g class="lift"><rect x="526" y="135" width="328" height="10" rx="5" fill="#3A414A"/><rect class="q" x="548" y="108" width="20" height="64" rx="7"/><rect class="p" x="572" y="90" width="20" height="100" rx="7"/><rect class="p" x="788" y="90" width="20" height="100" rx="7"/><rect class="q" x="812" y="108" width="20" height="64" rx="7"/></g>
+</svg>

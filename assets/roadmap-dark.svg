@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="Roadmap. 1, in progress: all 1,324 animations, woman and man, new anatomical look; 5 preview exercises online. 2, later: eight colours. 3, later: a layered WebP.">
+<title>Roadmap. 1, in progress: all 1,324 animations, woman and man, new anatomical look; 5 preview exercises online. 2, later: eight colours. 3, later: a layered WebP.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.i{fill:#F0F6FC}.m{fill:#9198A1}.b{font-weight:800}.s{font-weight:600}
+@keyframes run{from{transform:translateX(-90px)}to{transform:translateX(236px)}}
+.run{animation:run 2.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}.blink{animation:blink 1.6s ease-in-out infinite}
+@keyframes pop{0%,20%,100%{opacity:.45}8%{opacity:1}}.d{opacity:.45;animation:pop 4s infinite}
+@keyframes float{50%{transform:translateY(-7px)}}.f{animation:float 3s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="880" height="260" rx="20" fill="#161B22"/>
+<rect x="16" y="16" width="272" height="228" rx="16" fill="#0D1117" stroke="#F07A1E" stroke-width="2"/><circle class="blink" cx="42" cy="46" r="7" fill="#F07A1E"/><text class="m b" x="58" y="52" font-size="15" letter-spacing="1.5">IN PROGRESS</text><text class="i b" x="34" y="96" font-size="27">1 · The animations</text><text class="m s" x="34" y="126" font-size="18">all 1,324 · woman and man</text>
+<rect x="304" y="16" width="272" height="228" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/><circle class="" cx="330" cy="46" r="7" fill="#9198A1"/><text class="m b" x="346" y="52" font-size="15" letter-spacing="1.5">LATER</text><text class="i b" x="322" y="96" font-size="27">2 · Eight colours</text><text class="m s" x="322" y="126" font-size="18">for every exercise</text>
+<rect x="592" y="16" width="272" height="228" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/><circle class="" cx="618" cy="46" r="7" fill="#9198A1"/><text class="m b" x="634" y="52" font-size="15" letter-spacing="1.5">LATER</text><text class="i b" x="610" y="96" font-size="27">3 · Layered WebP</text><text class="m s" x="610" y="126" font-size="18">one file, any colour</text>
+<clipPath id="bar"><rect x="34" y="160" width="236" height="14" rx="7"/></clipPath><rect x="34" y="160" width="236" height="14" rx="7" fill="#30363D"/><g clip-path="url(#bar)"><rect class="run" x="34" y="160" width="90" height="14" rx="7" fill="#F07A1E"/></g><text class="m" x="34" y="204" font-size="17">new anatomical look</text><text class="m" x="34" y="228" font-size="17">5 preview exercises online</text>
+<circle class="d" style="animation-delay:0.0s" cx="336" cy="168" r="17" fill="#F07A1E"/>
+<circle class="d" style="animation-delay:0.5s" cx="392" cy="168" r="17" fill="#E5484D"/>
+<circle class="d" style="animation-delay:1.0s" cx="448" cy="168" r="17" fill="#EBC500"/>
+<circle class="d" style="animation-delay:1.5s" cx="504" cy="168" r="17" fill="#30B36B"/>
+<circle class="d" style="animation-delay:2.0s" cx="336" cy="214" r="17" fill="#14937A"/>
+<circle class="d" style="animation-delay:2.5s" cx="392" cy="214" r="17" fill="#2F7BEA"/>
+<circle class="d" style="animation-delay:3.0s" cx="448" cy="214" r="17" fill="#8B5CF6"/>
+<circle class="d" style="animation-delay:3.5s" cx="504" cy="214" r="17" fill="#E64C9A"/>
+<path class="f" style="animation-delay:0.7s" d="M728 204l60-22 60 22-60 22Z" fill="#F7BC8E" opacity=".92"/>
+<path class="f" style="animation-delay:0.35s" d="M728 178l60-22 60 22-60 22Z" fill="#F07A1E" opacity=".92"/>
+<path class="f" style="animation-delay:0.0s" d="M728 152l60-22 60 22-60 22Z" fill="#C9D1D9" opacity=".92"/>
+</svg>

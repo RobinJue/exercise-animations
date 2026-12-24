@@ -1,9 +1,7 @@
-<h1 align="center">Exercise Animations</h1>
-
-<p align="center">
-<b>Animated strength exercises that show which muscles do the work.</b><br>
-Seamless loops for apps, websites, videos and print, in light and dark.
-</p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+<img src="assets/banner-light.svg" alt="Exercise Animations: see which muscles do the work" width="100%">
+</picture>
 
 <!-- BEGIN version -->
 <p align="center">
@@ -18,36 +16,21 @@ Seamless loops for apps, websites, videos and print, in light and dark.
 
 <!-- BEGIN hero -->
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif"><img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="260"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark.gif"><img src="exercises/bench-press-barbell/light.gif" alt="Barbell Bench Press" width="260"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark.gif"><img src="exercises/pull-up/light.gif" alt="Pull-Up" width="260"></picture>
+<a href="#squat-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif"><img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="19%"></picture></a>
+<a href="#bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark.gif"><img src="exercises/bench-press-barbell/light.gif" alt="Barbell Bench Press" width="19%"></picture></a>
+<a href="#pull-up"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark.gif"><img src="exercises/pull-up/light.gif" alt="Pull-Up" width="19%"></picture></a>
+<a href="#deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark.gif"><img src="exercises/deadlift/light.gif" alt="Deadlift" width="19%"></picture></a>
+<a href="#curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark.gif"><img src="exercises/curl-dumbbell/light.gif" alt="Dumbbell Curl" width="19%"></picture></a>
 </p>
 <!-- END hero -->
 
 <p align="center">
-<a href="#gallery">Gallery</a> · <a href="#roadmap">Roadmap</a> · <a href="#formats">Formats</a> · <a href="#exercises">Exercises</a> · <a href="#using-the-files">Using the files</a> · <a href="#licence">Licence</a> · <a href="#api-cost-of-the-exercise-library">API cost</a>
+<a href="#gallery">Gallery</a> · <a href="#roadmap">Roadmap</a> · <a href="#colours">Colours</a> · <a href="#formats">Formats</a> · <a href="#exercises">Exercises</a> · <a href="#licence">Licence</a> · <a href="#api-cost-of-the-exercise-library">API cost</a>
 </p>
-
-> [!NOTE]
-> **Preview.** Five exercises in a first, flat look. A new anatomical look is being drawn now. With it, every exercise
-> is redone and the library grows to all 1,324 exercises.
-
-## At a glance
-
-| | Now · 0.1 | Planned |
-| --- | :---: | :---: |
-| **Exercises** | 5 | **1,324** |
-| **Figures** | one | **woman and man** |
-| **Look** | flat | **anatomical**: shaded muscles, fibre lines |
-| **Themes** | light and dark | light and dark |
-| **Colours** | 1 | **8** |
-| **Formats** | MP4 · GIF · thumbnail · strip | the same four **+ layered WebP** |
 
 ## Gallery
 
 <!-- BEGIN gallery -->
-**5 exercises** so far.
-
 <table>
 <tr>
 <td align="center" width="20%"><a href="#squat-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark-thumb.png"><img src="exercises/squat-barbell/light-thumb.png" alt="Barbell Squat" width="132"></picture><br><sub><b>Barbell Squat</b></sub></a></td>
@@ -59,64 +42,76 @@ Seamless loops for apps, websites, videos and print, in light and dark.
 </table>
 <!-- END gallery -->
 
-<sub><img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-177A44?style=flat-square" alt="#177A44"> primary muscles: they do most of the work · <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-7FC39B?style=flat-square" alt="#7FC39B"> secondary muscles: they assist or stabilise. These are the preview's colours; the new look highlights in orange.</sub>
+<p align="center"><sub><b>Preview look:</b> <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-177A44?style=flat-square" alt=""> primary muscles · <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-7FC39B?style=flat-square" alt=""> secondary muscles. The new look highlights in orange.</sub></p>
 
 ## Roadmap
 
-| | Step | What |
-| :---: | --- | --- |
-| 🚧 | **1 · The animations** | all 1,324 exercises, each as a **woman** and a **man**, in the new anatomical look, orange, light and dark, as MP4, GIF, thumbnail and strip |
-| ⏳ | **2 · Eight colours** | every exercise in the eight colours below |
-| ⏳ | **3 · Layered WebP** | one file per exercise and figure that an app can show in any colour |
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
+<img src="assets/roadmap-light.svg" alt="Roadmap: 1, in progress, all 1,324 animations, woman and man, in a new anatomical look; 2, later, eight colours; 3, later, a layered WebP" width="100%">
+</picture>
 
-### Eight colours
+<p align="center"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
+<img src="assets/numbers-light.svg" alt="1,324 exercises × 2 figures × 65 files = 172,120 files, about 40 GB" width="100%">
+</picture></p>
 
-Every colour is a pair: full strength for the primary muscles, half strength for the secondary ones. The figure and the
-background stay the same.
+<details>
+<summary>What the numbers mean for downloads</summary>
 
-| Colour | Primary | Secondary |
-| --- | --- | --- |
-| **Orange** (default) | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F07A1E?style=flat-square" alt="#F07A1E"> `#F07A1E` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F7BC8E?style=flat-square" alt="#F7BC8E"> `#F7BC8E` |
-| **Red** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-E5484D?style=flat-square" alt="#E5484D"> `#E5484D` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F2A3A6?style=flat-square" alt="#F2A3A6"> `#F2A3A6` |
-| **Yellow** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-EBC500?style=flat-square" alt="#EBC500"> `#EBC500` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F5E280?style=flat-square" alt="#F5E280"> `#F5E280` |
-| **Green** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-30B36B?style=flat-square" alt="#30B36B"> `#30B36B` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-97D9B5?style=flat-square" alt="#97D9B5"> `#97D9B5` |
-| **Teal** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-14937A?style=flat-square" alt="#14937A"> `#14937A` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-89C9BC?style=flat-square" alt="#89C9BC"> `#89C9BC` |
-| **Blue** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-2F7BEA?style=flat-square" alt="#2F7BEA"> `#2F7BEA` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-97BDF4?style=flat-square" alt="#97BDF4"> `#97BDF4` |
-| **Purple** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-8B5CF6?style=flat-square" alt="#8B5CF6"> `#8B5CF6` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-C5ADFA?style=flat-square" alt="#C5ADFA"> `#C5ADFA` |
-| **Pink** | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-E64C9A?style=flat-square" alt="#E64C9A"> `#E64C9A` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83%E2%80%83-F2A5CC?style=flat-square" alt="#F2A5CC"> `#F2A5CC` |
+65 files per exercise and figure are more than a git repository should carry, so most of them will come as downloads on
+the releases page.
 
-### The layered WebP
+</details>
 
-One animated WebP per exercise and figure holds every colour and both themes. Its red, green and blue channels are not
-colours but layers: the body, the primary muscles and the secondary muscles, each with its shading; its transparency is
+<details>
+<summary>The layered WebP: one file, any colour</summary>
+
+One animated WebP per exercise and figure holds every colour and both themes. Its red, green and blue channels are
+layers, not colours: the body, the primary muscles and the secondary muscles, each with its shading; its transparency is
 the figure. An app turns it into the picture with a single colour matrix (Core Image on iOS, `ColorMatrix` on Android):
 grey body, any highlight colour, over a light or dark background.
 
-### In numbers
+</details>
 
-<table>
-<tr>
-<td align="center"><h3>1,324</h3><sub>exercises</sub></td>
-<td align="center"><h3>× 2</h3><sub>figures</sub></td>
-<td align="center"><h3>× 65</h3><sub>files each</sub></td>
-<td align="center"><h3>= 172,120</h3><sub>files, about 40 GB</sub></td>
-</tr>
-</table>
+## Colours
 
-65 files per exercise and figure: 8 colours × light and dark × MP4, GIF, thumbnail and strip (64), plus the layered WebP
-(1). That is more than a git repository should carry, so most of it will come as downloads on the releases page.
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/colours-dark.svg">
+<img src="assets/colours-light.svg" alt="Eight colours: orange (default), red, yellow, green, teal, blue, purple and pink" width="100%">
+</picture>
+
+<details>
+<summary>Hex codes: primary at full strength, secondary at half</summary>
+
+| Colour | Primary | Secondary |
+| --- | --- | --- |
+| Orange (default) | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F07A1E?style=flat-square" alt=""> `#F07A1E` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F7BC8E?style=flat-square" alt=""> `#F7BC8E` |
+| Red | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-E5484D?style=flat-square" alt=""> `#E5484D` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F2A3A6?style=flat-square" alt=""> `#F2A3A6` |
+| Yellow | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-EBC500?style=flat-square" alt=""> `#EBC500` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F5E280?style=flat-square" alt=""> `#F5E280` |
+| Green | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-30B36B?style=flat-square" alt=""> `#30B36B` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-97D9B5?style=flat-square" alt=""> `#97D9B5` |
+| Teal | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-14937A?style=flat-square" alt=""> `#14937A` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-89C9BC?style=flat-square" alt=""> `#89C9BC` |
+| Blue | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-2F7BEA?style=flat-square" alt=""> `#2F7BEA` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-97BDF4?style=flat-square" alt=""> `#97BDF4` |
+| Purple | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-8B5CF6?style=flat-square" alt=""> `#8B5CF6` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-C5ADFA?style=flat-square" alt=""> `#C5ADFA` |
+| Pink | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-E64C9A?style=flat-square" alt=""> `#E64C9A` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F2A5CC?style=flat-square" alt=""> `#F2A5CC` |
+
+The figure and the background stay the same in every colour.
+
+</details>
 
 ## Formats
 
-Every exercise comes in a `light` and a `dark` theme. Today's files:
-
 <!-- BEGIN formats -->
-| File | What it is | Pixels | Motion | Size per file |
-| --- | --- | --- | --- | --- |
-| `<theme>.mp4` | Looping video | 720 × 720 | 24 fps, 4 s loop | 110–204 kB |
-| `<theme>.gif` | Animated GIF | 360 × 360 | 24 fps, 4 s loop | 265–846 kB |
-| `<theme>-thumb.png` | Thumbnail for list rows, heavier lines | 132 × 132 | still | 7–12 kB |
-| `<theme>-strip.png` | Start, halfway and end in one picture | 2160 × 720 | still | 144–260 kB |
+<table>
+<tr>
+<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>720 × 720</b><br>24 fps · 4 s loop<br>110–204 kB<br><code>&lt;theme&gt;.mp4</code></sub></td>
+<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 4 s loop<br>265–846 kB<br><code>&lt;theme&gt;.gif</code></sub></td>
+<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>7–12 kB<br><code>&lt;theme&gt;-thumb.png</code></sub></td>
+<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>2160 × 720</b><br>still<br>144–260 kB<br><code>&lt;theme&gt;-strip.png</code></sub></td>
+</tr>
+</table>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark-strip.png"><img src="exercises/squat-barbell/light-strip.png" alt="Barbell Squat: start, halfway, end" width="100%"></picture></p>
 <!-- END formats -->
 
 ## Exercises
@@ -164,7 +159,8 @@ Every exercise comes in a `light` and a `dark` theme. Today's files:
 </table>
 <!-- END exercises -->
 
-## Using the files
+<details>
+<summary>Using the files: folders, direct links, light and dark on the web</summary>
 
 ```text
 index.json                      the whole catalogue with versions
@@ -186,7 +182,7 @@ https://raw.githubusercontent.com/RobinJue/exercise-animations/v0.1/exercises/sq
 ```
 <!-- END links -->
 
-On a web page, follow the visitor's theme like this:
+On a web page, follow the visitor's theme:
 
 ```html
 <picture>
@@ -199,7 +195,10 @@ On a web page, follow the visitor's theme like this:
 <video src="exercises/squat-barbell/light.mp4" autoplay loop muted playsinline></video>
 ```
 
-## Versions
+</details>
+
+<details>
+<summary>Versions: how the library and each exercise are numbered</summary>
 
 - The **library** has a version `MAJOR.MINOR`. MAJOR goes up when all exercises are redone (a new look), MINOR when
   single exercises change.
@@ -208,30 +207,39 @@ On a web page, follow the visitor's theme like this:
 - Every library version is a git tag (`v0.1`, …) with a release. Older files are reachable there. Versions starting
   with `0.` are previews.
 
+</details>
+
 ## Licence
 
-| You use them … | What you may do | Credit | Price |
-| --- | --- | --- | --- |
-| **privately or otherwise non-commercially** | anything | not needed | free |
-| **commercially, with credit** | use, change and share, under [CC BY 4.0](LICENSE) | required | free |
-| **commercially, without credit** | use in your own products | not needed | **20 € once** |
-| **customised** (your colours, poses, figure or look) | full access to the renders and the files they are made from | by agreement | **custom pricing** |
-
-**The credit line.** Copy it as it is, and where the medium allows it, link to this repository and to the
-[licence](https://creativecommons.org/licenses/by/4.0/). If you changed a picture, say so.
+<table>
+<tr>
+<td align="center" width="25%"><h3>Free</h3><b>Non-commercial</b><br><sub>anything<br>no credit needed</sub></td>
+<td align="center" width="25%"><h3>Free</h3><b>Commercial, with credit</b><br><sub>use, change, share<br><a href="LICENSE">CC BY 4.0</a></sub></td>
+<td align="center" width="25%"><h3>20 € once</h3><b>Commercial, no credit</b><br><sub>in your own products</sub></td>
+<td align="center" width="25%"><h3>Custom pricing</h3><b>Customisation</b><br><sub>full access to the renders<br>and source files</sub></td>
+</tr>
+</table>
 
 ```text
 © 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0
 ```
 
+<details>
+<summary>How to credit, how to buy, what each case covers (<a href="LICENSING.md">LICENSING.md</a>)</summary>
+
+**Credit.** Copy the line above as it is, and where the medium allows it, link to this repository and to the
+[licence](https://creativecommons.org/licenses/by/4.0/). If you changed a picture, say so.
+
 **Without credit.** One payment of 20 € covers every exercise in this repository, including the ones added later.
-There is no payment link yet: to buy it, contact me via my
+There is no payment link yet: to buy it, contact me via my [GitHub profile](https://github.com/RobinJue).
+
+**Customisation.** Full access to the renders and the files they are made from, to make the exercises in your own
+colours, poses, figure or look, is priced per project, by agreement. Ask via my
 [GitHub profile](https://github.com/RobinJue).
 
-**Customisation.** Full access to the renders and everything behind them, to make the exercises in your own colours,
-poses, figure or look, is priced per project. Ask via my [GitHub profile](https://github.com/RobinJue).
-
 The details, and the draft of the commercial licence, are in [LICENSING.md](LICENSING.md).
+
+</details>
 
 <p align="center"><sub>© 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0</sub></p>
 
@@ -240,20 +248,32 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 <!-- api-costs:start -->
 ## API cost of the exercise library
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/api-costs-dark.svg">
+<img src="assets/api-costs-light.svg" alt="Spent so far $117.47, still to come an estimated $3,752" width="100%">
+</picture>
+
+<details>
+<summary>How this is counted and estimated</summary>
+
 What the AI agent work behind this project (the drawing pipeline, this library and the muscle database) costs at Claude API list prices (read 2026-12-24 from the pricing page), counted from the token usage in the agents' transcripts. Plan promotions such as the current 2x usage allowance, and any other discount, are left out: these are the prices the same work has on the API. Not counted: the main sessions that hand out the work (they run many topics at once).
 
-**Spent so far: $97.58** across 14 agents and workflow runs.
+**Spent so far: $117.47** across 21 agents and workflow runs.
 
 **Still to come, estimated: $3,752** (range $3,175 to $4,618) for 1,324 animations, one Sonnet 5.6 builder and one Opus 5.6 checker each: about $1.21 + $0.97 per exercise, plus 10% / 30% / 60% for rework. These are assumptions until the first wave gives a measured cost per exercise. Colours and formats are made from the same render and add no API cost.
 
-### By model
+</details>
+
+<details>
+<summary>By model, with token counts and prices</summary>
 
 | Model | Requests | Input | Cache writes | Cache reads | Output | USD input | USD cache writes | USD cache reads | USD output | USD total | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Fable 5.2 | 129 | 288 | 1.48M | 31.58M | 0.52M | 0.00 | 14.76 | 6.32 | 20.92 | **42.00** | 43% |
-| Sonnet 5.6 | 708 | 1,486 | 4.61M | 165.43M | 1.06M | 0.00 | 11.52 | 16.54 | 10.64 | **38.71** | 40% |
-| Opus 5.6 | 53 | 132 | 0.80M | 12.24M | 0.12M | 0.00 | 3.99 | 2.45 | 2.33 | **8.77** | 9% |
-| Haiku 5.5 (prompt > 100k) | 275 | 550 | 3.46M | 32.81M | 1.48M | 0.00 | 2.16 | 1.64 | 3.70 | **7.50** | 8% |
+| Sonnet 5.6 | 942 | 1,976 | 6.80M | 218.97M | 1.36M | 0.00 | 17.01 | 21.90 | 13.61 | **52.52** | 45% |
+| Fable 5.2 | 129 | 288 | 1.48M | 31.58M | 0.52M | 0.00 | 14.76 | 6.32 | 20.92 | **42.00** | 36% |
+| Opus 5.6 | 67 | 166 | 1.30M | 16.09M | 0.16M | 0.00 | 6.48 | 3.22 | 3.25 | **12.95** | 11% |
+| Haiku 5.5 (prompt > 100k) | 275 | 550 | 3.46M | 32.81M | 1.48M | 0.00 | 2.16 | 1.64 | 3.70 | **7.50** | 6% |
+| Opus 5.5 | 25 | 52 | 0.19M | 3.53M | 12,636 | 0.00 | 0.95 | 0.71 | 0.25 | **1.90** | 2% |
 | Haiku 5.5 | 68 | 136 | 4.55M | 1.98M | 23,040 | 0.00 | 0.57 | 0.02 | 0.01 | **0.60** | 1% |
 
 Prices per million tokens (input / 5 min cache write / 1 h cache write / cache read / output):
@@ -261,34 +281,49 @@ Prices per million tokens (input / 5 min cache write / 1 h cache write / cache r
 - Fable 5.2: $8 / $10 / $16 / $0.2 / $40
 - Haiku 5.5: $0.1 / $0.125 / $0.2 / $0.01 / $0.5
 - Haiku 5.5 (prompt > 100k): $0.5 / $0.625 / $1 / $0.05 / $2.5
+- Opus 5.5: $4 / $5 / $8 / $0.2 / $20
 - Opus 5.6: $4 / $5 / $8 / $0.2 / $20
 - Sonnet 5.6: $2 / $2.5 / $4 / $0.1 / $10
 
 Most of an agent's input is its own conversation read back from the cache on every step, so cache reads and writes usually cost more than the output. Fable is the dearest model per token; the Haiku muscle rating of all exercises is the cheapest line.
 
-### By work item
+</details>
+
+<details>
+<summary>By work item</summary>
 
 | Group | Work | Models | Requests | Output tokens | USD |
 |---|---|---|---:|---:|---:|
+| muscle map | Muscle map: shoulder, serratus, neck | Opus 5.6 | 67 | 162,382 | 12.95 |
+| muscle map | Muscle map: back | Sonnet 5.6 | 180 | 224,515 | 8.92 |
+| muscle map | Muscle map: buttock, thigh back | Sonnet 5.6 | 153 | 253,546 | 8.43 |
+| muscle map | Muscle map: arm | Sonnet 5.6 | 155 | 173,926 | 7.72 |
+| muscle map | Muscle map: lower leg | Sonnet 5.6 | 104 | 139,270 | 6.87 |
+| muscle map | Muscle map: thigh front | Sonnet 5.6 | 108 | 180,855 | 6.45 |
 | figure | Fable: anatomical look for the crunch | Fable 5.2 | 129 | 523,002 | 42.00 |
 | figure | Exercise figure probe, black-and-white | Sonnet 5.6 | 92 | 120,351 | 4.58 |
 | figure | Build exercise figure animation probe | Sonnet 5.6 | 15 | 63,403 | 1.31 |
 | figure | Exercise figure animation probe | Sonnet 5.6 | 17 | 51,474 | 1.28 |
 | figure | Check reference image provenance | Sonnet 5.6 | 3 | 3,812 | 0.27 |
-| muscle map | Muscle map: shoulder, serratus, neck | Opus 5.6 | 53 | 116,560 | 8.77 |
-| muscle map | Muscle map: back | Sonnet 5.6 | 140 | 163,922 | 6.58 |
-| muscle map | Muscle map: buttock, thigh back | Sonnet 5.6 | 107 | 168,981 | 5.68 |
-| muscle map | Muscle map: lower leg | Sonnet 5.6 | 91 | 128,933 | 5.54 |
-| muscle map | Muscle map: arm | Sonnet 5.6 | 105 | 124,079 | 5.30 |
-| muscle map | Muscle map: thigh front | Sonnet 5.6 | 83 | 144,935 | 4.89 |
 | muscle database | Haiku: 1,331 exercises x 55 muscles, draft + verify | Haiku 5.5 | 343 | 1,502,484 | 8.10 |
 | muscle database | Muscle database into the app (iOS + Android) | Sonnet 5.6 | 33 | 51,789 | 2.03 |
+| muscle maps | Muscle map: shoulder, serratus, neck, Opus (resumed) | Opus 5.5 | 25 | 12,636 | 1.90 |
+| muscle maps | Muscle map: lower leg (resumed) | Sonnet 5.6 | 12 | 12,924 | 0.67 |
+| muscle maps | Muscle map: arm (resumed after the usage stop) | Sonnet 5.6 | 12 | 8,358 | 0.65 |
+| muscle maps | Muscle map: back (resumed) | Sonnet 5.6 | 11 | 7,789 | 0.54 |
+| muscle maps | Muscle map: thigh front (resumed) | Sonnet 5.6 | 9 | 4,909 | 0.49 |
+| muscle maps | Muscle map: buttock, thigh back (resumed) | Sonnet 5.6 | 8 | 3,008 | 0.44 |
 | library repo | Build the exercise library repo | Sonnet 5.6 | 22 | 42,588 | 1.26 |
+| library | Library README redesign | Sonnet 5.6 | 8 | 18,568 | 0.62 |
 
 | Group | USD |
 |---|---:|
+| muscle map | 51.34 |
 | figure | 49.44 |
-| muscle map | 36.76 |
 | muscle database | 10.13 |
+| muscle maps | 4.69 |
 | library repo | 1.26 |
+| library | 0.62 |
+
+</details>
 <!-- api-costs:end -->
