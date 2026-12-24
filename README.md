@@ -250,7 +250,7 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/api-costs-dark.svg">
-<img src="assets/api-costs-light.svg" alt="Spent so far $117.47, still to come an estimated $3,752" width="100%">
+<img src="assets/api-costs-light.svg" alt="Spent so far $121.36, still to come an estimated $3,752" width="100%">
 </picture>
 
 <details>
@@ -258,7 +258,7 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 
 What the AI agent work behind this project (the drawing pipeline, this library and the muscle database) costs at Claude API list prices (read 2026-12-24 from the pricing page), counted from the token usage in the agents' transcripts. Plan promotions such as the current 2x usage allowance, and any other discount, are left out: these are the prices the same work has on the API. Not counted: the main sessions that hand out the work (they run many topics at once).
 
-**Spent so far: $117.47** across 21 agents and workflow runs.
+**Spent so far: $121.36** across 22 agents and workflow runs.
 
 **Still to come, estimated: $3,752** (range $3,175 to $4,618) for 1,324 animations, one Sonnet 5.6 builder and one Opus 5.6 checker each: about $1.21 + $0.97 per exercise, plus 10% / 30% / 60% for rework. These are assumptions until the first wave gives a measured cost per exercise. Colours and formats are made from the same render and add no API cost.
 
@@ -269,12 +269,12 @@ What the AI agent work behind this project (the drawing pipeline, this library a
 
 | Model | Requests | Input | Cache writes | Cache reads | Output | USD input | USD cache writes | USD cache reads | USD output | USD total | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Sonnet 5.6 | 942 | 1,976 | 6.80M | 218.97M | 1.36M | 0.00 | 17.01 | 21.90 | 13.61 | **52.52** | 45% |
-| Fable 5.2 | 129 | 288 | 1.48M | 31.58M | 0.52M | 0.00 | 14.76 | 6.32 | 20.92 | **42.00** | 36% |
+| Sonnet 5.6 | 953 | 1,998 | 6.83M | 220.81M | 1.37M | 0.00 | 17.08 | 22.08 | 13.68 | **52.85** | 44% |
+| Fable 5.2 | 144 | 318 | 1.72M | 33.89M | 0.53M | 0.00 | 17.21 | 6.78 | 21.17 | **45.16** | 37% |
 | Opus 5.6 | 67 | 166 | 1.30M | 16.09M | 0.16M | 0.00 | 6.48 | 3.22 | 3.25 | **12.95** | 11% |
 | Haiku 5.5 (prompt > 100k) | 275 | 550 | 3.46M | 32.81M | 1.48M | 0.00 | 2.16 | 1.64 | 3.70 | **7.50** | 6% |
-| Opus 5.5 | 25 | 52 | 0.19M | 3.53M | 12,636 | 0.00 | 0.95 | 0.71 | 0.25 | **1.90** | 2% |
-| Haiku 5.5 | 68 | 136 | 4.55M | 1.98M | 23,040 | 0.00 | 0.57 | 0.02 | 0.01 | **0.60** | 1% |
+| Opus 5.5 | 29 | 60 | 0.20M | 4.30M | 21,860 | 0.00 | 1.01 | 0.86 | 0.44 | **2.31** | 2% |
+| Haiku 5.5 | 68 | 136 | 4.55M | 1.98M | 23,040 | 0.00 | 0.57 | 0.02 | 0.01 | **0.60** | 0% |
 
 Prices per million tokens (input / 5 min cache write / 1 h cache write / cache read / output):
 
@@ -294,12 +294,18 @@ Most of an agent's input is its own conversation read back from the cache on eve
 
 | Group | Work | Models | Requests | Output tokens | USD |
 |---|---|---|---:|---:|---:|
-| muscle map | Muscle map: shoulder, serratus, neck | Opus 5.6 | 67 | 162,382 | 12.95 |
-| muscle map | Muscle map: back | Sonnet 5.6 | 180 | 224,515 | 8.92 |
-| muscle map | Muscle map: buttock, thigh back | Sonnet 5.6 | 153 | 253,546 | 8.43 |
-| muscle map | Muscle map: arm | Sonnet 5.6 | 155 | 173,926 | 7.72 |
-| muscle map | Muscle map: lower leg | Sonnet 5.6 | 104 | 139,270 | 6.87 |
-| muscle map | Muscle map: thigh front | Sonnet 5.6 | 108 | 180,855 | 6.45 |
+| muscle maps | Muscle map: shoulder, serratus, neck | Opus 5.6 | 67 | 162,382 | 12.95 |
+| muscle maps | Muscle map: back | Sonnet 5.6 | 180 | 224,515 | 8.92 |
+| muscle maps | Muscle map: buttock, thigh back | Sonnet 5.6 | 153 | 253,546 | 8.43 |
+| muscle maps | Muscle map: arm | Sonnet 5.6 | 155 | 173,926 | 7.72 |
+| muscle maps | Muscle map: lower leg | Sonnet 5.6 | 104 | 139,270 | 6.87 |
+| muscle maps | Muscle map: thigh front | Sonnet 5.6 | 108 | 180,855 | 6.45 |
+| muscle maps | Muscle map: shoulder, serratus, neck, Opus (resumed) | Opus 5.5 | 29 | 21,860 | 2.31 |
+| muscle maps | Muscle map: arm (resumed after the usage stop) | Sonnet 5.6 | 14 | 9,810 | 0.72 |
+| muscle maps | Muscle map: lower leg (resumed) | Sonnet 5.6 | 13 | 13,243 | 0.71 |
+| muscle maps | Muscle map: thigh front (resumed) | Sonnet 5.6 | 14 | 7,809 | 0.62 |
+| muscle maps | Muscle map: back (resumed) | Sonnet 5.6 | 11 | 7,789 | 0.54 |
+| muscle maps | Muscle map: buttock, thigh back (resumed) | Sonnet 5.6 | 9 | 3,866 | 0.47 |
 | figure | Fable: anatomical look for the crunch | Fable 5.2 | 129 | 523,002 | 42.00 |
 | figure | Exercise figure probe, black-and-white | Sonnet 5.6 | 92 | 120,351 | 4.58 |
 | figure | Build exercise figure animation probe | Sonnet 5.6 | 15 | 63,403 | 1.31 |
@@ -307,23 +313,17 @@ Most of an agent's input is its own conversation read back from the cache on eve
 | figure | Check reference image provenance | Sonnet 5.6 | 3 | 3,812 | 0.27 |
 | muscle database | Haiku: 1,331 exercises x 55 muscles, draft + verify | Haiku 5.5 | 343 | 1,502,484 | 8.10 |
 | muscle database | Muscle database into the app (iOS + Android) | Sonnet 5.6 | 33 | 51,789 | 2.03 |
-| muscle maps | Muscle map: shoulder, serratus, neck, Opus (resumed) | Opus 5.5 | 25 | 12,636 | 1.90 |
-| muscle maps | Muscle map: lower leg (resumed) | Sonnet 5.6 | 12 | 12,924 | 0.67 |
-| muscle maps | Muscle map: arm (resumed after the usage stop) | Sonnet 5.6 | 12 | 8,358 | 0.65 |
-| muscle maps | Muscle map: back (resumed) | Sonnet 5.6 | 11 | 7,789 | 0.54 |
-| muscle maps | Muscle map: thigh front (resumed) | Sonnet 5.6 | 9 | 4,909 | 0.49 |
-| muscle maps | Muscle map: buttock, thigh back (resumed) | Sonnet 5.6 | 8 | 3,008 | 0.44 |
-| library repo | Build the exercise library repo | Sonnet 5.6 | 22 | 42,588 | 1.26 |
-| library | Library README redesign | Sonnet 5.6 | 8 | 18,568 | 0.62 |
+| look | Fable max: anatomy look on the crunch (resumed after the usage stop) | Fable 5.2 | 15 | 6,233 | 3.16 |
+| library | Build the exercise library repo | Sonnet 5.6 | 22 | 42,588 | 1.26 |
+| library | Library README redesign | Sonnet 5.6 | 10 | 20,321 | 0.67 |
 
 | Group | USD |
 |---|---:|
-| muscle map | 51.34 |
+| muscle maps | 56.70 |
 | figure | 49.44 |
 | muscle database | 10.13 |
-| muscle maps | 4.69 |
-| library repo | 1.26 |
-| library | 0.62 |
+| look | 3.16 |
+| library | 1.93 |
 
 </details>
 <!-- api-costs:end -->
