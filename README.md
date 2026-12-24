@@ -299,6 +299,7 @@ On a web page, follow the visitor's theme like this:
 | **privately or otherwise non-commercially** | anything | not needed | free |
 | **commercially, with credit** | use, change and share, under [CC BY 4.0](LICENSE) | required | free |
 | **commercially, without credit** | use in your own products | not needed | **20 € once** |
+| **customised** (your colours, poses, figure or look) | full access to the renders and the files they are made from | by agreement | **custom pricing** |
 
 **The credit line.** Copy it as it is, and where the medium allows it, link to this repository and to the
 [licence](https://creativecommons.org/licenses/by/4.0/). If you changed a picture, say so.
@@ -310,6 +311,9 @@ On a web page, follow the visitor's theme like this:
 **Without credit.** One payment of 20 € covers every exercise in this repository, including the ones added later.
 There is no payment link yet: to buy it, contact me via my
 [GitHub profile](https://github.com/RobinJue).
+
+**Customisation.** Full access to the renders and everything behind them, to make the exercises in your own colours,
+poses, figure or look, is priced per project. Ask via my [GitHub profile](https://github.com/RobinJue).
 
 The details, and the draft of the commercial licence, are in [LICENSING.md](LICENSING.md).
 

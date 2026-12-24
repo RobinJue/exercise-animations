@@ -13,6 +13,7 @@ pictures, videos and data files in this repository.
 | Personal and other non-commercial | anything | not needed | free |
 | Commercial | CC BY 4.0 | required | free |
 | Commercial | commercial licence (draft below) | not needed | 20 € once |
+| Customisation: full access to the renders and the files they are made from | individual agreement | by agreement | custom pricing |
 
 Credit line:
 
@@ -55,4 +56,5 @@ affected.
 
 ## How to buy
 
-There is no payment link yet. Contact me via my [GitHub profile](https://github.com/RobinJue) and name the licensee.
+There is no payment link yet. Contact me via my [GitHub profile](https://github.com/RobinJue) and name the licensee; for
+customisation, say what you want to change.
