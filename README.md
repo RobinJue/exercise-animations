@@ -127,39 +127,39 @@ Every exercise comes in a `light` and a `dark` theme. Today's files:
 <table>
 <tr><th></th><th align="left">Exercise</th><th align="left">Muscles</th><th align="left">Equipment</th><th align="left">Files</th></tr>
 <tr>
-<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif"><img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="88"></picture></td>
-<td><a id="squat-barbell"></a><b>Barbell Squat</b><br><sub><code>squat-barbell</code> · v0.0 · Squat</sub></td>
+<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif"><img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="128"></picture></td>
+<td><a id="squat-barbell"></a><b>Barbell Squat</b><br><sub>v0.0 · Squat</sub></td>
 <td><b>Quads</b><br><sub>Glutes, Hamstrings, Core</sub></td>
 <td>Barbell</td>
-<td><sub>light: <a href="exercises/squat-barbell/light.mp4">MP4</a> · <a href="exercises/squat-barbell/light.gif">GIF</a> · <a href="exercises/squat-barbell/light-strip.png">strip</a><br>dark: <a href="exercises/squat-barbell/dark.mp4">MP4</a> · <a href="exercises/squat-barbell/dark.gif">GIF</a> · <a href="exercises/squat-barbell/dark-strip.png">strip</a><br><a href="exercises/squat-barbell/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>light</b> <a href="exercises/squat-barbell/light.mp4">MP4</a> · <a href="exercises/squat-barbell/light.gif">GIF</a> · <a href="exercises/squat-barbell/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/squat-barbell/dark.mp4">MP4</a> · <a href="exercises/squat-barbell/dark.gif">GIF</a> · <a href="exercises/squat-barbell/dark-strip.png">strip</a><br><a href="exercises/squat-barbell/exercise.json">exercise.json</a></sub></td>
 </tr>
 <tr>
-<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark.gif"><img src="exercises/bench-press-barbell/light.gif" alt="Barbell Bench Press" width="88"></picture></td>
-<td><a id="bench-press-barbell"></a><b>Barbell Bench Press</b><br><sub><code>bench-press-barbell</code> · v0.0 · Horizontal push</sub></td>
+<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark.gif"><img src="exercises/bench-press-barbell/light.gif" alt="Barbell Bench Press" width="128"></picture></td>
+<td><a id="bench-press-barbell"></a><b>Barbell Bench Press</b><br><sub>v0.0 · Horizontal push</sub></td>
 <td><b>Chest</b><br><sub>Triceps, Shoulders</sub></td>
 <td>Barbell, Flat bench</td>
-<td><sub>light: <a href="exercises/bench-press-barbell/light.mp4">MP4</a> · <a href="exercises/bench-press-barbell/light.gif">GIF</a> · <a href="exercises/bench-press-barbell/light-strip.png">strip</a><br>dark: <a href="exercises/bench-press-barbell/dark.mp4">MP4</a> · <a href="exercises/bench-press-barbell/dark.gif">GIF</a> · <a href="exercises/bench-press-barbell/dark-strip.png">strip</a><br><a href="exercises/bench-press-barbell/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>light</b> <a href="exercises/bench-press-barbell/light.mp4">MP4</a> · <a href="exercises/bench-press-barbell/light.gif">GIF</a> · <a href="exercises/bench-press-barbell/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/bench-press-barbell/dark.mp4">MP4</a> · <a href="exercises/bench-press-barbell/dark.gif">GIF</a> · <a href="exercises/bench-press-barbell/dark-strip.png">strip</a><br><a href="exercises/bench-press-barbell/exercise.json">exercise.json</a></sub></td>
 </tr>
 <tr>
-<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark.gif"><img src="exercises/pull-up/light.gif" alt="Pull-Up" width="88"></picture></td>
-<td><a id="pull-up"></a><b>Pull-Up</b><br><sub><code>pull-up</code> · v0.0 · Vertical pull</sub></td>
+<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark.gif"><img src="exercises/pull-up/light.gif" alt="Pull-Up" width="128"></picture></td>
+<td><a id="pull-up"></a><b>Pull-Up</b><br><sub>v0.0 · Vertical pull</sub></td>
 <td><b>Lats</b><br><sub>Biceps, Forearms</sub></td>
 <td>Pull-up bar</td>
-<td><sub>light: <a href="exercises/pull-up/light.mp4">MP4</a> · <a href="exercises/pull-up/light.gif">GIF</a> · <a href="exercises/pull-up/light-strip.png">strip</a><br>dark: <a href="exercises/pull-up/dark.mp4">MP4</a> · <a href="exercises/pull-up/dark.gif">GIF</a> · <a href="exercises/pull-up/dark-strip.png">strip</a><br><a href="exercises/pull-up/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>light</b> <a href="exercises/pull-up/light.mp4">MP4</a> · <a href="exercises/pull-up/light.gif">GIF</a> · <a href="exercises/pull-up/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/pull-up/dark.mp4">MP4</a> · <a href="exercises/pull-up/dark.gif">GIF</a> · <a href="exercises/pull-up/dark-strip.png">strip</a><br><a href="exercises/pull-up/exercise.json">exercise.json</a></sub></td>
 </tr>
 <tr>
-<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark.gif"><img src="exercises/deadlift/light.gif" alt="Deadlift" width="88"></picture></td>
-<td><a id="deadlift"></a><b>Deadlift</b><br><sub><code>deadlift</code> · v0.0 · Hip hinge</sub></td>
+<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark.gif"><img src="exercises/deadlift/light.gif" alt="Deadlift" width="128"></picture></td>
+<td><a id="deadlift"></a><b>Deadlift</b><br><sub>v0.0 · Hip hinge</sub></td>
 <td><b>Hamstrings, Glutes</b><br><sub>Lower back, Quads, Forearms</sub></td>
 <td>Barbell</td>
-<td><sub>light: <a href="exercises/deadlift/light.mp4">MP4</a> · <a href="exercises/deadlift/light.gif">GIF</a> · <a href="exercises/deadlift/light-strip.png">strip</a><br>dark: <a href="exercises/deadlift/dark.mp4">MP4</a> · <a href="exercises/deadlift/dark.gif">GIF</a> · <a href="exercises/deadlift/dark-strip.png">strip</a><br><a href="exercises/deadlift/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>light</b> <a href="exercises/deadlift/light.mp4">MP4</a> · <a href="exercises/deadlift/light.gif">GIF</a> · <a href="exercises/deadlift/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/deadlift/dark.mp4">MP4</a> · <a href="exercises/deadlift/dark.gif">GIF</a> · <a href="exercises/deadlift/dark-strip.png">strip</a><br><a href="exercises/deadlift/exercise.json">exercise.json</a></sub></td>
 </tr>
 <tr>
-<td width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark.gif"><img src="exercises/curl-dumbbell/light.gif" alt="Dumbbell Curl" width="88"></picture></td>
-<td><a id="curl-dumbbell"></a><b>Dumbbell Curl</b><br><sub><code>curl-dumbbell</code> · v0.0 · Arm curl</sub></td>
+<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark.gif"><img src="exercises/curl-dumbbell/light.gif" alt="Dumbbell Curl" width="128"></picture></td>
+<td><a id="curl-dumbbell"></a><b>Dumbbell Curl</b><br><sub>v0.0 · Arm curl</sub></td>
 <td><b>Biceps</b><br><sub>Forearms</sub></td>
 <td>Dumbbells</td>
-<td><sub>light: <a href="exercises/curl-dumbbell/light.mp4">MP4</a> · <a href="exercises/curl-dumbbell/light.gif">GIF</a> · <a href="exercises/curl-dumbbell/light-strip.png">strip</a><br>dark: <a href="exercises/curl-dumbbell/dark.mp4">MP4</a> · <a href="exercises/curl-dumbbell/dark.gif">GIF</a> · <a href="exercises/curl-dumbbell/dark-strip.png">strip</a><br><a href="exercises/curl-dumbbell/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>light</b> <a href="exercises/curl-dumbbell/light.mp4">MP4</a> · <a href="exercises/curl-dumbbell/light.gif">GIF</a> · <a href="exercises/curl-dumbbell/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/curl-dumbbell/dark.mp4">MP4</a> · <a href="exercises/curl-dumbbell/dark.gif">GIF</a> · <a href="exercises/curl-dumbbell/dark-strip.png">strip</a><br><a href="exercises/curl-dumbbell/exercise.json">exercise.json</a></sub></td>
 </tr>
 </table>
 <!-- END exercises -->
