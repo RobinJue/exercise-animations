@@ -1,0 +1,130 @@
+{
+  "id": "curl-dumbbell",
+  "name": {
+    "en": "Dumbbell Curl",
+    "de": "Kurzhantel-Curl"
+  },
+  "version": "0.0",
+  "date": "2026-12-24",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "files": [
+    {
+      "file": "light.mp4",
+      "kind": "video",
+      "theme": "light",
+      "format": "mp4",
+      "bytes": 133464,
+      "width": 720,
+      "height": 720,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "light.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "bytes": 291351,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "light-thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "bytes": 8308,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "light-strip.png",
+      "kind": "strip",
+      "theme": "light",
+      "format": "png",
+      "bytes": 154811,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "dark.mp4",
+      "kind": "video",
+      "theme": "dark",
+      "format": "mp4",
+      "bytes": 111491,
+      "width": 720,
+      "height": 720,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "dark.gif",
+      "kind": "loop",
+      "theme": "dark",
+      "format": "gif",
+      "bytes": 265244,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "dark-thumb.png",
+      "kind": "thumbnail",
+      "theme": "dark",
+      "format": "png",
+      "bytes": 7204,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "dark-strip.png",
+      "kind": "strip",
+      "theme": "dark",
+      "format": "png",
+      "bytes": 144085,
+      "width": 2160,
+      "height": 720
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0",
+      "library": "0.1",
+      "date": "2026-12-24",
+      "note": "First preview: barbell squat, barbell bench press, pull-up, deadlift and dumbbell curl. The look is still being refined."
+    }
+  ]
+}

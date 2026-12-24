@@ -1,0 +1,135 @@
+{
+  "id": "pull-up",
+  "name": {
+    "en": "Pull-Up",
+    "de": "Klimmzug"
+  },
+  "version": "0.0",
+  "date": "2026-12-24",
+  "muscles": {
+    "primary": [
+      {
+        "id": "lats",
+        "en": "Lats",
+        "de": "Latissimus"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      },
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "pullup-bar",
+      "en": "Pull-up bar",
+      "de": "Klimmzugstange"
+    }
+  ],
+  "movementPattern": {
+    "en": "Vertical pull",
+    "de": "Vertikales Ziehen"
+  },
+  "files": [
+    {
+      "file": "light.mp4",
+      "kind": "video",
+      "theme": "light",
+      "format": "mp4",
+      "bytes": 142092,
+      "width": 720,
+      "height": 720,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "light.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "bytes": 578251,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "light-thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "bytes": 10774,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "light-strip.png",
+      "kind": "strip",
+      "theme": "light",
+      "format": "png",
+      "bytes": 215216,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "dark.mp4",
+      "kind": "video",
+      "theme": "dark",
+      "format": "mp4",
+      "bytes": 110214,
+      "width": 720,
+      "height": 720,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "dark.gif",
+      "kind": "loop",
+      "theme": "dark",
+      "format": "gif",
+      "bytes": 513725,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "dark-thumb.png",
+      "kind": "thumbnail",
+      "theme": "dark",
+      "format": "png",
+      "bytes": 9046,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "dark-strip.png",
+      "kind": "strip",
+      "theme": "dark",
+      "format": "png",
+      "bytes": 197364,
+      "width": 2160,
+      "height": 720
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0",
+      "library": "0.1",
+      "date": "2026-12-24",
+      "note": "First preview: barbell squat, barbell bench press, pull-up, deadlift and dumbbell curl. The look is still being refined."
+    }
+  ]
+}

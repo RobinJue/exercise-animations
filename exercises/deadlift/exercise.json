@@ -1,0 +1,145 @@
+{
+  "id": "deadlift",
+  "name": {
+    "en": "Deadlift",
+    "de": "Kreuzheben"
+  },
+  "version": "0.0",
+  "date": "2026-12-24",
+  "muscles": {
+    "primary": [
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      },
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "lower back",
+        "en": "Lower back",
+        "de": "Unterer Rücken"
+      },
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      },
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Hip hinge",
+    "de": "Hüftbeuge"
+  },
+  "files": [
+    {
+      "file": "light.mp4",
+      "kind": "video",
+      "theme": "light",
+      "format": "mp4",
+      "bytes": 171745,
+      "width": 720,
+      "height": 720,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "light.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "bytes": 654891,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "light-thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "bytes": 8746,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "light-strip.png",
+      "kind": "strip",
+      "theme": "light",
+      "format": "png",
+      "bytes": 200815,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "dark.mp4",
+      "kind": "video",
+      "theme": "dark",
+      "format": "mp4",
+      "bytes": 142461,
+      "width": 720,
+      "height": 720,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "dark.gif",
+      "kind": "loop",
+      "theme": "dark",
+      "format": "gif",
+      "bytes": 594190,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "dark-thumb.png",
+      "kind": "thumbnail",
+      "theme": "dark",
+      "format": "png",
+      "bytes": 7741,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "dark-strip.png",
+      "kind": "strip",
+      "theme": "dark",
+      "format": "png",
+      "bytes": 186236,
+      "width": 2160,
+      "height": 720
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0",
+      "library": "0.1",
+      "date": "2026-12-24",
+      "note": "First preview: barbell squat, barbell bench press, pull-up, deadlift and dumbbell curl. The look is still being refined."
+    }
+  ]
+}

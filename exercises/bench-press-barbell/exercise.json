@@ -1,0 +1,140 @@
+{
+  "id": "bench-press-barbell",
+  "name": {
+    "en": "Barbell Bench Press",
+    "de": "Bankdrücken (Langhantel)"
+  },
+  "version": "0.0",
+  "date": "2026-12-24",
+  "muscles": {
+    "primary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      },
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "files": [
+    {
+      "file": "light.mp4",
+      "kind": "video",
+      "theme": "light",
+      "format": "mp4",
+      "bytes": 197723,
+      "width": 720,
+      "height": 720,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "light.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "bytes": 693006,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "light-thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "bytes": 12239,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "light-strip.png",
+      "kind": "strip",
+      "theme": "light",
+      "format": "png",
+      "bytes": 249920,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "dark.mp4",
+      "kind": "video",
+      "theme": "dark",
+      "format": "mp4",
+      "bytes": 169052,
+      "width": 720,
+      "height": 720,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "dark.gif",
+      "kind": "loop",
+      "theme": "dark",
+      "format": "gif",
+      "bytes": 632991,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "dark-thumb.png",
+      "kind": "thumbnail",
+      "theme": "dark",
+      "format": "png",
+      "bytes": 10960,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "dark-strip.png",
+      "kind": "strip",
+      "theme": "dark",
+      "format": "png",
+      "bytes": 235422,
+      "width": 2160,
+      "height": 720
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0",
+      "library": "0.1",
+      "date": "2026-12-24",
+      "note": "First preview: barbell squat, barbell bench press, pull-up, deadlift and dumbbell curl. The look is still being refined."
+    }
+  ]
+}
