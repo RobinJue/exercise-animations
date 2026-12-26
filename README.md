@@ -250,17 +250,51 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/api-costs-dark.svg">
-<img src="assets/api-costs-light.svg" alt="Spent so far $141.82, still to come an estimated $3,752" width="100%">
+<img src="assets/api-costs-light.svg" alt="$2,251 of agent work at API list prices; $20.00 really paid for rented GPUs; still to come an estimated $9,413 at list prices" width="100%">
 </picture>
+
+**At API list prices: $2,250.68.** This is what the AI agent work behind the drawing pipeline, this library and the muscle database would cost if every request were billed at the Claude API's list prices. It ran on a subscription, so it is not money that was paid.
+
+**Money really paid: $20.00**, for rented cloud GPUs for rendering (RunPod credit).
+
+**Still to come, estimated: $9,413 at list prices** (range $2,697 to $21,162).
 
 <details>
 <summary>How this is counted and estimated</summary>
 
-What the AI agent work behind this project (the drawing pipeline, this library and the muscle database) costs at Claude API list prices (read 2026-12-24 from the pricing page), counted from the token usage in the agents' transcripts. Plan promotions such as the current 2x usage allowance, and any other discount, are left out: these are the prices the same work has on the API. Not counted: the main sessions that hand out the work (they run many topics at once).
+List prices per model were read 2026-12-24 from the pricing page and applied to the token usage in the agents' transcripts; every request is counted once and discounts are left out. The conversations of the agents that lead a group are counted. Not counted: the top-level conversations that also run unrelated work.
 
-**Spent so far: $141.82** across 23 agents and workflow runs.
+The estimate is for the 1,251 of 1,324 exercises that no animation recipe covers yet (64 recipes cover 73, aliases included). It uses three measured rates per recipe:
 
-**Still to come, estimated: $3,752** (range $3,175 to $4,618) for 1,324 animations, one Sonnet 5.6 builder and one Opus 5.6 checker each: about $1.21 + $0.97 per exercise, plus 10% / 30% / 60% for rework. These are assumptions until the first wave gives a measured cost per exercise. Colours and formats are made from the same render and add no API cost.
+| Case | Measured on | Per recipe | For the rest |
+|---|---|---:|---:|
+| Low | a batch of 40 recipes that needed nothing new: builders, blind checks and fixes, $86.23 | $2.16 | $2,697 |
+| Middle | all recipe work so far with its lead, $481.58 / 64 | $7.52 | $9,413 |
+| High | the same plus the equipment, pose and check work, $601.05 | $16.92 | $21,162 |
+
+The form research for all exercises is done and left out, as is the one-time work on the look, the figures and the muscle maps. It is an estimate, not a quote: only about one exercise in fourteen can be built without new library work, so the low case is a floor; library work is reused between exercises, so the high case is cautious. Rendering adds no API cost.
+
+</details>
+
+<details>
+<summary>By part of the project</summary>
+
+| Group | USD |
+|---|---:|
+| equipment | 601.05 |
+| exercises | 599.77 |
+| look | 520.35 |
+| female figure | 327.85 |
+| muscle maps | 75.06 |
+| figure | 49.44 |
+| render workers | 44.81 |
+| review | 14.40 |
+| muscle database | 10.13 |
+| upkeep | 3.47 |
+| library | 1.93 |
+| pipeline | 1.52 |
+| publish | 0.89 |
+| **Total** | **2,250.68** |
 
 </details>
 
@@ -269,12 +303,14 @@ What the AI agent work behind this project (the drawing pipeline, this library a
 
 | Model | Requests | Input | Cache writes | Cache reads | Output | USD input | USD cache writes | USD cache reads | USD output | USD total | Share |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Sonnet 5.6 | 1,045 | 2,190 | 7.30M | 238.73M | 1.50M | 0.00 | 18.25 | 23.87 | 15.00 | **57.13** | 40% |
-| Fable 5.2 | 207 | 454 | 2.08M | 50.68M | 0.62M | 0.00 | 20.83 | 10.14 | 24.98 | **55.95** | 39% |
-| Opus 5.6 | 67 | 166 | 1.30M | 16.09M | 0.16M | 0.00 | 6.48 | 3.22 | 3.25 | **12.95** | 9% |
-| Opus 5.5 | 90 | 188 | 0.34M | 21.55M | 84,052 | 0.00 | 1.71 | 4.31 | 1.68 | **7.70** | 5% |
-| Haiku 5.5 (prompt > 100k) | 275 | 550 | 3.46M | 32.81M | 1.48M | 0.00 | 2.16 | 1.64 | 3.70 | **7.50** | 5% |
-| Haiku 5.5 | 68 | 136 | 4.55M | 1.98M | 23,040 | 0.00 | 0.57 | 0.02 | 0.01 | **0.60** | 0% |
+| Sonnet 5.6 | 17,708 | 35,314 | 276.79M | 3,758.26M | 18.42M | 0.07 | 699.55 | 375.83 | 171.75 | **1,295.00** | 58% |
+| Fable 5.2 | 3,894 | 7,716 | 13.31M | 987.95M | 4.44M | 0.06 | 133.15 | 197.59 | 156.84 | **529.64** | 24% |
+| Opus 5.5 | 4,627 | 9,508 | 16.44M | 1,100.57M | 3.73M | 0.04 | 109.49 | 220.11 | 74.70 | **404.34** | 18% |
+| Opus 5.6 | 67 | 0 | 0 | 0 | 0.16M | 0.00 | 0.00 | 0.00 | 0.00 | **12.95** | 1% |
+| Haiku 5.5 (prompt > 100k) | 397 | 110 | 0.26M | 7.20M | 1.53M | 0.00 | 0.16 | 0.36 | 0.08 | **8.70** | 0% |
+| Haiku 5.5 | 16 | 32 | 0.31M | 0.17M | 18,813 | 0.00 | 0.04 | 0.00 | 0.01 | **0.05** | 0% |
+
+$110.86 of the totals comes from early runs whose transcripts no longer exist: it was counted then, and only their requests, output tokens and USD are known, so the other columns leave it out.
 
 Prices per million tokens (input / 5 min cache write / 1 h cache write / cache read / output):
 
@@ -285,47 +321,7 @@ Prices per million tokens (input / 5 min cache write / 1 h cache write / cache r
 - Opus 5.6: $4 / $5 / $8 / $0.2 / $20
 - Sonnet 5.6: $2 / $2.5 / $4 / $0.1 / $10
 
-Most of an agent's input is its own conversation read back from the cache on every step, so cache reads and writes usually cost more than the output. Fable is the dearest model per token; the Haiku muscle rating of all exercises is the cheapest line.
-
-</details>
-
-<details>
-<summary>By work item</summary>
-
-| Group | Work | Models | Requests | Output tokens | USD |
-|---|---|---|---:|---:|---:|
-| muscle maps | Muscle map: shoulder, serratus, neck | Opus 5.6 | 67 | 162,382 | 12.95 |
-| muscle maps | Muscle map: back | Sonnet 5.6 | 180 | 224,515 | 8.92 |
-| muscle maps | Muscle map: buttock, thigh back | Sonnet 5.6 | 153 | 253,546 | 8.43 |
-| muscle maps | Muscle map: arm | Sonnet 5.6 | 155 | 173,926 | 7.72 |
-| muscle maps | Muscle map: shoulder, serratus, neck, Opus (resumed) | Opus 5.5 | 90 | 84,052 | 7.70 |
-| muscle maps | Muscle map: lower leg | Sonnet 5.6 | 104 | 139,270 | 6.87 |
-| muscle maps | Muscle map: thigh front | Sonnet 5.6 | 108 | 180,855 | 6.45 |
-| muscle maps | Muscle map: lower leg (resumed) | Sonnet 5.6 | 29 | 26,815 | 1.41 |
-| muscle maps | Muscle map: buttock, thigh back (resumed) | Sonnet 5.6 | 34 | 27,533 | 1.39 |
-| muscle maps | Muscle map: thigh front (resumed) | Sonnet 5.6 | 32 | 21,482 | 1.14 |
-| muscle maps | Muscle map: arm (resumed after the usage stop) | Sonnet 5.6 | 23 | 16,621 | 1.03 |
-| muscle maps | Muscle map: back (resumed) | Sonnet 5.6 | 20 | 14,404 | 0.84 |
-| figure | Fable: anatomical look for the crunch | Fable 5.2 | 129 | 523,002 | 42.00 |
-| figure | Exercise figure probe, black-and-white | Sonnet 5.6 | 92 | 120,351 | 4.58 |
-| figure | Build exercise figure animation probe | Sonnet 5.6 | 15 | 63,403 | 1.31 |
-| figure | Exercise figure animation probe | Sonnet 5.6 | 17 | 51,474 | 1.28 |
-| figure | Check reference image provenance | Sonnet 5.6 | 3 | 3,812 | 0.27 |
-| look | Fable max: anatomy look on the crunch (resumed after the usage stop) | Fable 5.2 | 78 | 101,402 | 13.95 |
-| muscle database | Haiku: 1,331 exercises x 55 muscles, draft + verify | Haiku 5.5 | 343 | 1,502,484 | 8.10 |
-| muscle database | Muscle database into the app (iOS + Android) | Sonnet 5.6 | 33 | 51,789 | 2.03 |
-| library | Build the exercise library repo | Sonnet 5.6 | 22 | 42,588 | 1.26 |
-| library | Library README redesign | Sonnet 5.6 | 10 | 20,321 | 0.67 |
-| pipeline | Pipeline: muscles from the database, variants, incremental render, recolour, versions a.b.c | Sonnet 5.6 | 15 | 67,470 | 1.52 |
-
-| Group | USD |
-|---|---:|
-| muscle maps | 64.85 |
-| figure | 49.44 |
-| look | 13.95 |
-| muscle database | 10.13 |
-| library | 1.93 |
-| pipeline | 1.52 |
+Most of an agent's input is its own conversation read back from the cache on every step, so cache reads and writes usually cost more than the output.
 
 </details>
 <!-- api-costs:end -->
