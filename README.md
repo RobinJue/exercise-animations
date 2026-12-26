@@ -5,22 +5,27 @@
 
 <!-- BEGIN version -->
 <p align="center">
-<a href="CHANGELOG.md"><img alt="version: 0.1" src="https://img.shields.io/badge/version-0.1-F07A1E"></a>
-<img alt="exercises: 5 of 1,324" src="https://img.shields.io/badge/exercises-5%20of%201%2C324-555555">
+<a href="CHANGELOG.md"><img alt="version: 0.2" src="https://img.shields.io/badge/version-0.2-F07A1E"></a>
+<img alt="exercises: 13 of 1,324" src="https://img.shields.io/badge/exercises-13%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
 
-<p align="center"><sub>2026-12-24 · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/RobinJue/exercise-animations/tags">Older versions</a></sub></p>
+<p align="center"><sub>2026-12-26 · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/RobinJue/exercise-animations/tags">Older versions</a></sub></p>
 <!-- END version -->
 
 <!-- BEGIN hero -->
 <p align="center">
-<a href="#squat-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif"><img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="19%"></picture></a>
-<a href="#bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark.gif"><img src="exercises/bench-press-barbell/light.gif" alt="Barbell Bench Press" width="19%"></picture></a>
+<a href="#squat-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/man/dark.gif"><img src="exercises/squat-barbell/man/light.gif" alt="Barbell Squat, man" width="19%"></picture></a>
+<a href="#bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/woman/dark.gif"><img src="exercises/bench-press-barbell/woman/light.gif" alt="Barbell Bench Press, woman" width="19%"></picture></a>
 <a href="#pull-up"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark.gif"><img src="exercises/pull-up/light.gif" alt="Pull-Up" width="19%"></picture></a>
-<a href="#deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark.gif"><img src="exercises/deadlift/light.gif" alt="Deadlift" width="19%"></picture></a>
-<a href="#curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark.gif"><img src="exercises/curl-dumbbell/light.gif" alt="Dumbbell Curl" width="19%"></picture></a>
+<a href="#deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/woman/dark.gif"><img src="exercises/deadlift/woman/light.gif" alt="Deadlift, woman" width="19%"></picture></a>
+<a href="#curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/man/dark.gif"><img src="exercises/curl-dumbbell/man/light.gif" alt="Dumbbell Curl, man" width="19%"></picture></a>
+<a href="#barbell-high-bar-squat"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-high-bar-squat/woman/dark.gif"><img src="exercises/barbell-high-bar-squat/woman/light.gif" alt="Barbell High Bar Squat, woman" width="19%"></picture></a>
+<a href="#barbell-full-squat-side-view"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-full-squat-side-view/man/dark.gif"><img src="exercises/barbell-full-squat-side-view/man/light.gif" alt="Barbell Full Squat (Side View), man" width="19%"></picture></a>
+<a href="#glute-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/glute-bridge/woman/dark.gif"><img src="exercises/glute-bridge/woman/light.gif" alt="Glute Bridge, woman" width="19%"></picture></a>
+<a href="#lateral-raise-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/lateral-raise-dumbbell/man/dark.gif"><img src="exercises/lateral-raise-dumbbell/man/light.gif" alt="Dumbbell Lateral Raise, man" width="19%"></picture></a>
+<a href="#dumbbell-raise"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/dumbbell-raise/woman/dark.gif"><img src="exercises/dumbbell-raise/woman/light.gif" alt="Dumbbell Raise, woman" width="19%"></picture></a>
 </p>
 <!-- END hero -->
 
@@ -33,22 +38,34 @@
 <!-- BEGIN gallery -->
 <table>
 <tr>
-<td align="center" width="20%"><a href="#squat-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark-thumb.png"><img src="exercises/squat-barbell/light-thumb.png" alt="Barbell Squat" width="132"></picture><br><sub><b>Barbell Squat</b></sub></a></td>
-<td align="center" width="20%"><a href="#bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark-thumb.png"><img src="exercises/bench-press-barbell/light-thumb.png" alt="Barbell Bench Press" width="132"></picture><br><sub><b>Barbell Bench Press</b></sub></a></td>
+<td align="center" width="20%"><a href="#squat-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/man/dark-thumb.png"><img src="exercises/squat-barbell/man/light-thumb.png" alt="Barbell Squat, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/woman/dark-thumb.png"><img src="exercises/squat-barbell/woman/light-thumb.png" alt="Barbell Squat, woman" width="66"></picture><br><sub><b>Barbell Squat</b></sub></a></td>
+<td align="center" width="20%"><a href="#bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/man/dark-thumb.png"><img src="exercises/bench-press-barbell/man/light-thumb.png" alt="Barbell Bench Press, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/woman/dark-thumb.png"><img src="exercises/bench-press-barbell/woman/light-thumb.png" alt="Barbell Bench Press, woman" width="66"></picture><br><sub><b>Barbell Bench Press</b></sub></a></td>
 <td align="center" width="20%"><a href="#pull-up"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark-thumb.png"><img src="exercises/pull-up/light-thumb.png" alt="Pull-Up" width="132"></picture><br><sub><b>Pull-Up</b></sub></a></td>
-<td align="center" width="20%"><a href="#deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark-thumb.png"><img src="exercises/deadlift/light-thumb.png" alt="Deadlift" width="132"></picture><br><sub><b>Deadlift</b></sub></a></td>
-<td align="center" width="20%"><a href="#curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark-thumb.png"><img src="exercises/curl-dumbbell/light-thumb.png" alt="Dumbbell Curl" width="132"></picture><br><sub><b>Dumbbell Curl</b></sub></a></td>
+<td align="center" width="20%"><a href="#deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/man/dark-thumb.png"><img src="exercises/deadlift/man/light-thumb.png" alt="Deadlift, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/woman/dark-thumb.png"><img src="exercises/deadlift/woman/light-thumb.png" alt="Deadlift, woman" width="66"></picture><br><sub><b>Deadlift</b></sub></a></td>
+<td align="center" width="20%"><a href="#curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/man/dark-thumb.png"><img src="exercises/curl-dumbbell/man/light-thumb.png" alt="Dumbbell Curl, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/woman/dark-thumb.png"><img src="exercises/curl-dumbbell/woman/light-thumb.png" alt="Dumbbell Curl, woman" width="66"></picture><br><sub><b>Dumbbell Curl</b></sub></a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="#barbell-high-bar-squat"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-high-bar-squat/man/dark-thumb.png"><img src="exercises/barbell-high-bar-squat/man/light-thumb.png" alt="Barbell High Bar Squat, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-high-bar-squat/woman/dark-thumb.png"><img src="exercises/barbell-high-bar-squat/woman/light-thumb.png" alt="Barbell High Bar Squat, woman" width="66"></picture><br><sub><b>Barbell High Bar Squat</b></sub></a></td>
+<td align="center" width="20%"><a href="#barbell-full-squat-side-view"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-full-squat-side-view/man/dark-thumb.png"><img src="exercises/barbell-full-squat-side-view/man/light-thumb.png" alt="Barbell Full Squat (Side View), man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-full-squat-side-view/woman/dark-thumb.png"><img src="exercises/barbell-full-squat-side-view/woman/light-thumb.png" alt="Barbell Full Squat (Side View), woman" width="66"></picture><br><sub><b>Barbell Full Squat (Side View)</b></sub></a></td>
+<td align="center" width="20%"><a href="#glute-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/glute-bridge/man/dark-thumb.png"><img src="exercises/glute-bridge/man/light-thumb.png" alt="Glute Bridge, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/glute-bridge/woman/dark-thumb.png"><img src="exercises/glute-bridge/woman/light-thumb.png" alt="Glute Bridge, woman" width="66"></picture><br><sub><b>Glute Bridge</b></sub></a></td>
+<td align="center" width="20%"><a href="#lateral-raise-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/lateral-raise-dumbbell/man/dark-thumb.png"><img src="exercises/lateral-raise-dumbbell/man/light-thumb.png" alt="Dumbbell Lateral Raise, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/lateral-raise-dumbbell/woman/dark-thumb.png"><img src="exercises/lateral-raise-dumbbell/woman/light-thumb.png" alt="Dumbbell Lateral Raise, woman" width="66"></picture><br><sub><b>Dumbbell Lateral Raise</b></sub></a></td>
+<td align="center" width="20%"><a href="#dumbbell-raise"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/dumbbell-raise/man/dark-thumb.png"><img src="exercises/dumbbell-raise/man/light-thumb.png" alt="Dumbbell Raise, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/dumbbell-raise/woman/dark-thumb.png"><img src="exercises/dumbbell-raise/woman/light-thumb.png" alt="Dumbbell Raise, woman" width="66"></picture><br><sub><b>Dumbbell Raise</b></sub></a></td>
+</tr>
+<tr>
+<td align="center" width="20%"><a href="#curl-hammer"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-hammer/man/dark-thumb.png"><img src="exercises/curl-hammer/man/light-thumb.png" alt="Hammer Curl, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-hammer/woman/dark-thumb.png"><img src="exercises/curl-hammer/woman/light-thumb.png" alt="Hammer Curl, woman" width="66"></picture><br><sub><b>Hammer Curl</b></sub></a></td>
+<td align="center" width="20%"><a href="#curl-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-barbell/man/dark-thumb.png"><img src="exercises/curl-barbell/man/light-thumb.png" alt="Barbell Curl, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-barbell/woman/dark-thumb.png"><img src="exercises/curl-barbell/woman/light-thumb.png" alt="Barbell Curl, woman" width="66"></picture><br><sub><b>Barbell Curl</b></sub></a></td>
+<td align="center" width="20%"><a href="#curl-up"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-up/man/dark-thumb.png"><img src="exercises/curl-up/man/light-thumb.png" alt="Curl-Up, man" width="66"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-up/woman/dark-thumb.png"><img src="exercises/curl-up/woman/light-thumb.png" alt="Curl-Up, woman" width="66"></picture><br><sub><b>Curl-Up</b></sub></a></td>
 </tr>
 </table>
 <!-- END gallery -->
 
-<p align="center"><sub><b>Preview look:</b> <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-177A44?style=flat-square" alt=""> primary muscles · <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-7FC39B?style=flat-square" alt=""> secondary muscles. The new look highlights in orange.</sub></p>
+<p align="center"><sub><img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F07A1E?style=flat-square" alt=""> primary muscles · <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F7BC8E?style=flat-square" alt=""> secondary muscles. Pull-Up still has the earlier preview look, in <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-177A44?style=flat-square" alt=""> green.</sub></p>
 
 ## Roadmap
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="Roadmap: 1, in progress, all 1,324 animations, woman and man, in a new anatomical look; 2, later, eight colours; 3, later, a layered WebP" width="100%">
+<img src="assets/roadmap-light.svg" alt="Roadmap: 1, in progress, all 1,324 animations, woman and man, in a new anatomical look; 2, started, eight colours; 3, started, a layered WebP" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -59,8 +76,8 @@
 <details>
 <summary>What the numbers mean for downloads</summary>
 
-65 files per exercise and figure are more than a git repository should carry, so most of them will come as downloads on
-the releases page.
+65 files per exercise and figure are more than a git repository should carry. The repository holds the eight orange ones;
+the other colours and the layered WebP come as one zip per exercise and figure on the [releases page](https://github.com/RobinJue/exercise-animations/releases).
 
 </details>
 
@@ -104,14 +121,16 @@ The figure and the background stay the same in every colour.
 <!-- BEGIN formats -->
 <table>
 <tr>
-<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>720 × 720</b><br>24 fps · 4 s loop<br>110–204 kB<br><code>&lt;theme&gt;.mp4</code></sub></td>
-<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 4 s loop<br>265–846 kB<br><code>&lt;theme&gt;.gif</code></sub></td>
-<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>7–12 kB<br><code>&lt;theme&gt;-thumb.png</code></sub></td>
-<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>2160 × 720</b><br>still<br>144–260 kB<br><code>&lt;theme&gt;-strip.png</code></sub></td>
+<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360 / 720 × 720</b><br>24 fps · 3.71–6.79 s loop<br>34–172 kB<br><code>&lt;man|woman&gt;/&lt;theme&gt;.mp4</code></sub></td>
+<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 3.71–6.79 s loop<br>226–1756 kB<br><code>&lt;man|woman&gt;/&lt;theme&gt;.gif</code></sub></td>
+<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–14 kB<br><code>&lt;man|woman&gt;/&lt;theme&gt;-thumb.png</code></sub></td>
+<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>2160 × 720</b><br>still<br>143–432 kB<br><code>&lt;man|woman&gt;/&lt;theme&gt;-strip.png</code></sub></td>
 </tr>
 </table>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark-strip.png"><img src="exercises/squat-barbell/light-strip.png" alt="Barbell Squat: start, halfway, end" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/man/dark-strip.png"><img src="exercises/squat-barbell/man/light-strip.png" alt="Barbell Squat: start, halfway, end" width="100%"></picture></p>
+
+<sub>Here in orange. All 8 colours and the layered WebP come as one zip per exercise and figure on the <a href="https://github.com/RobinJue/exercise-animations/releases">releases page</a>.</sub>
 <!-- END formats -->
 
 ## Exercises
@@ -122,18 +141,18 @@ The figure and the background stay the same in every colour.
 <table>
 <tr><th></th><th align="left">Exercise</th><th align="left">Muscles</th><th align="left">Equipment</th><th align="left">Files</th></tr>
 <tr>
-<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif"><img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="128"></picture></td>
-<td><a id="squat-barbell"></a><b>Barbell Squat</b><br><sub>v0.0 · Squat</sub></td>
-<td><b>Quads</b><br><sub>Glutes, Hamstrings, Core</sub></td>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/man/dark.gif"><img src="exercises/squat-barbell/man/light.gif" alt="Barbell Squat, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/woman/dark.gif"><img src="exercises/squat-barbell/woman/light.gif" alt="Barbell Squat, woman" width="96"></picture></td>
+<td><a id="squat-barbell"></a><b>Barbell Squat</b><br><sub>v0.0.1 · Squat</sub></td>
+<td><b>Quads</b><br><sub>Glutes, Adductors, Hamstrings</sub></td>
 <td>Barbell</td>
-<td><sub><b>light</b> <a href="exercises/squat-barbell/light.mp4">MP4</a> · <a href="exercises/squat-barbell/light.gif">GIF</a> · <a href="exercises/squat-barbell/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/squat-barbell/dark.mp4">MP4</a> · <a href="exercises/squat-barbell/dark.gif">GIF</a> · <a href="exercises/squat-barbell/dark-strip.png">strip</a><br><a href="exercises/squat-barbell/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>man, light</b> <a href="exercises/squat-barbell/man/light.mp4">MP4</a> · <a href="exercises/squat-barbell/man/light.gif">GIF</a> · <a href="exercises/squat-barbell/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/squat-barbell/man/dark.mp4">MP4</a> · <a href="exercises/squat-barbell/man/dark.gif">GIF</a> · <a href="exercises/squat-barbell/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/squat-barbell/woman/light.mp4">MP4</a> · <a href="exercises/squat-barbell/woman/light.gif">GIF</a> · <a href="exercises/squat-barbell/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/squat-barbell/woman/dark.mp4">MP4</a> · <a href="exercises/squat-barbell/woman/dark.gif">GIF</a> · <a href="exercises/squat-barbell/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/squat-barbell-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/squat-barbell-woman.zip">woman</a><br><a href="exercises/squat-barbell/exercise.json">exercise.json</a></sub></td>
 </tr>
 <tr>
-<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/dark.gif"><img src="exercises/bench-press-barbell/light.gif" alt="Barbell Bench Press" width="128"></picture></td>
-<td><a id="bench-press-barbell"></a><b>Barbell Bench Press</b><br><sub>v0.0 · Horizontal push</sub></td>
-<td><b>Chest</b><br><sub>Triceps, Shoulders</sub></td>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/man/dark.gif"><img src="exercises/bench-press-barbell/man/light.gif" alt="Barbell Bench Press, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/bench-press-barbell/woman/dark.gif"><img src="exercises/bench-press-barbell/woman/light.gif" alt="Barbell Bench Press, woman" width="96"></picture></td>
+<td><a id="bench-press-barbell"></a><b>Barbell Bench Press</b><br><sub>v0.0.1 · Horizontal push</sub></td>
+<td><b>Chest</b><br><sub>Shoulders, Triceps</sub></td>
 <td>Barbell, Flat bench</td>
-<td><sub><b>light</b> <a href="exercises/bench-press-barbell/light.mp4">MP4</a> · <a href="exercises/bench-press-barbell/light.gif">GIF</a> · <a href="exercises/bench-press-barbell/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/bench-press-barbell/dark.mp4">MP4</a> · <a href="exercises/bench-press-barbell/dark.gif">GIF</a> · <a href="exercises/bench-press-barbell/dark-strip.png">strip</a><br><a href="exercises/bench-press-barbell/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>man, light</b> <a href="exercises/bench-press-barbell/man/light.mp4">MP4</a> · <a href="exercises/bench-press-barbell/man/light.gif">GIF</a> · <a href="exercises/bench-press-barbell/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/bench-press-barbell/man/dark.mp4">MP4</a> · <a href="exercises/bench-press-barbell/man/dark.gif">GIF</a> · <a href="exercises/bench-press-barbell/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/bench-press-barbell/woman/light.mp4">MP4</a> · <a href="exercises/bench-press-barbell/woman/light.gif">GIF</a> · <a href="exercises/bench-press-barbell/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/bench-press-barbell/woman/dark.mp4">MP4</a> · <a href="exercises/bench-press-barbell/woman/dark.gif">GIF</a> · <a href="exercises/bench-press-barbell/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/bench-press-barbell-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/bench-press-barbell-woman.zip">woman</a><br><a href="exercises/bench-press-barbell/exercise.json">exercise.json</a></sub></td>
 </tr>
 <tr>
 <td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/pull-up/dark.gif"><img src="exercises/pull-up/light.gif" alt="Pull-Up" width="128"></picture></td>
@@ -143,18 +162,74 @@ The figure and the background stay the same in every colour.
 <td><sub><b>light</b> <a href="exercises/pull-up/light.mp4">MP4</a> · <a href="exercises/pull-up/light.gif">GIF</a> · <a href="exercises/pull-up/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/pull-up/dark.mp4">MP4</a> · <a href="exercises/pull-up/dark.gif">GIF</a> · <a href="exercises/pull-up/dark-strip.png">strip</a><br><a href="exercises/pull-up/exercise.json">exercise.json</a></sub></td>
 </tr>
 <tr>
-<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/dark.gif"><img src="exercises/deadlift/light.gif" alt="Deadlift" width="128"></picture></td>
-<td><a id="deadlift"></a><b>Deadlift</b><br><sub>v0.0 · Hip hinge</sub></td>
-<td><b>Hamstrings, Glutes</b><br><sub>Lower back, Quads, Forearms</sub></td>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/man/dark.gif"><img src="exercises/deadlift/man/light.gif" alt="Deadlift, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/deadlift/woman/dark.gif"><img src="exercises/deadlift/woman/light.gif" alt="Deadlift, woman" width="96"></picture></td>
+<td><a id="deadlift"></a><b>Deadlift</b><br><sub>v0.0.1 · Hip hinge</sub></td>
+<td><b>Glutes, Lower back, Hamstrings</b><br><sub>Adductors, Quads</sub></td>
 <td>Barbell</td>
-<td><sub><b>light</b> <a href="exercises/deadlift/light.mp4">MP4</a> · <a href="exercises/deadlift/light.gif">GIF</a> · <a href="exercises/deadlift/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/deadlift/dark.mp4">MP4</a> · <a href="exercises/deadlift/dark.gif">GIF</a> · <a href="exercises/deadlift/dark-strip.png">strip</a><br><a href="exercises/deadlift/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>man, light</b> <a href="exercises/deadlift/man/light.mp4">MP4</a> · <a href="exercises/deadlift/man/light.gif">GIF</a> · <a href="exercises/deadlift/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/deadlift/man/dark.mp4">MP4</a> · <a href="exercises/deadlift/man/dark.gif">GIF</a> · <a href="exercises/deadlift/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/deadlift/woman/light.mp4">MP4</a> · <a href="exercises/deadlift/woman/light.gif">GIF</a> · <a href="exercises/deadlift/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/deadlift/woman/dark.mp4">MP4</a> · <a href="exercises/deadlift/woman/dark.gif">GIF</a> · <a href="exercises/deadlift/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/deadlift-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/deadlift-woman.zip">woman</a><br><a href="exercises/deadlift/exercise.json">exercise.json</a></sub></td>
 </tr>
 <tr>
-<td width="136"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/dark.gif"><img src="exercises/curl-dumbbell/light.gif" alt="Dumbbell Curl" width="128"></picture></td>
-<td><a id="curl-dumbbell"></a><b>Dumbbell Curl</b><br><sub>v0.0 · Arm curl</sub></td>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/man/dark.gif"><img src="exercises/curl-dumbbell/man/light.gif" alt="Dumbbell Curl, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-dumbbell/woman/dark.gif"><img src="exercises/curl-dumbbell/woman/light.gif" alt="Dumbbell Curl, woman" width="96"></picture></td>
+<td><a id="curl-dumbbell"></a><b>Dumbbell Curl</b><br><sub>v0.0.1 · Arm curl</sub></td>
 <td><b>Biceps</b><br><sub>Forearms</sub></td>
 <td>Dumbbells</td>
-<td><sub><b>light</b> <a href="exercises/curl-dumbbell/light.mp4">MP4</a> · <a href="exercises/curl-dumbbell/light.gif">GIF</a> · <a href="exercises/curl-dumbbell/light-strip.png">strip</a><br><b>dark</b> <a href="exercises/curl-dumbbell/dark.mp4">MP4</a> · <a href="exercises/curl-dumbbell/dark.gif">GIF</a> · <a href="exercises/curl-dumbbell/dark-strip.png">strip</a><br><a href="exercises/curl-dumbbell/exercise.json">exercise.json</a></sub></td>
+<td><sub><b>man, light</b> <a href="exercises/curl-dumbbell/man/light.mp4">MP4</a> · <a href="exercises/curl-dumbbell/man/light.gif">GIF</a> · <a href="exercises/curl-dumbbell/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/curl-dumbbell/man/dark.mp4">MP4</a> · <a href="exercises/curl-dumbbell/man/dark.gif">GIF</a> · <a href="exercises/curl-dumbbell/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/curl-dumbbell/woman/light.mp4">MP4</a> · <a href="exercises/curl-dumbbell/woman/light.gif">GIF</a> · <a href="exercises/curl-dumbbell/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/curl-dumbbell/woman/dark.mp4">MP4</a> · <a href="exercises/curl-dumbbell/woman/dark.gif">GIF</a> · <a href="exercises/curl-dumbbell/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/curl-dumbbell-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/curl-dumbbell-woman.zip">woman</a><br><a href="exercises/curl-dumbbell/exercise.json">exercise.json</a></sub></td>
+</tr>
+<tr>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-high-bar-squat/man/dark.gif"><img src="exercises/barbell-high-bar-squat/man/light.gif" alt="Barbell High Bar Squat, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-high-bar-squat/woman/dark.gif"><img src="exercises/barbell-high-bar-squat/woman/light.gif" alt="Barbell High Bar Squat, woman" width="96"></picture></td>
+<td><a id="barbell-high-bar-squat"></a><b>Barbell High Bar Squat</b><br><sub>v0.0.0 · Squat</sub></td>
+<td><b>Quads, Glutes</b><br><sub>Adductors, Hamstrings, Calves</sub></td>
+<td>Barbell</td>
+<td><sub><b>man, light</b> <a href="exercises/barbell-high-bar-squat/man/light.mp4">MP4</a> · <a href="exercises/barbell-high-bar-squat/man/light.gif">GIF</a> · <a href="exercises/barbell-high-bar-squat/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/barbell-high-bar-squat/man/dark.mp4">MP4</a> · <a href="exercises/barbell-high-bar-squat/man/dark.gif">GIF</a> · <a href="exercises/barbell-high-bar-squat/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/barbell-high-bar-squat/woman/light.mp4">MP4</a> · <a href="exercises/barbell-high-bar-squat/woman/light.gif">GIF</a> · <a href="exercises/barbell-high-bar-squat/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/barbell-high-bar-squat/woman/dark.mp4">MP4</a> · <a href="exercises/barbell-high-bar-squat/woman/dark.gif">GIF</a> · <a href="exercises/barbell-high-bar-squat/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/barbell-high-bar-squat-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/barbell-high-bar-squat-woman.zip">woman</a><br><a href="exercises/barbell-high-bar-squat/exercise.json">exercise.json</a></sub></td>
+</tr>
+<tr>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-full-squat-side-view/man/dark.gif"><img src="exercises/barbell-full-squat-side-view/man/light.gif" alt="Barbell Full Squat (Side View), man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/barbell-full-squat-side-view/woman/dark.gif"><img src="exercises/barbell-full-squat-side-view/woman/light.gif" alt="Barbell Full Squat (Side View), woman" width="96"></picture></td>
+<td><a id="barbell-full-squat-side-view"></a><b>Barbell Full Squat (Side View)</b><br><sub>v0.0.0 · Squat</sub></td>
+<td><b>Quads, Glutes</b><br><sub>Adductors, Hamstrings, Lower back, Calves</sub></td>
+<td>Barbell</td>
+<td><sub><b>man, light</b> <a href="exercises/barbell-full-squat-side-view/man/light.mp4">MP4</a> · <a href="exercises/barbell-full-squat-side-view/man/light.gif">GIF</a> · <a href="exercises/barbell-full-squat-side-view/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/barbell-full-squat-side-view/man/dark.mp4">MP4</a> · <a href="exercises/barbell-full-squat-side-view/man/dark.gif">GIF</a> · <a href="exercises/barbell-full-squat-side-view/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/barbell-full-squat-side-view/woman/light.mp4">MP4</a> · <a href="exercises/barbell-full-squat-side-view/woman/light.gif">GIF</a> · <a href="exercises/barbell-full-squat-side-view/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/barbell-full-squat-side-view/woman/dark.mp4">MP4</a> · <a href="exercises/barbell-full-squat-side-view/woman/dark.gif">GIF</a> · <a href="exercises/barbell-full-squat-side-view/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/barbell-full-squat-side-view-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/barbell-full-squat-side-view-woman.zip">woman</a><br><a href="exercises/barbell-full-squat-side-view/exercise.json">exercise.json</a></sub></td>
+</tr>
+<tr>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/glute-bridge/man/dark.gif"><img src="exercises/glute-bridge/man/light.gif" alt="Glute Bridge, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/glute-bridge/woman/dark.gif"><img src="exercises/glute-bridge/woman/light.gif" alt="Glute Bridge, woman" width="96"></picture></td>
+<td><a id="glute-bridge"></a><b>Glute Bridge</b><br><sub>v0.0.0 · Hip hinge</sub></td>
+<td><b>Glutes</b><br><sub>Hamstrings</sub></td>
+<td>Body weight</td>
+<td><sub><b>man, light</b> <a href="exercises/glute-bridge/man/light.mp4">MP4</a> · <a href="exercises/glute-bridge/man/light.gif">GIF</a> · <a href="exercises/glute-bridge/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/glute-bridge/man/dark.mp4">MP4</a> · <a href="exercises/glute-bridge/man/dark.gif">GIF</a> · <a href="exercises/glute-bridge/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/glute-bridge/woman/light.mp4">MP4</a> · <a href="exercises/glute-bridge/woman/light.gif">GIF</a> · <a href="exercises/glute-bridge/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/glute-bridge/woman/dark.mp4">MP4</a> · <a href="exercises/glute-bridge/woman/dark.gif">GIF</a> · <a href="exercises/glute-bridge/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/glute-bridge-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/glute-bridge-woman.zip">woman</a><br><a href="exercises/glute-bridge/exercise.json">exercise.json</a></sub></td>
+</tr>
+<tr>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/lateral-raise-dumbbell/man/dark.gif"><img src="exercises/lateral-raise-dumbbell/man/light.gif" alt="Dumbbell Lateral Raise, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/lateral-raise-dumbbell/woman/dark.gif"><img src="exercises/lateral-raise-dumbbell/woman/light.gif" alt="Dumbbell Lateral Raise, woman" width="96"></picture></td>
+<td><a id="lateral-raise-dumbbell"></a><b>Dumbbell Lateral Raise</b><br><sub>v0.0.0 · Arm raise</sub></td>
+<td><b>Shoulders</b><br><sub>–</sub></td>
+<td>Dumbbells</td>
+<td><sub><b>man, light</b> <a href="exercises/lateral-raise-dumbbell/man/light.mp4">MP4</a> · <a href="exercises/lateral-raise-dumbbell/man/light.gif">GIF</a> · <a href="exercises/lateral-raise-dumbbell/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/lateral-raise-dumbbell/man/dark.mp4">MP4</a> · <a href="exercises/lateral-raise-dumbbell/man/dark.gif">GIF</a> · <a href="exercises/lateral-raise-dumbbell/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/lateral-raise-dumbbell/woman/light.mp4">MP4</a> · <a href="exercises/lateral-raise-dumbbell/woman/light.gif">GIF</a> · <a href="exercises/lateral-raise-dumbbell/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/lateral-raise-dumbbell/woman/dark.mp4">MP4</a> · <a href="exercises/lateral-raise-dumbbell/woman/dark.gif">GIF</a> · <a href="exercises/lateral-raise-dumbbell/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/lateral-raise-dumbbell-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/lateral-raise-dumbbell-woman.zip">woman</a><br><a href="exercises/lateral-raise-dumbbell/exercise.json">exercise.json</a></sub></td>
+</tr>
+<tr>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/dumbbell-raise/man/dark.gif"><img src="exercises/dumbbell-raise/man/light.gif" alt="Dumbbell Raise, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/dumbbell-raise/woman/dark.gif"><img src="exercises/dumbbell-raise/woman/light.gif" alt="Dumbbell Raise, woman" width="96"></picture></td>
+<td><a id="dumbbell-raise"></a><b>Dumbbell Raise</b><br><sub>v0.0.0 · Arm raise</sub></td>
+<td><b>Shoulders</b><br><sub>Traps</sub></td>
+<td>Dumbbells</td>
+<td><sub><b>man, light</b> <a href="exercises/dumbbell-raise/man/light.mp4">MP4</a> · <a href="exercises/dumbbell-raise/man/light.gif">GIF</a> · <a href="exercises/dumbbell-raise/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/dumbbell-raise/man/dark.mp4">MP4</a> · <a href="exercises/dumbbell-raise/man/dark.gif">GIF</a> · <a href="exercises/dumbbell-raise/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/dumbbell-raise/woman/light.mp4">MP4</a> · <a href="exercises/dumbbell-raise/woman/light.gif">GIF</a> · <a href="exercises/dumbbell-raise/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/dumbbell-raise/woman/dark.mp4">MP4</a> · <a href="exercises/dumbbell-raise/woman/dark.gif">GIF</a> · <a href="exercises/dumbbell-raise/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/dumbbell-raise-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/dumbbell-raise-woman.zip">woman</a><br><a href="exercises/dumbbell-raise/exercise.json">exercise.json</a></sub></td>
+</tr>
+<tr>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-hammer/man/dark.gif"><img src="exercises/curl-hammer/man/light.gif" alt="Hammer Curl, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-hammer/woman/dark.gif"><img src="exercises/curl-hammer/woman/light.gif" alt="Hammer Curl, woman" width="96"></picture></td>
+<td><a id="curl-hammer"></a><b>Hammer Curl</b><br><sub>v0.0.1 · Arm curl</sub></td>
+<td><b>Biceps, Forearms</b><br><sub>–</sub></td>
+<td>Dumbbells</td>
+<td><sub><b>man, light</b> <a href="exercises/curl-hammer/man/light.mp4">MP4</a> · <a href="exercises/curl-hammer/man/light.gif">GIF</a> · <a href="exercises/curl-hammer/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/curl-hammer/man/dark.mp4">MP4</a> · <a href="exercises/curl-hammer/man/dark.gif">GIF</a> · <a href="exercises/curl-hammer/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/curl-hammer/woman/light.mp4">MP4</a> · <a href="exercises/curl-hammer/woman/light.gif">GIF</a> · <a href="exercises/curl-hammer/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/curl-hammer/woman/dark.mp4">MP4</a> · <a href="exercises/curl-hammer/woman/dark.gif">GIF</a> · <a href="exercises/curl-hammer/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/curl-hammer-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/curl-hammer-woman.zip">woman</a><br><a href="exercises/curl-hammer/exercise.json">exercise.json</a></sub></td>
+</tr>
+<tr>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-barbell/man/dark.gif"><img src="exercises/curl-barbell/man/light.gif" alt="Barbell Curl, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-barbell/woman/dark.gif"><img src="exercises/curl-barbell/woman/light.gif" alt="Barbell Curl, woman" width="96"></picture></td>
+<td><a id="curl-barbell"></a><b>Barbell Curl</b><br><sub>v0.0.0 · Arm curl</sub></td>
+<td><b>Biceps</b><br><sub>Forearms</sub></td>
+<td>Barbell</td>
+<td><sub><b>man, light</b> <a href="exercises/curl-barbell/man/light.mp4">MP4</a> · <a href="exercises/curl-barbell/man/light.gif">GIF</a> · <a href="exercises/curl-barbell/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/curl-barbell/man/dark.mp4">MP4</a> · <a href="exercises/curl-barbell/man/dark.gif">GIF</a> · <a href="exercises/curl-barbell/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/curl-barbell/woman/light.mp4">MP4</a> · <a href="exercises/curl-barbell/woman/light.gif">GIF</a> · <a href="exercises/curl-barbell/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/curl-barbell/woman/dark.mp4">MP4</a> · <a href="exercises/curl-barbell/woman/dark.gif">GIF</a> · <a href="exercises/curl-barbell/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/curl-barbell-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/curl-barbell-woman.zip">woman</a><br><a href="exercises/curl-barbell/exercise.json">exercise.json</a></sub></td>
+</tr>
+<tr>
+<td width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-up/man/dark.gif"><img src="exercises/curl-up/man/light.gif" alt="Curl-Up, man" width="96"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="exercises/curl-up/woman/dark.gif"><img src="exercises/curl-up/woman/light.gif" alt="Curl-Up, woman" width="96"></picture></td>
+<td><a id="curl-up"></a><b>Curl-Up</b><br><sub>v0.0.0 · Trunk flexion</sub></td>
+<td><b>Abs</b><br><sub>Obliques, Core</sub></td>
+<td>Body weight</td>
+<td><sub><b>man, light</b> <a href="exercises/curl-up/man/light.mp4">MP4</a> · <a href="exercises/curl-up/man/light.gif">GIF</a> · <a href="exercises/curl-up/man/light-strip.png">strip</a><br><b>man, dark</b> <a href="exercises/curl-up/man/dark.mp4">MP4</a> · <a href="exercises/curl-up/man/dark.gif">GIF</a> · <a href="exercises/curl-up/man/dark-strip.png">strip</a><br><b>woman, light</b> <a href="exercises/curl-up/woman/light.mp4">MP4</a> · <a href="exercises/curl-up/woman/light.gif">GIF</a> · <a href="exercises/curl-up/woman/light-strip.png">strip</a><br><b>woman, dark</b> <a href="exercises/curl-up/woman/dark.mp4">MP4</a> · <a href="exercises/curl-up/woman/dark.gif">GIF</a> · <a href="exercises/curl-up/woman/dark-strip.png">strip</a><br><b>all colours (zip)</b> <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/curl-up-man.zip">man</a> · <a href="https://github.com/RobinJue/exercise-animations/releases/download/v0.2/curl-up-woman.zip">woman</a><br><a href="exercises/curl-up/exercise.json">exercise.json</a></sub></td>
 </tr>
 </table>
 <!-- END exercises -->
@@ -166,7 +241,10 @@ The figure and the background stay the same in every colour.
 index.json                      the whole catalogue with versions
 CHANGELOG.md                    what changed in which version
 exercises/<id>/exercise.json    names (de, en), version and history, muscles, equipment, movement pattern, files
-exercises/<id>/<theme>*         the pictures: the same names in every folder
+exercises/<id>/<man|woman>/     the pictures of one figure, in orange: <theme>*, the same names in every folder
+exercises/pull-up/<theme>*      the earlier preview look has one figure and no folder for it
+
+<id>-<man|woman>.zip            on the releases page: <colour>-<theme>* in the other seven colours, the layered WebP
 ```
 
 Download the repository, or link a single file:
@@ -174,11 +252,11 @@ Download the repository, or link a single file:
 <!-- BEGIN links -->
 ```text
 https://raw.githubusercontent.com/RobinJue/exercise-animations/main/index.json
-https://raw.githubusercontent.com/RobinJue/exercise-animations/main/exercises/squat-barbell/light.gif
-https://raw.githubusercontent.com/RobinJue/exercise-animations/main/exercises/squat-barbell/dark.mp4
+https://raw.githubusercontent.com/RobinJue/exercise-animations/main/exercises/squat-barbell/man/light.gif
+https://raw.githubusercontent.com/RobinJue/exercise-animations/main/exercises/squat-barbell/woman/dark.mp4
 
 # the same file, pinned to a library version
-https://raw.githubusercontent.com/RobinJue/exercise-animations/v0.1/exercises/squat-barbell/light.gif
+https://raw.githubusercontent.com/RobinJue/exercise-animations/v0.2/exercises/squat-barbell/man/light.gif
 ```
 <!-- END links -->
 
@@ -186,13 +264,13 @@ On a web page, follow the visitor's theme:
 
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/dark.gif">
-  <img src="exercises/squat-barbell/light.gif" alt="Barbell Squat" width="360" height="360">
+  <source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/man/dark.gif">
+  <img src="exercises/squat-barbell/man/light.gif" alt="Barbell Squat" width="360" height="360">
 </picture>
 ```
 
 ```html
-<video src="exercises/squat-barbell/light.mp4" autoplay loop muted playsinline></video>
+<video src="exercises/squat-barbell/man/light.mp4" width="360" height="360" autoplay loop muted playsinline></video>
 ```
 
 </details>
@@ -202,8 +280,8 @@ On a web page, follow the visitor's theme:
 
 - The **library** has a version `MAJOR.MINOR`. MAJOR goes up when all exercises are redone (a new look), MINOR when
   single exercises change.
-- Each **exercise** has its own version `MAJOR.n`, where `n` counts its updates within that MAJOR, starting at 0. Its
-  history is in its `exercise.json`.
+- Each **exercise** has its own version `a.b.c`: a for a new look or figure, b for a muscle-map update that affects it,
+  c for its own changes. Versions starting with `0.` are previews. Its history is in its `exercise.json`.
 - Every library version is a git tag (`v0.1`, …) with a release. Older files are reachable there. Versions starting
   with `0.` are previews.
 

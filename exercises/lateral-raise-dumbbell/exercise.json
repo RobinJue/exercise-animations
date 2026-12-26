@@ -1,0 +1,224 @@
+{
+  "id": "lateral-raise-dumbbell",
+  "name": {
+    "en": "Dumbbell Lateral Raise",
+    "de": "Seitheben (Kurzhantel)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-26",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm raise",
+    "de": "Armheben"
+  },
+  "files": [
+    {
+      "file": "man/light.mp4",
+      "kind": "video",
+      "theme": "light",
+      "format": "mp4",
+      "figure": "man",
+      "bytes": 59955,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "man/light.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 669319,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "man/light-thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10974,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "man/light-strip.png",
+      "kind": "strip",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 278404,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "man/dark.mp4",
+      "kind": "video",
+      "theme": "dark",
+      "format": "mp4",
+      "figure": "man",
+      "bytes": 86550,
+      "width": 720,
+      "height": 720,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "man/dark.gif",
+      "kind": "loop",
+      "theme": "dark",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 428418,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "man/dark-thumb.png",
+      "kind": "thumbnail",
+      "theme": "dark",
+      "format": "png",
+      "figure": "man",
+      "bytes": 8061,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "man/dark-strip.png",
+      "kind": "strip",
+      "theme": "dark",
+      "format": "png",
+      "figure": "man",
+      "bytes": 187894,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "woman/light.mp4",
+      "kind": "video",
+      "theme": "light",
+      "format": "mp4",
+      "figure": "woman",
+      "bytes": 53738,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "woman/light.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 590657,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "woman/light-thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10441,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "woman/light-strip.png",
+      "kind": "strip",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 254001,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "woman/dark.mp4",
+      "kind": "video",
+      "theme": "dark",
+      "format": "mp4",
+      "figure": "woman",
+      "bytes": 74921,
+      "width": 720,
+      "height": 720,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "woman/dark.gif",
+      "kind": "loop",
+      "theme": "dark",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 363651,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "woman/dark-thumb.png",
+      "kind": "thumbnail",
+      "theme": "dark",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 7498,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "woman/dark-strip.png",
+      "kind": "strip",
+      "theme": "dark",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 167967,
+      "width": 2160,
+      "height": 720
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.2",
+      "date": "2026-12-26",
+      "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+    }
+  ]
+}

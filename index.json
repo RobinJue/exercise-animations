@@ -1,11 +1,69 @@
 {
   "name": "Exercise Animations",
-  "version": "0.1",
-  "date": "2026-12-24",
+  "version": "0.2",
+  "date": "2026-12-26",
   "status": "preview",
   "license": "CC-BY-4.0",
   "credit": "© 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0",
   "releases": [
+    {
+      "version": "0.2",
+      "date": "2026-12-26",
+      "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged.",
+      "added": [
+        {
+          "id": "barbell-high-bar-squat",
+          "version": "0.0.0"
+        },
+        {
+          "id": "barbell-full-squat-side-view",
+          "version": "0.0.0"
+        },
+        {
+          "id": "glute-bridge",
+          "version": "0.0.0"
+        },
+        {
+          "id": "lateral-raise-dumbbell",
+          "version": "0.0.0"
+        },
+        {
+          "id": "dumbbell-raise",
+          "version": "0.0.0"
+        },
+        {
+          "id": "curl-hammer",
+          "version": "0.0.1"
+        },
+        {
+          "id": "curl-barbell",
+          "version": "0.0.0"
+        },
+        {
+          "id": "curl-up",
+          "version": "0.0.0"
+        }
+      ],
+      "changed": [
+        {
+          "id": "squat-barbell",
+          "version": "0.0.1"
+        },
+        {
+          "id": "deadlift",
+          "version": "0.0.1"
+        },
+        {
+          "id": "bench-press-barbell",
+          "version": "0.0.1"
+        },
+        {
+          "id": "curl-dumbbell",
+          "version": "0.0.1"
+        }
+      ],
+      "removed": []
+    },
     {
       "version": "0.1",
       "date": "2026-12-24",
@@ -43,8 +101,8 @@
         "en": "Barbell Squat",
         "de": "Kniebeuge (Langhantel)"
       },
-      "version": "0.0",
-      "date": "2026-12-24",
+      "version": "0.0.1",
+      "date": "2026-12-26",
       "muscles": {
         "primary": [
           {
@@ -60,14 +118,14 @@
             "de": "Gesäß"
           },
           {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          },
+          {
             "id": "hamstrings",
             "en": "Hamstrings",
             "de": "Beinbeuger"
-          },
-          {
-            "id": "core",
-            "en": "Core",
-            "de": "Rumpf"
           }
         ]
       },
@@ -84,91 +142,197 @@
       },
       "files": [
         {
-          "file": "exercises/squat-barbell/light.mp4",
+          "file": "exercises/squat-barbell/man/light.mp4",
           "kind": "video",
           "theme": "light",
           "format": "mp4",
-          "bytes": 203783,
-          "width": 720,
-          "height": 720,
-          "frames": 96,
+          "figure": "man",
+          "bytes": 85073,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.71
         },
         {
-          "file": "exercises/squat-barbell/light.gif",
+          "file": "exercises/squat-barbell/man/light.gif",
           "kind": "loop",
           "theme": "light",
           "format": "gif",
-          "bytes": 846470,
+          "figure": "man",
+          "bytes": 1374522,
           "width": 360,
           "height": 360,
-          "frames": 96,
+          "frames": 89,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.71
         },
         {
-          "file": "exercises/squat-barbell/light-thumb.png",
+          "file": "exercises/squat-barbell/man/light-thumb.png",
           "kind": "thumbnail",
           "theme": "light",
           "format": "png",
-          "bytes": 10763,
+          "figure": "man",
+          "bytes": 10880,
           "width": 132,
           "height": 132
         },
         {
-          "file": "exercises/squat-barbell/light-strip.png",
+          "file": "exercises/squat-barbell/man/light-strip.png",
           "kind": "strip",
           "theme": "light",
           "format": "png",
-          "bytes": 260034,
+          "figure": "man",
+          "bytes": 403974,
           "width": 2160,
           "height": 720
         },
         {
-          "file": "exercises/squat-barbell/dark.mp4",
+          "file": "exercises/squat-barbell/man/dark.mp4",
           "kind": "video",
           "theme": "dark",
           "format": "mp4",
-          "bytes": 161189,
+          "figure": "man",
+          "bytes": 133268,
           "width": 720,
           "height": 720,
-          "frames": 96,
+          "frames": 89,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.71
         },
         {
-          "file": "exercises/squat-barbell/dark.gif",
+          "file": "exercises/squat-barbell/man/dark.gif",
           "kind": "loop",
           "theme": "dark",
           "format": "gif",
-          "bytes": 755688,
+          "figure": "man",
+          "bytes": 954556,
           "width": 360,
           "height": 360,
-          "frames": 96,
+          "frames": 89,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.71
         },
         {
-          "file": "exercises/squat-barbell/dark-thumb.png",
+          "file": "exercises/squat-barbell/man/dark-thumb.png",
           "kind": "thumbnail",
           "theme": "dark",
           "format": "png",
-          "bytes": 9349,
+          "figure": "man",
+          "bytes": 8155,
           "width": 132,
           "height": 132
         },
         {
-          "file": "exercises/squat-barbell/dark-strip.png",
+          "file": "exercises/squat-barbell/man/dark-strip.png",
           "kind": "strip",
           "theme": "dark",
           "format": "png",
-          "bytes": 240378,
+          "figure": "man",
+          "bytes": 282042,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/squat-barbell/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 73984,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/squat-barbell/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1190486,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/squat-barbell/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10037,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/squat-barbell/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 358570,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/squat-barbell/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 114327,
+          "width": 720,
+          "height": 720,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/squat-barbell/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 808932,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/squat-barbell/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7413,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/squat-barbell/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 244902,
           "width": 2160,
           "height": 720
         }
       ],
       "history": [
+        {
+          "version": "0.0.1",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        },
         {
           "version": "0.0",
           "library": "0.1",
@@ -184,8 +348,8 @@
         "en": "Barbell Bench Press",
         "de": "Bankdrücken (Langhantel)"
       },
-      "version": "0.0",
-      "date": "2026-12-24",
+      "version": "0.0.1",
+      "date": "2026-12-26",
       "muscles": {
         "primary": [
           {
@@ -196,14 +360,14 @@
         ],
         "secondary": [
           {
-            "id": "triceps",
-            "en": "Triceps",
-            "de": "Trizeps"
-          },
-          {
             "id": "shoulders",
             "en": "Shoulders",
             "de": "Schultern"
+          },
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
           }
         ]
       },
@@ -225,91 +389,197 @@
       },
       "files": [
         {
-          "file": "exercises/bench-press-barbell/light.mp4",
+          "file": "exercises/bench-press-barbell/man/light.mp4",
           "kind": "video",
           "theme": "light",
           "format": "mp4",
-          "bytes": 197723,
-          "width": 720,
-          "height": 720,
-          "frames": 96,
+          "figure": "man",
+          "bytes": 73564,
+          "width": 360,
+          "height": 360,
+          "frames": 92,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.83
         },
         {
-          "file": "exercises/bench-press-barbell/light.gif",
+          "file": "exercises/bench-press-barbell/man/light.gif",
           "kind": "loop",
           "theme": "light",
           "format": "gif",
-          "bytes": 693006,
+          "figure": "man",
+          "bytes": 994263,
           "width": 360,
           "height": 360,
-          "frames": 96,
+          "frames": 92,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.83
         },
         {
-          "file": "exercises/bench-press-barbell/light-thumb.png",
+          "file": "exercises/bench-press-barbell/man/light-thumb.png",
           "kind": "thumbnail",
           "theme": "light",
           "format": "png",
-          "bytes": 12239,
+          "figure": "man",
+          "bytes": 14261,
           "width": 132,
           "height": 132
         },
         {
-          "file": "exercises/bench-press-barbell/light-strip.png",
+          "file": "exercises/bench-press-barbell/man/light-strip.png",
           "kind": "strip",
           "theme": "light",
           "format": "png",
-          "bytes": 249920,
+          "figure": "man",
+          "bytes": 385011,
           "width": 2160,
           "height": 720
         },
         {
-          "file": "exercises/bench-press-barbell/dark.mp4",
+          "file": "exercises/bench-press-barbell/man/dark.mp4",
           "kind": "video",
           "theme": "dark",
           "format": "mp4",
-          "bytes": 169052,
+          "figure": "man",
+          "bytes": 117023,
           "width": 720,
           "height": 720,
-          "frames": 96,
+          "frames": 92,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.83
         },
         {
-          "file": "exercises/bench-press-barbell/dark.gif",
+          "file": "exercises/bench-press-barbell/man/dark.gif",
           "kind": "loop",
           "theme": "dark",
           "format": "gif",
-          "bytes": 632991,
+          "figure": "man",
+          "bytes": 599616,
           "width": 360,
           "height": 360,
-          "frames": 96,
+          "frames": 92,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.83
         },
         {
-          "file": "exercises/bench-press-barbell/dark-thumb.png",
+          "file": "exercises/bench-press-barbell/man/dark-thumb.png",
           "kind": "thumbnail",
           "theme": "dark",
           "format": "png",
-          "bytes": 10960,
+          "figure": "man",
+          "bytes": 10480,
           "width": 132,
           "height": 132
         },
         {
-          "file": "exercises/bench-press-barbell/dark-strip.png",
+          "file": "exercises/bench-press-barbell/man/dark-strip.png",
           "kind": "strip",
           "theme": "dark",
           "format": "png",
-          "bytes": 235422,
+          "figure": "man",
+          "bytes": 274560,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/bench-press-barbell/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 68088,
+          "width": 360,
+          "height": 360,
+          "frames": 92,
+          "fps": 24,
+          "seconds": 3.83
+        },
+        {
+          "file": "exercises/bench-press-barbell/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1020339,
+          "width": 360,
+          "height": 360,
+          "frames": 92,
+          "fps": 24,
+          "seconds": 3.83
+        },
+        {
+          "file": "exercises/bench-press-barbell/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14230,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/bench-press-barbell/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 384316,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/bench-press-barbell/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 104381,
+          "width": 720,
+          "height": 720,
+          "frames": 92,
+          "fps": 24,
+          "seconds": 3.83
+        },
+        {
+          "file": "exercises/bench-press-barbell/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 580754,
+          "width": 360,
+          "height": 360,
+          "frames": 92,
+          "fps": 24,
+          "seconds": 3.83
+        },
+        {
+          "file": "exercises/bench-press-barbell/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10108,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/bench-press-barbell/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 265670,
           "width": 2160,
           "height": 720
         }
       ],
       "history": [
+        {
+          "version": "0.0.1",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        },
         {
           "version": "0.0",
           "library": "0.1",
@@ -461,36 +731,36 @@
         "en": "Deadlift",
         "de": "Kreuzheben"
       },
-      "version": "0.0",
-      "date": "2026-12-24",
+      "version": "0.0.1",
+      "date": "2026-12-26",
       "muscles": {
         "primary": [
-          {
-            "id": "hamstrings",
-            "en": "Hamstrings",
-            "de": "Beinbeuger"
-          },
           {
             "id": "glutes",
             "en": "Glutes",
             "de": "Gesäß"
-          }
-        ],
-        "secondary": [
+          },
           {
             "id": "lower back",
             "en": "Lower back",
             "de": "Unterer Rücken"
           },
           {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          },
+          {
             "id": "quads",
             "en": "Quads",
             "de": "Quadrizeps"
-          },
-          {
-            "id": "forearms",
-            "en": "Forearms",
-            "de": "Unterarme"
           }
         ]
       },
@@ -507,91 +777,197 @@
       },
       "files": [
         {
-          "file": "exercises/deadlift/light.mp4",
+          "file": "exercises/deadlift/man/light.mp4",
           "kind": "video",
           "theme": "light",
           "format": "mp4",
-          "bytes": 171745,
-          "width": 720,
-          "height": 720,
-          "frames": 96,
+          "figure": "man",
+          "bytes": 108259,
+          "width": 360,
+          "height": 360,
+          "frames": 122,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 5.08
         },
         {
-          "file": "exercises/deadlift/light.gif",
+          "file": "exercises/deadlift/man/light.gif",
           "kind": "loop",
           "theme": "light",
           "format": "gif",
-          "bytes": 654891,
+          "figure": "man",
+          "bytes": 1756309,
           "width": 360,
           "height": 360,
-          "frames": 96,
+          "frames": 122,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 5.08
         },
         {
-          "file": "exercises/deadlift/light-thumb.png",
+          "file": "exercises/deadlift/man/light-thumb.png",
           "kind": "thumbnail",
           "theme": "light",
           "format": "png",
-          "bytes": 8746,
+          "figure": "man",
+          "bytes": 10167,
           "width": 132,
           "height": 132
         },
         {
-          "file": "exercises/deadlift/light-strip.png",
+          "file": "exercises/deadlift/man/light-strip.png",
           "kind": "strip",
           "theme": "light",
           "format": "png",
-          "bytes": 200815,
+          "figure": "man",
+          "bytes": 325852,
           "width": 2160,
           "height": 720
         },
         {
-          "file": "exercises/deadlift/dark.mp4",
+          "file": "exercises/deadlift/man/dark.mp4",
           "kind": "video",
           "theme": "dark",
           "format": "mp4",
-          "bytes": 142461,
+          "figure": "man",
+          "bytes": 172253,
           "width": 720,
           "height": 720,
-          "frames": 96,
+          "frames": 122,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 5.08
         },
         {
-          "file": "exercises/deadlift/dark.gif",
+          "file": "exercises/deadlift/man/dark.gif",
           "kind": "loop",
           "theme": "dark",
           "format": "gif",
-          "bytes": 594190,
+          "figure": "man",
+          "bytes": 1178695,
           "width": 360,
           "height": 360,
-          "frames": 96,
+          "frames": 122,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 5.08
         },
         {
-          "file": "exercises/deadlift/dark-thumb.png",
+          "file": "exercises/deadlift/man/dark-thumb.png",
           "kind": "thumbnail",
           "theme": "dark",
           "format": "png",
-          "bytes": 7741,
+          "figure": "man",
+          "bytes": 7786,
           "width": 132,
           "height": 132
         },
         {
-          "file": "exercises/deadlift/dark-strip.png",
+          "file": "exercises/deadlift/man/dark-strip.png",
           "kind": "strip",
           "theme": "dark",
           "format": "png",
-          "bytes": 186236,
+          "figure": "man",
+          "bytes": 230943,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/deadlift/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 100151,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/deadlift/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1672286,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/deadlift/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9917,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/deadlift/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 315155,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/deadlift/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 156482,
+          "width": 720,
+          "height": 720,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/deadlift/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1113230,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/deadlift/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7472,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/deadlift/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 218426,
           "width": 2160,
           "height": 720
         }
       ],
       "history": [
+        {
+          "version": "0.0.1",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        },
         {
           "version": "0.0",
           "library": "0.1",
@@ -607,8 +983,8 @@
         "en": "Dumbbell Curl",
         "de": "Kurzhantel-Curl"
       },
-      "version": "0.0",
-      "date": "2026-12-24",
+      "version": "0.0.1",
+      "date": "2026-12-26",
       "muscles": {
         "primary": [
           {
@@ -638,91 +1014,197 @@
       },
       "files": [
         {
-          "file": "exercises/curl-dumbbell/light.mp4",
+          "file": "exercises/curl-dumbbell/man/light.mp4",
           "kind": "video",
           "theme": "light",
           "format": "mp4",
-          "bytes": 133464,
-          "width": 720,
-          "height": 720,
-          "frames": 96,
+          "figure": "man",
+          "bytes": 45790,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.71
         },
         {
-          "file": "exercises/curl-dumbbell/light.gif",
+          "file": "exercises/curl-dumbbell/man/light.gif",
           "kind": "loop",
           "theme": "light",
           "format": "gif",
-          "bytes": 291351,
+          "figure": "man",
+          "bytes": 415649,
           "width": 360,
           "height": 360,
-          "frames": 96,
+          "frames": 89,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.71
         },
         {
-          "file": "exercises/curl-dumbbell/light-thumb.png",
+          "file": "exercises/curl-dumbbell/man/light-thumb.png",
           "kind": "thumbnail",
           "theme": "light",
           "format": "png",
-          "bytes": 8308,
+          "figure": "man",
+          "bytes": 8345,
           "width": 132,
           "height": 132
         },
         {
-          "file": "exercises/curl-dumbbell/light-strip.png",
+          "file": "exercises/curl-dumbbell/man/light-strip.png",
           "kind": "strip",
           "theme": "light",
           "format": "png",
-          "bytes": 154811,
+          "figure": "man",
+          "bytes": 225814,
           "width": 2160,
           "height": 720
         },
         {
-          "file": "exercises/curl-dumbbell/dark.mp4",
+          "file": "exercises/curl-dumbbell/man/dark.mp4",
           "kind": "video",
           "theme": "dark",
           "format": "mp4",
-          "bytes": 111491,
+          "figure": "man",
+          "bytes": 74473,
           "width": 720,
           "height": 720,
-          "frames": 96,
+          "frames": 89,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.71
         },
         {
-          "file": "exercises/curl-dumbbell/dark.gif",
+          "file": "exercises/curl-dumbbell/man/dark.gif",
           "kind": "loop",
           "theme": "dark",
           "format": "gif",
-          "bytes": 265244,
+          "figure": "man",
+          "bytes": 273541,
           "width": 360,
           "height": 360,
-          "frames": 96,
+          "frames": 89,
           "fps": 24,
-          "seconds": 4.0
+          "seconds": 3.71
         },
         {
-          "file": "exercises/curl-dumbbell/dark-thumb.png",
+          "file": "exercises/curl-dumbbell/man/dark-thumb.png",
           "kind": "thumbnail",
           "theme": "dark",
           "format": "png",
-          "bytes": 7204,
+          "figure": "man",
+          "bytes": 6674,
           "width": 132,
           "height": 132
         },
         {
-          "file": "exercises/curl-dumbbell/dark-strip.png",
+          "file": "exercises/curl-dumbbell/man/dark-strip.png",
           "kind": "strip",
           "theme": "dark",
           "format": "png",
-          "bytes": 144085,
+          "figure": "man",
+          "bytes": 167258,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-dumbbell/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 37405,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-dumbbell/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 347881,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-dumbbell/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7983,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-dumbbell/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 201094,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-dumbbell/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 59740,
+          "width": 720,
+          "height": 720,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-dumbbell/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 226486,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-dumbbell/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 6226,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-dumbbell/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 142839,
           "width": 2160,
           "height": 720
         }
       ],
       "history": [
+        {
+          "version": "0.0.1",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        },
         {
           "version": "0.0",
           "library": "0.1",
@@ -731,6 +1213,1887 @@
         }
       ],
       "path": "exercises/curl-dumbbell"
+    },
+    {
+      "id": "barbell-high-bar-squat",
+      "name": {
+        "en": "Barbell High Bar Squat",
+        "de": "High-Bar-Kniebeuge (Langhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-26",
+      "muscles": {
+        "primary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          },
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          },
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          },
+          {
+            "id": "calves",
+            "en": "Calves",
+            "de": "Waden"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Squat",
+        "de": "Kniebeuge"
+      },
+      "files": [
+        {
+          "file": "exercises/barbell-high-bar-squat/man/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 85549,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/man/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1355578,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/man/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11113,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/man/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 415516,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/man/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 135786,
+          "width": 720,
+          "height": 720,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/man/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 945386,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/man/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 8403,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/man/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 297428,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 73510,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1158429,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10200,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 368598,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 116189,
+          "width": 720,
+          "height": 720,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 801630,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7634,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/barbell-high-bar-squat/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 256754,
+          "width": 2160,
+          "height": 720
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        }
+      ],
+      "path": "exercises/barbell-high-bar-squat"
+    },
+    {
+      "id": "barbell-full-squat-side-view",
+      "name": {
+        "en": "Barbell Full Squat (Side View)",
+        "de": "Tiefe Kniebeuge (Langhantel, Seitenansicht)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-26",
+      "muscles": {
+        "primary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          },
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          },
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          },
+          {
+            "id": "lower back",
+            "en": "Lower back",
+            "de": "Unterer Rücken"
+          },
+          {
+            "id": "calves",
+            "en": "Calves",
+            "de": "Waden"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Squat",
+        "de": "Kniebeuge"
+      },
+      "files": [
+        {
+          "file": "exercises/barbell-full-squat-side-view/man/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 86254,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/man/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1214281,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/man/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9430,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/man/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 356627,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/man/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 142104,
+          "width": 720,
+          "height": 720,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/man/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 846904,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/man/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 7507,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/man/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 271155,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 84837,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1218489,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9607,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 356192,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 137200,
+          "width": 720,
+          "height": 720,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 850797,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7600,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/barbell-full-squat-side-view/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 268675,
+          "width": 2160,
+          "height": 720
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        }
+      ],
+      "path": "exercises/barbell-full-squat-side-view"
+    },
+    {
+      "id": "glute-bridge",
+      "name": {
+        "en": "Glute Bridge",
+        "de": "Glute Bridge"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-26",
+      "muscles": {
+        "primary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Hip hinge",
+        "de": "Hüftbeuge"
+      },
+      "files": [
+        {
+          "file": "exercises/glute-bridge/man/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 89009,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/glute-bridge/man/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1608143,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/glute-bridge/man/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12851,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/glute-bridge/man/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 431736,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/glute-bridge/man/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 153527,
+          "width": 720,
+          "height": 720,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/glute-bridge/man/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1171854,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/glute-bridge/man/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9618,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/glute-bridge/man/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 296115,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/glute-bridge/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 72999,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/glute-bridge/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1331335,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/glute-bridge/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12073,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/glute-bridge/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 389900,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/glute-bridge/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 128024,
+          "width": 720,
+          "height": 720,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/glute-bridge/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 960617,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/glute-bridge/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 8988,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/glute-bridge/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 268869,
+          "width": 2160,
+          "height": 720
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        }
+      ],
+      "path": "exercises/glute-bridge"
+    },
+    {
+      "id": "lateral-raise-dumbbell",
+      "name": {
+        "en": "Dumbbell Lateral Raise",
+        "de": "Seitheben (Kurzhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-26",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "files": [
+        {
+          "file": "exercises/lateral-raise-dumbbell/man/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 59955,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/man/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 669319,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/man/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 10974,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/man/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 278404,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/man/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 86550,
+          "width": 720,
+          "height": 720,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/man/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 428418,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/man/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 8061,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/man/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 187894,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 53738,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 590657,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10441,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 254001,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 74921,
+          "width": 720,
+          "height": 720,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 363651,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7498,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/lateral-raise-dumbbell/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 167967,
+          "width": 2160,
+          "height": 720
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        }
+      ],
+      "path": "exercises/lateral-raise-dumbbell"
+    },
+    {
+      "id": "dumbbell-raise",
+      "name": {
+        "en": "Dumbbell Raise",
+        "de": "Kurzhantelheben"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-26",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "files": [
+        {
+          "file": "exercises/dumbbell-raise/man/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 59732,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/dumbbell-raise/man/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 666702,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/dumbbell-raise/man/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11054,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/dumbbell-raise/man/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 280901,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/dumbbell-raise/man/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 87218,
+          "width": 720,
+          "height": 720,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/dumbbell-raise/man/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 424736,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/dumbbell-raise/man/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 8144,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/dumbbell-raise/man/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 191042,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/dumbbell-raise/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 53334,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/dumbbell-raise/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 597891,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/dumbbell-raise/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10456,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/dumbbell-raise/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 255997,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/dumbbell-raise/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 75109,
+          "width": 720,
+          "height": 720,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/dumbbell-raise/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 361889,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/dumbbell-raise/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7570,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/dumbbell-raise/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 171347,
+          "width": 2160,
+          "height": 720
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        }
+      ],
+      "path": "exercises/dumbbell-raise"
+    },
+    {
+      "id": "curl-hammer",
+      "name": {
+        "en": "Hammer Curl",
+        "de": "Hammercurl"
+      },
+      "version": "0.0.1",
+      "date": "2026-12-26",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "files": [
+        {
+          "file": "exercises/curl-hammer/man/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 57994,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-hammer/man/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 448918,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-hammer/man/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 8651,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-hammer/man/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 235238,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-hammer/man/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 90210,
+          "width": 720,
+          "height": 720,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-hammer/man/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 297041,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-hammer/man/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 6863,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-hammer/man/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 174684,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-hammer/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 52424,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-hammer/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 418143,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-hammer/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 8468,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-hammer/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 222066,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-hammer/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 81284,
+          "width": 720,
+          "height": 720,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-hammer/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 278021,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-hammer/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 6482,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-hammer/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 159199,
+          "width": 2160,
+          "height": 720
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.1",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        }
+      ],
+      "path": "exercises/curl-hammer"
+    },
+    {
+      "id": "curl-barbell",
+      "name": {
+        "en": "Barbell Curl",
+        "de": "Langhantel-Curl"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-26",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "files": [
+        {
+          "file": "exercises/curl-barbell/man/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 79355,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-barbell/man/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 884966,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-barbell/man/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12333,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-barbell/man/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 350969,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-barbell/man/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 123490,
+          "width": 720,
+          "height": 720,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-barbell/man/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 567171,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-barbell/man/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9078,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-barbell/man/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 242676,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-barbell/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 64194,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-barbell/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 818272,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-barbell/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11516,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-barbell/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 305561,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-barbell/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 97010,
+          "width": 720,
+          "height": 720,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-barbell/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 496663,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/curl-barbell/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 8290,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-barbell/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 202830,
+          "width": 2160,
+          "height": 720
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        }
+      ],
+      "path": "exercises/curl-barbell"
+    },
+    {
+      "id": "curl-up",
+      "name": {
+        "en": "Curl-Up",
+        "de": "Curl-up"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-26",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          },
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "files": [
+        {
+          "file": "exercises/curl-up/man/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 38501,
+          "width": 360,
+          "height": 360,
+          "frames": 163,
+          "fps": 24,
+          "seconds": 6.79
+        },
+        {
+          "file": "exercises/curl-up/man/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 403349,
+          "width": 360,
+          "height": 360,
+          "frames": 163,
+          "fps": 24,
+          "seconds": 6.79
+        },
+        {
+          "file": "exercises/curl-up/man/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11125,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-up/man/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 311809,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-up/man/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "man",
+          "bytes": 62162,
+          "width": 720,
+          "height": 720,
+          "frames": 163,
+          "fps": 24,
+          "seconds": 6.79
+        },
+        {
+          "file": "exercises/curl-up/man/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 266712,
+          "width": 360,
+          "height": 360,
+          "frames": 163,
+          "fps": 24,
+          "seconds": 6.79
+        },
+        {
+          "file": "exercises/curl-up/man/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 8289,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-up/man/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "man",
+          "bytes": 195730,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-up/woman/light.mp4",
+          "kind": "video",
+          "theme": "light",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 34209,
+          "width": 360,
+          "height": 360,
+          "frames": 163,
+          "fps": 24,
+          "seconds": 6.79
+        },
+        {
+          "file": "exercises/curl-up/woman/light.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 370738,
+          "width": 360,
+          "height": 360,
+          "frames": 163,
+          "fps": 24,
+          "seconds": 6.79
+        },
+        {
+          "file": "exercises/curl-up/woman/light-thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10383,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-up/woman/light-strip.png",
+          "kind": "strip",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 282144,
+          "width": 2160,
+          "height": 720
+        },
+        {
+          "file": "exercises/curl-up/woman/dark.mp4",
+          "kind": "video",
+          "theme": "dark",
+          "format": "mp4",
+          "figure": "woman",
+          "bytes": 54570,
+          "width": 720,
+          "height": 720,
+          "frames": 163,
+          "fps": 24,
+          "seconds": 6.79
+        },
+        {
+          "file": "exercises/curl-up/woman/dark.gif",
+          "kind": "loop",
+          "theme": "dark",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 242290,
+          "width": 360,
+          "height": 360,
+          "frames": 163,
+          "fps": 24,
+          "seconds": 6.79
+        },
+        {
+          "file": "exercises/curl-up/woman/dark-thumb.png",
+          "kind": "thumbnail",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7664,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/curl-up/woman/dark-strip.png",
+          "kind": "strip",
+          "theme": "dark",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 170728,
+          "width": 2160,
+          "height": 720
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.2",
+          "date": "2026-12-26",
+          "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+        }
+      ],
+      "path": "exercises/curl-up"
     }
   ]
 }

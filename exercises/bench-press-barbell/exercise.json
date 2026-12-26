@@ -4,8 +4,8 @@
     "en": "Barbell Bench Press",
     "de": "Bankdrücken (Langhantel)"
   },
-  "version": "0.0",
-  "date": "2026-12-24",
+  "version": "0.0.1",
+  "date": "2026-12-26",
   "muscles": {
     "primary": [
       {
@@ -16,14 +16,14 @@
     ],
     "secondary": [
       {
-        "id": "triceps",
-        "en": "Triceps",
-        "de": "Trizeps"
-      },
-      {
         "id": "shoulders",
         "en": "Shoulders",
         "de": "Schultern"
+      },
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
       }
     ]
   },
@@ -45,91 +45,197 @@
   },
   "files": [
     {
-      "file": "light.mp4",
+      "file": "man/light.mp4",
       "kind": "video",
       "theme": "light",
       "format": "mp4",
-      "bytes": 197723,
-      "width": 720,
-      "height": 720,
-      "frames": 96,
+      "figure": "man",
+      "bytes": 73564,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
       "fps": 24,
-      "seconds": 4.0
+      "seconds": 3.83
     },
     {
-      "file": "light.gif",
+      "file": "man/light.gif",
       "kind": "loop",
       "theme": "light",
       "format": "gif",
-      "bytes": 693006,
+      "figure": "man",
+      "bytes": 994263,
       "width": 360,
       "height": 360,
-      "frames": 96,
+      "frames": 92,
       "fps": 24,
-      "seconds": 4.0
+      "seconds": 3.83
     },
     {
-      "file": "light-thumb.png",
+      "file": "man/light-thumb.png",
       "kind": "thumbnail",
       "theme": "light",
       "format": "png",
-      "bytes": 12239,
+      "figure": "man",
+      "bytes": 14261,
       "width": 132,
       "height": 132
     },
     {
-      "file": "light-strip.png",
+      "file": "man/light-strip.png",
       "kind": "strip",
       "theme": "light",
       "format": "png",
-      "bytes": 249920,
+      "figure": "man",
+      "bytes": 385011,
       "width": 2160,
       "height": 720
     },
     {
-      "file": "dark.mp4",
+      "file": "man/dark.mp4",
       "kind": "video",
       "theme": "dark",
       "format": "mp4",
-      "bytes": 169052,
+      "figure": "man",
+      "bytes": 117023,
       "width": 720,
       "height": 720,
-      "frames": 96,
+      "frames": 92,
       "fps": 24,
-      "seconds": 4.0
+      "seconds": 3.83
     },
     {
-      "file": "dark.gif",
+      "file": "man/dark.gif",
       "kind": "loop",
       "theme": "dark",
       "format": "gif",
-      "bytes": 632991,
+      "figure": "man",
+      "bytes": 599616,
       "width": 360,
       "height": 360,
-      "frames": 96,
+      "frames": 92,
       "fps": 24,
-      "seconds": 4.0
+      "seconds": 3.83
     },
     {
-      "file": "dark-thumb.png",
+      "file": "man/dark-thumb.png",
       "kind": "thumbnail",
       "theme": "dark",
       "format": "png",
-      "bytes": 10960,
+      "figure": "man",
+      "bytes": 10480,
       "width": 132,
       "height": 132
     },
     {
-      "file": "dark-strip.png",
+      "file": "man/dark-strip.png",
       "kind": "strip",
       "theme": "dark",
       "format": "png",
-      "bytes": 235422,
+      "figure": "man",
+      "bytes": 274560,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "woman/light.mp4",
+      "kind": "video",
+      "theme": "light",
+      "format": "mp4",
+      "figure": "woman",
+      "bytes": 68088,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "file": "woman/light.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 1020339,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "file": "woman/light-thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14230,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "woman/light-strip.png",
+      "kind": "strip",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 384316,
+      "width": 2160,
+      "height": 720
+    },
+    {
+      "file": "woman/dark.mp4",
+      "kind": "video",
+      "theme": "dark",
+      "format": "mp4",
+      "figure": "woman",
+      "bytes": 104381,
+      "width": 720,
+      "height": 720,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "file": "woman/dark.gif",
+      "kind": "loop",
+      "theme": "dark",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 580754,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "file": "woman/dark-thumb.png",
+      "kind": "thumbnail",
+      "theme": "dark",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10108,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "woman/dark-strip.png",
+      "kind": "strip",
+      "theme": "dark",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 265670,
       "width": 2160,
       "height": 720
     }
   ],
   "history": [
+    {
+      "version": "0.0.1",
+      "library": "0.2",
+      "date": "2026-12-26",
+      "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+    },
     {
       "version": "0.0",
       "library": "0.1",
