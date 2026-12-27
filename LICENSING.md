@@ -60,6 +60,12 @@ affected.
 
 **6. Law.** The law of the Federal Republic of Germany applies. Mandatory consumer protection rules are not affected.
 
+## Non-profit and open-source projects
+
+Non-profit and open-source projects may get the renders and the recolourable WebP files free of charge: the permission
+is granted per project, in writing, and the files are not passed on separately. To ask, reach out via my
+[GitHub profile](https://github.com/RobinJue).
+
 ## How to buy
 
 There is no payment link yet. Contact me via my [GitHub profile](https://github.com/RobinJue) and name the licensee; for

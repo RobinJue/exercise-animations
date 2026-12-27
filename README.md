@@ -1,6 +1,6 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-<img src="assets/banner-light.svg" alt="Exercise Animations: see which muscles do the work" width="100%">
+<img src="assets/banner-light.svg" alt="Free Exercise Animations: see which muscles do the work" width="100%">
 </picture>
 
 <!-- BEGIN version -->
@@ -11,7 +11,7 @@
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
 
-<p align="center"><sub>2026-12-26 · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/RobinJue/exercise-animations/tags">Older versions</a></sub></p>
+<p align="center"><sub>2026-12-26 · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/RobinJue/free-exercise-animations/tags">Older versions</a></sub></p>
 <!-- END version -->
 
 <!-- BEGIN hero -->
@@ -51,7 +51,7 @@
 <summary>What the numbers mean for downloads</summary>
 
 65 files per exercise and figure are more than a git repository should carry. The repository holds the eight orange ones;
-the other colours and the layered WebP come as one zip per exercise and figure on the [releases page](https://github.com/RobinJue/exercise-animations/releases).
+the other colours and the layered WebP come as one zip per exercise and figure on the [releases page](https://github.com/RobinJue/free-exercise-animations/releases).
 
 </details>
 
@@ -104,7 +104,7 @@ The figure and the background stay the same in every colour.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/squat-barbell-man-dark-strip.png"><img src="assets/readme/squat-barbell-man-light-strip.png" alt="Barbell Squat: start, halfway, end" width="100%"></picture></p>
 
-<sub>Shown here in red; the files in the repository are orange. All 8 colours and the layered WebP come as one zip per exercise and figure on the <a href="https://github.com/RobinJue/exercise-animations/releases">releases page</a>.</sub>
+<sub>Shown here in red; the files in the repository are orange. All 8 colours and the layered WebP come as one zip per exercise and figure on the <a href="https://github.com/RobinJue/free-exercise-animations/releases">releases page</a>.</sub>
 <!-- END formats -->
 
 <details>
@@ -124,12 +124,12 @@ Download the repository, or link a single file:
 
 <!-- BEGIN links -->
 ```text
-https://raw.githubusercontent.com/RobinJue/exercise-animations/main/index.json
-https://raw.githubusercontent.com/RobinJue/exercise-animations/main/exercises/squat-barbell/man/light.gif
-https://raw.githubusercontent.com/RobinJue/exercise-animations/main/exercises/squat-barbell/woman/dark.mp4
+https://raw.githubusercontent.com/RobinJue/free-exercise-animations/main/index.json
+https://raw.githubusercontent.com/RobinJue/free-exercise-animations/main/exercises/squat-barbell/man/light.gif
+https://raw.githubusercontent.com/RobinJue/free-exercise-animations/main/exercises/squat-barbell/woman/dark.mp4
 
 # the same file, pinned to a library version
-https://raw.githubusercontent.com/RobinJue/exercise-animations/v0.2/exercises/squat-barbell/man/light.gif
+https://raw.githubusercontent.com/RobinJue/free-exercise-animations/v0.2/exercises/squat-barbell/man/light.gif
 ```
 <!-- END links -->
 
@@ -174,6 +174,9 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 <td align="center" width="25%"><h3>Custom pricing</h3><b>Customisation</b><br><sub>full access to the renders<br>and source files</sub></td>
 </tr>
 </table>
+
+**Non-profit or open-source project?** You may get the renders and the recolourable WebP files for free. Just
+[reach out](https://github.com/RobinJue).
 
 ```text
 © 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0

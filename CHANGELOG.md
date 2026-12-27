@@ -39,5 +39,5 @@ First preview: barbell squat, barbell bench press, pull-up, deadlift and dumbbel
 - `deadlift` 0.0
 - `curl-dumbbell` 0.0
 
-[0.2]: https://github.com/RobinJue/exercise-animations/releases/tag/v0.2
-[0.1]: https://github.com/RobinJue/exercise-animations/releases/tag/v0.1
+[0.2]: https://github.com/RobinJue/free-exercise-animations/releases/tag/v0.2
+[0.1]: https://github.com/RobinJue/free-exercise-animations/releases/tag/v0.1
