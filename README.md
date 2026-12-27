@@ -193,6 +193,11 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 
 </details>
 
+Payments help cover some of the costs of creating and maintaining this library.
+
+[Buy me a coffee](https://buymeacoffee.com/robinjue). That is a gift, not a purchase: it unlocks nothing and is no
+licence.
+
 <p align="center"><sub>© 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0</sub></p>
 
 ---
