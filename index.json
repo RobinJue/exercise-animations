@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-27",
-          "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl. Dumbbell chest fly.",
+          "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl. Dumbbell chest fly. Push-up.",
           "added": [
             {
               "id": "leg-extension",
@@ -186,6 +186,10 @@
             },
             {
               "id": "chest-fly-dumbbell",
+              "version": "0.0.1"
+            },
+            {
+              "id": "push-up",
               "version": "0.0.1"
             }
           ],
@@ -7819,6 +7823,187 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip"
       },
       "path": "exercises/chest/chest_chest-fly_dumbbell"
+    },
+    {
+      "id": "push-up",
+      "fileName": "chest_push-up_body-weight",
+      "group": "chest",
+      "zipGroup": "chest_body-weight",
+      "name": {
+        "en": "Push-Up",
+        "de": "Liegestütz"
+      },
+      "version": "0.0.1",
+      "date": "2026-12-27",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "serratus",
+            "en": "Serratus",
+            "de": "Sägemuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 90271,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 889224,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9327,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 114173,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 79314,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 829785,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9049,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 109483,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_push-up_body-weight/chest_push-up_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 889224,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "file": "exercises/chest/chest_push-up_body-weight/chest_push-up_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9327,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_push-up_body-weight/chest_push-up_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 829785,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "file": "exercises/chest/chest_push-up_body-weight/chest_push-up_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9049,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.1",
+          "library": "0.3",
+          "date": "2026-12-27",
+          "note": "Push-up."
+        }
+      ],
+      "zip": {
+        "name": "chest_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_body-weight_0-3.zip"
+      },
+      "path": "exercises/chest/chest_push-up_body-weight"
     }
   ]
 }
