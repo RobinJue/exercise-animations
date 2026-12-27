@@ -162,7 +162,32 @@
           "version": "0.0.0"
         }
       ],
-      "removed": []
+      "removed": [],
+      "additions": [
+        {
+          "date": "2026-12-27",
+          "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl.",
+          "added": [
+            {
+              "id": "leg-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "barbell-front-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "standing-barbell-concentration-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "cable-rope-hammer-curl",
+              "version": "0.0.0"
+            }
+          ],
+          "changed": []
+        }
+      ]
     },
     {
       "version": "0.2",
@@ -6937,6 +6962,683 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_barbell_0-3.zip"
       },
       "path": "exercises/chest/chest_wide-reverse-grip-bench-press_barbell"
+    },
+    {
+      "id": "leg-extension",
+      "fileName": "legs_leg-extension_leverage-machine",
+      "group": "legs",
+      "zipGroup": "legs_leverage-machine",
+      "name": {
+        "en": "Leg Extension",
+        "de": "Beinstrecken"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-27",
+      "muscles": {
+        "primary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "lever-machine",
+          "en": "Lever machine",
+          "de": "Hebelmaschine"
+        }
+      ],
+      "movementPattern": {
+        "en": "Knee extension",
+        "de": "Kniestrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 85419,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 694635,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 16172,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 130708,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 77894,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 637237,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 16035,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 126177,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_leg-extension_leverage-machine/legs_leg-extension_leverage-machine_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 694640,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/legs/legs_leg-extension_leverage-machine/legs_leg-extension_leverage-machine_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 16187,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_leg-extension_leverage-machine/legs_leg-extension_leverage-machine_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 637242,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/legs/legs_leg-extension_leverage-machine/legs_leg-extension_leverage-machine_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 16050,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-27",
+          "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl."
+        }
+      ],
+      "zip": {
+        "name": "legs_leverage-machine_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_leverage-machine_0-3.zip"
+      },
+      "path": "exercises/legs/legs_leg-extension_leverage-machine"
+    },
+    {
+      "id": "barbell-front-raise",
+      "fileName": "shoulders_front-raise_barbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_barbell",
+      "name": {
+        "en": "Barbell Front Raise",
+        "de": "Frontheben mit Langhantel"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-27",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 84597,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 760682,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9943,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 87831,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 68950,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 656719,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9131,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 75854,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_barbell/shoulders_front-raise_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 760682,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_barbell/shoulders_front-raise_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9943,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_barbell/shoulders_front-raise_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 656719,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_barbell/shoulders_front-raise_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9131,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-27",
+          "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_barbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_front-raise_barbell"
+    },
+    {
+      "id": "standing-barbell-concentration-curl",
+      "fileName": "biceps_standing-concentration-curl_barbell",
+      "group": "biceps",
+      "zipGroup": "biceps_barbell",
+      "name": {
+        "en": "Standing Barbell Concentration Curl",
+        "de": "Konzentrationscurl mit Langhantel im Stehen"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-27",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 104744,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 901905,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12292,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 120398,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 89818,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 805635,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11838,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 108062,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_standing-concentration-curl_barbell/biceps_standing-concentration-curl_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 901905,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "file": "exercises/biceps/biceps_standing-concentration-curl_barbell/biceps_standing-concentration-curl_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12292,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_standing-concentration-curl_barbell/biceps_standing-concentration-curl_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 805635,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "file": "exercises/biceps/biceps_standing-concentration-curl_barbell/biceps_standing-concentration-curl_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11838,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-27",
+          "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl."
+        }
+      ],
+      "zip": {
+        "name": "biceps_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_standing-concentration-curl_barbell"
+    },
+    {
+      "id": "cable-rope-hammer-curl",
+      "fileName": "biceps_hammer-curl-with-rope_cable",
+      "group": "biceps",
+      "zipGroup": "biceps_cable",
+      "name": {
+        "en": "Cable Rope Hammer Curl",
+        "de": "Hammercurl am Kabelzug mit Seil"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-27",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 53970,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 355923,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11853,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 87126,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 45251,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 307514,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11830,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 81249,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_hammer-curl-with-rope_cable/biceps_hammer-curl-with-rope_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 355923,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/biceps/biceps_hammer-curl-with-rope_cable/biceps_hammer-curl-with-rope_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11853,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_hammer-curl-with-rope_cable/biceps_hammer-curl-with-rope_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 307514,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/biceps/biceps_hammer-curl-with-rope_cable/biceps_hammer-curl-with-rope_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11830,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-27",
+          "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl."
+        }
+      ],
+      "zip": {
+        "name": "biceps_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_cable_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_hammer-curl-with-rope_cable"
     }
   ]
 }

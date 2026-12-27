@@ -1,0 +1,170 @@
+{
+  "id": "standing-barbell-concentration-curl",
+  "fileName": "biceps_standing-concentration-curl_barbell",
+  "group": "biceps",
+  "zipGroup": "biceps_barbell",
+  "name": {
+    "en": "Standing Barbell Concentration Curl",
+    "de": "Konzentrationscurl mit Langhantel im Stehen"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 104744,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 901905,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 12292,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 120398,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 89818,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 805635,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11838,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 108062,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_standing-concentration-curl_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 901905,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "file": "biceps_standing-concentration-curl_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 12292,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_standing-concentration-curl_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 805635,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "file": "biceps_standing-concentration-curl_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11838,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl."
+    }
+  ],
+  "zip": {
+    "name": "biceps_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
+  }
+}

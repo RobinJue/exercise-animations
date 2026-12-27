@@ -1,0 +1,164 @@
+{
+  "id": "leg-extension",
+  "fileName": "legs_leg-extension_leverage-machine",
+  "group": "legs",
+  "zipGroup": "legs_leverage-machine",
+  "name": {
+    "en": "Leg Extension",
+    "de": "Beinstrecken"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "lever-machine",
+      "en": "Lever machine",
+      "de": "Hebelmaschine"
+    }
+  ],
+  "movementPattern": {
+    "en": "Knee extension",
+    "de": "Kniestrecken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 85419,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 694635,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 16172,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 130708,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 77894,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 637237,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 16035,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 126177,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_leg-extension_leverage-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 694640,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "legs_leg-extension_leverage-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 16187,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_leg-extension_leverage-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 637242,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "legs_leg-extension_leverage-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 16050,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl."
+    }
+  ],
+  "zip": {
+    "name": "legs_leverage-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_leverage-machine_0-3.zip"
+  }
+}

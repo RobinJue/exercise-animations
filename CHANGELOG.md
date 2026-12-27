@@ -10,6 +10,8 @@ A tag holds its version as it was first published.
 
 Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working.
 
+- 2026-12-27: Leg extension, barbell front raise, standing barbell concentration curl and cable rope hammer curl. New: `leg-extension` 0.0.0, `barbell-front-raise` 0.0.0, `standing-barbell-concentration-curl` 0.0.0, `cable-rope-hammer-curl` 0.0.0.
+
 ### Added
 
 - `one-arm-reverse-dumbbell-curl` 0.0.0
