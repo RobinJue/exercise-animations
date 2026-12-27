@@ -12,7 +12,7 @@ pictures, videos and data files in this repository.
 | --- | --- | --- | --- |
 | Personal and other non-commercial | anything | not needed | free |
 | Commercial | CC BY 4.0 | required | free |
-| Commercial | commercial licence (draft below) | not needed | 20 € once |
+| Commercial | commercial licence (draft below) | not needed | 20 € once per version |
 | Customisation: full access to the renders and the files they are made from | individual agreement | by agreement | custom pricing |
 
 Credit line:
@@ -37,15 +37,17 @@ also not by someone who received the material from a non-commercial user. It tak
 **1. Parties.** The licensor is Robin Jüngerich. The licensee is exactly one natural person or one company.
 
 **2. Scope.** The licensee receives the non-exclusive, non-transferable, non-sublicensable, worldwide and perpetual right
-to use all exercises in this repository, including ones added later, in the licensee's own products and to adapt them
-for that, for example in apps, on websites, in videos and in print. No attribution is required. Service providers may
-use the files as far as they work on those products; end customers may use the products.
+to use all exercises contained in the version of this repository named in the licence document; versions published later
+are not included. The licensee may use them in the licensee's own products and adapt them for that, for example in apps,
+on websites, in videos and in print. No attribution is required. Service providers may use the files as far as they work
+on those products; end customers may use the products.
 
 **3. Limits.** The licence does not allow selling or passing on the files themselves, unchanged or edited, as a
 collection, a template pack or stock material. Rights that everyone has under CC BY 4.0 (with attribution) are not
 affected.
 
-**4. Price.** 20 € once. The licence takes effect when payment is received.
+**4. Price.** 20 € once per version. The licence takes effect when payment is received. The licensee gets a document that
+names the licensee, the version, the date and the licence number.
 
 **5. Warranty and liability.** The material is provided as is, in particular without any assurance that the movements
 shown are technically correct; it is no substitute for training or medical advice. Warranties are excluded as far as the

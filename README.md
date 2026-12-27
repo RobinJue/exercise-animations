@@ -191,7 +191,7 @@ On a web page, follow the visitor's theme:
 <tr>
 <td align="center" width="25%"><h3>Free</h3><b>Non-commercial</b><br><sub>anything<br>no credit needed</sub></td>
 <td align="center" width="25%"><h3>Free</h3><b>Commercial, with credit</b><br><sub>use, change, share<br><a href="LICENSE">CC BY 4.0</a></sub></td>
-<td align="center" width="25%"><h3>20 € once</h3><b>Commercial, no credit</b><br><sub>in your own products</sub></td>
+<td align="center" width="25%"><h3>20 € once</h3><b>Commercial, no credit</b><br><sub>in your own products<br>for the current version</sub></td>
 <td align="center" width="25%"><h3>Custom pricing</h3><b>Customisation</b><br><sub>full access to the renders<br>and source files</sub></td>
 </tr>
 </table>
@@ -206,7 +206,8 @@ On a web page, follow the visitor's theme:
 **Credit.** Copy the line above as it is, and where the medium allows it, link to this repository and to the
 [licence](https://creativecommons.org/licenses/by/4.0/). If you changed a picture, say so.
 
-**Without credit.** One payment of 20 € covers every exercise in this repository, including the ones added later.
+**Without credit.** One payment of 20 € covers every exercise of one version of this repository: the one that is current
+when you buy it (for example 0.2), without a time limit. Later versions need a new licence.
 There is no payment link yet: to buy it, contact me via my [GitHub profile](https://github.com/RobinJue).
 
 **Customisation.** Full access to the renders and the files they are made from, to make the exercises in your own
