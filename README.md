@@ -48,7 +48,7 @@
 
 <p align="center"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
-<img src="assets/numbers-light.svg" alt="1,324 exercises × 2 figures × 64 files = 169,472 files, about 40 GB" width="100%">
+<img src="assets/numbers-light.svg" alt="1,324 exercises × 2 figures × 64 files = 169,472 files, about 28 GB" width="100%">
 </picture></p>
 
 <details>
@@ -103,10 +103,10 @@ The figure and the background stay the same in every colour.
 <!-- BEGIN formats -->
 <table>
 <tr>
-<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 3.71–7.58 s loop<br>35–112 kB<br>in the zips</sub></td>
-<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 3.71–7.58 s loop<br>250–1315 kB<br>repository and zips</sub></td>
-<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>8–15 kB<br>repository and zips</sub></td>
-<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>62–138 kB<br>in the zips</sub></td>
+<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 3.71–7.58 s loop<br>28–113 kB<br>in the zips</sub></td>
+<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 3.71–7.58 s loop<br>194–1376 kB<br>repository and zips</sub></td>
+<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–15 kB<br>repository and zips</sub></td>
+<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>49–139 kB<br>in the zips</sub></td>
 </tr>
 </table>
 
@@ -134,7 +134,7 @@ The figure and the background stay the same in every colour.
 <summary>Using the files: folders, direct links, light and dark on the web</summary>
 
 ```text
-index.json                      the whole catalogue with versions
+index.json                      the whole catalogue with versions, and the earlier pull-up preview
 CHANGELOG.md                    what changed in which version
 exercises/<group>/<name>/       <name> is <group>_<exercise>_<equipment>, for example biceps_curl_dumbbell
     exercise.json               id, names (de, en), version and history, muscles, equipment, files, its zip
@@ -161,13 +161,22 @@ https://raw.githubusercontent.com/RobinJue/free-exercise-animations/v0.3/exercis
 ```
 <!-- END links -->
 
-On a web page, follow the visitor's theme:
+On a web page:
 
 ```html
 <img src="exercises/legs/legs_squat_barbell/legs_squat_barbell_man.gif" alt="Barbell Squat" width="360" height="360">
 ```
 
-The MP4 is smaller than the GIF; take it from the zip and serve it yourself:
+To follow the visitor's light or dark theme, take both GIFs from the zip and serve them yourself:
+
+```html
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="legs_squat_barbell_man_red_dark_0-0-1.gif">
+  <img src="legs_squat_barbell_man_red_light_0-0-1.gif" alt="Barbell Squat" width="360" height="360">
+</picture>
+```
+
+The MP4 is smaller than the GIF; it comes from the zip too:
 
 ```html
 <video src="legs_squat_barbell_man_red_light_0-0-1.mp4" width="360" height="360" autoplay loop muted playsinline></video>
@@ -204,6 +213,8 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 <td align="center" valign="top" width="20%"><h3>Custom&nbsp;pricing</h3><b>Your&nbsp;own<br>version</b><br><sub>all&nbsp;renders&nbsp;and<br>source&nbsp;files</sub></td>
 </tr>
 </table>
+
+<p align="center"><sub>The 20&nbsp;€ licence has no payment link yet: <a href="https://www.robin-juengerich.com/#contact">write to me</a>.</sub></p>
 
 <p align="center"><a href="https://buymeacoffee.com/robinjue"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="48"></a></p>
 
