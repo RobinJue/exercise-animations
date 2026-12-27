@@ -1,0 +1,42 @@
+# Keeps the README's pictures of numbers current: the exercise count and the API cost.
+name: README numbers
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.json
+      - data/api-costs.json
+      - .github/scripts/readme_art.py
+      - .github/workflows/readme.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-numbers
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      # A push made with the built-in token starts no workflow, so this commit cannot loop.
+      - name: Redraw and commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            python3 .github/scripts/readme_art.py .
+            git add README.md assets
+            git diff --cached --quiet && exit 0
+            git commit -q -m "README: numbers updated"
+            git push -q origin HEAD:main && exit 0
+            git fetch -q origin main && git reset -q --hard origin/main
+          done
+          exit 1

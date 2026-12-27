@@ -39,7 +39,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="Roadmap: 1, in progress, all 1,324 animations, woman and man, in a new anatomical look; 2, started, eight colours; 3, started, a layered WebP" width="100%">
+<img src="assets/roadmap-light.svg" alt="13 of 1,324 exercises (1.0 %), woman and man · 1 with one figure so far" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -209,6 +209,6 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/api-costs-dark.svg">
-<img src="assets/api-costs-light.svg" alt="$2,251 of agent work at API list prices; still to come an estimated $9,413 at list prices" width="100%">
+<img src="assets/api-costs-light.svg" alt="$2,754 of agent work at API list prices; still to come an estimated $6,520 at list prices (as of 27 Dec 2026)" width="100%">
 </picture>
 <!-- api-costs:end -->
