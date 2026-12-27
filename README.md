@@ -39,7 +39,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="13 of 1,324 exercises (1.0 %), woman and man · 1 with one figure so far" width="100%">
+<img src="assets/roadmap-light.svg" alt="13 of 1,324 exercises (1.0 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
