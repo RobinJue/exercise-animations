@@ -176,7 +176,7 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 </table>
 
 **Non-profit or open-source project?** You may get the renders and the recolourable WebP files for free. Just
-[reach out](https://github.com/RobinJue).
+[reach out](https://www.robin-juengerich.com/#contact).
 
 ```text
 © 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0
@@ -190,11 +190,11 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 
 **Without credit.** One payment of 20 € covers every exercise of one version of this repository: the one that is current
 when you buy it (for example 0.2), without a time limit. Later versions need a new licence.
-There is no payment link yet: to buy it, contact me via my [GitHub profile](https://github.com/RobinJue).
+There is no payment link yet: to buy it, contact me via my [contact form](https://www.robin-juengerich.com/#contact).
 
 **Customisation.** Full access to the renders and the files they are made from, to make the exercises in your own
 colours, poses, figure or look, is priced per project, by agreement. Ask via my
-[GitHub profile](https://github.com/RobinJue).
+[contact form](https://www.robin-juengerich.com/#contact).
 
 The details, and the draft of the commercial licence, are in [LICENSING.md](LICENSING.md).
 

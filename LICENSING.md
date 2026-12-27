@@ -64,9 +64,9 @@ affected.
 
 Non-profit and open-source projects may get the renders and the recolourable WebP files free of charge: the permission
 is granted per project, in writing, and the files are not passed on separately. To ask, reach out via my
-[GitHub profile](https://github.com/RobinJue).
+[contact form](https://www.robin-juengerich.com/#contact).
 
 ## How to buy
 
-There is no payment link yet. Contact me via my [GitHub profile](https://github.com/RobinJue) and name the licensee; for
+There is no payment link yet. Contact me via my [contact form](https://www.robin-juengerich.com/#contact) and name the licensee; for
 customisation, say what you want to change.
