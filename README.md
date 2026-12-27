@@ -168,11 +168,11 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 
 <table>
 <tr>
-<td align="center" width="20%"><h3>Free</h3><b>Non&#8209;commercial</b><br><sub>anything<br>no credit needed</sub></td>
-<td align="center" width="20%"><h3>Free</h3><b>Non&#8209;profit or open source</b><br><sub>also the renders and<br>recolourable WebP files<br><a href="https://www.robin-juengerich.com/#contact">just reach out</a></sub></td>
-<td align="center" width="20%"><h3>Free</h3><b>Commercial, with credit</b><br><sub>use, change, share<br><a href="LICENSE">CC BY 4.0</a></sub></td>
-<td align="center" width="20%"><h3>20 € once</h3><b>Commercial, no credit</b><br><sub>in your own products<br>for the current version</sub></td>
-<td align="center" width="20%"><h3>Custom pricing</h3><b>Customisation</b><br><sub>full access to the renders<br>and source files</sub></td>
+<td align="center" valign="top" width="20%"><h3>Free</h3><b>Non&#8209;commercial<br>use</b><br><sub>anything&nbsp;goes<br>no&nbsp;credit&nbsp;needed</sub></td>
+<td align="center" valign="top" width="20%"><h3>Free</h3><b>Non&#8209;profit&nbsp;or<br>open&nbsp;source</b><br><sub>plus&nbsp;renders&nbsp;and<br>recolourable&nbsp;WebP<br><a href="https://www.robin-juengerich.com/#contact">just&nbsp;reach&nbsp;out</a></sub></td>
+<td align="center" valign="top" width="20%"><h3>Free</h3><b>Commercial,<br>with&nbsp;credit</b><br><sub>use,&nbsp;change,&nbsp;share<br><a href="LICENSE">CC&nbsp;BY&nbsp;4.0</a></sub></td>
+<td align="center" valign="top" width="20%"><h3>20&nbsp;€&nbsp;once</h3><b>Commercial,<br>no&nbsp;credit</b><br><sub>in&nbsp;your&nbsp;own&nbsp;products<br>for&nbsp;the&nbsp;current&nbsp;version</sub></td>
+<td align="center" valign="top" width="20%"><h3>Custom&nbsp;pricing</h3><b>Your&nbsp;own<br>version</b><br><sub>all&nbsp;renders&nbsp;and<br>source&nbsp;files</sub></td>
 </tr>
 </table>
 
