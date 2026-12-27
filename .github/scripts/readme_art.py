@@ -15,18 +15,17 @@ import sys
 
 PLANNED = 1324  # exercises the library is meant to hold: the one place this number is written
 RED = "#E5484D"
+SOFT_RED = "#F59CA0"  # where the bar's gradient starts
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
-LOOKS = {"light": {"bg": "#FFF7F0", "ink": "#1F2328", "mute": "#59636E", "track": "#E4D9CF", "rows": "#EFE4DA"},
-         "dark": {"bg": "#161B22", "ink": "#F0F6FC", "mute": "#9198A1", "track": "#30363D", "rows": "#30363D"}}
-BAR_X, BAR_WIDTH, BAR_MIN = 40, 800, 12  # BAR_MIN: the narrowest fill that still has a rounded end
+LOOKS = {"light": {"bg": "#FFF7F0", "ink": "#1F2328", "mute": "#59636E", "track": "#F7ECE3", "edge": "#EADBCF", "rows": "#EFE4DA"},
+         "dark": {"bg": "#161B22", "ink": "#F0F6FC", "mute": "#9198A1", "track": "#10151B", "edge": "#2B323B", "rows": "#30363D"}}
+BAR_X, BAR_Y, BAR_WIDTH, BAR_HEIGHT = 40, 110, 800, 20
+BAR_MIN = BAR_HEIGHT  # the narrowest fill that still has two round ends
 MODEL_COLOURS = ["#F07A1E", "#2F7BEA", "#8B5CF6", "#30B36B", "#14937A", "#E64C9A"]
 
 
 def count(index):
-    """(exercises, how many of them have one figure only)"""
-    exercises = index["exercises"]
-    single = sum(not {"man", "woman"} <= {f.get("figure") for f in e["files"]} for e in exercises)
-    return len(exercises), single
+    return len(index["exercises"])
 
 
 def percent(n, total=PLANNED):
@@ -44,34 +43,46 @@ def bar_width(n, total=PLANNED):
     return 0 if n <= 0 else max(BAR_MIN, BAR_WIDTH * min(n, total) / total)
 
 
-def figures_line(n, single):
-    return "woman and man" + (f" · {single:,} with one figure so far" if single else "")
+def bar_title(n):
+    return f"{n:,} of {PLANNED:,} exercises ({percent(n)} %)"
 
 
-def bar_title(n, single):
-    return f"{n:,} of {PLANNED:,} exercises ({percent(n)} %), {figures_line(n, single)}"
-
-
-def bar(look, n, single):
-    title = bar_title(n, single)
-    width = bar_width(n)
-    fill = "" if not width else (
-        f'<rect class="fill" x="{BAR_X}" y="150" width="{width:.1f}" height="48" rx="6" fill="{RED}"/>\n')
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" width="880" height="270" role="img" '
+def bar(look, n):
+    """A slim pill filled from the left, with a dot at its tip that pulses once the bar has filled."""
+    title = bar_title(n)
+    width, half = bar_width(n), BAR_HEIGHT / 2
+    pill = f'x="{BAR_X}" y="{BAR_Y}" width="{BAR_WIDTH}" height="{BAR_HEIGHT}" rx="{half:g}"'
+    fill = ""
+    if width:
+        tip, middle = BAR_X + width - half, BAR_Y + half
+        fill = (f'<g clip-path="url(#clip)"><rect class="fill" x="{BAR_X}" y="{BAR_Y}" width="{width:.1f}" '
+                f'height="{BAR_HEIGHT}" rx="{half:g}" fill="url(#red)"/></g>\n'
+                f'<g class="tip"><circle class="pulse" cx="{tip:.1f}" cy="{middle:g}" r="22" fill="url(#glow)"/>'
+                f'<circle cx="{tip:.1f}" cy="{middle:g}" r="4.5" fill="#FFFFFF"/></g>\n')
+    slide, travel = "cubic-bezier(.2,.6,.2,1)", max(width - BAR_HEIGHT, 0)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170" role="img" '
             f'aria-label="{title}">\n<title>{title}</title>\n<style>\n'
             f"text{{font-family:{FONT};font-weight:600;font-variant-numeric:tabular-nums}}\n"
             f'.i{{fill:{look["ink"]}}}.m{{fill:{look["mute"]}}}.b{{font-weight:800}}\n'
-            # the end state is the drawing itself: the animation only starts it from zero
-            f"@keyframes fill{{from{{transform:scaleX(0)}}}}\n"
-            f".fill{{transform-origin:{BAR_X}px 0;animation:fill 2s cubic-bezier(.2,.6,.2,1)}}\n"
+            # the end state is the drawing itself: the animations only start it from zero
+            f"@keyframes fill{{from{{transform:translateX({-width:.1f}px)}}}}\n"
+            f"@keyframes tip{{from{{transform:translateX({-travel:.1f}px)}}}}\n"
+            "@keyframes pulse{50%{opacity:.35}}\n"
+            f".fill{{animation:fill 2s {slide}}}.tip{{animation:tip 2s {slide}}}"
+            ".pulse{animation:pulse 2.4s ease-in-out 2s infinite}\n"
             "@media (prefers-reduced-motion:reduce){*{animation:none!important}}\n</style>\n"
-            f'<rect width="880" height="270" rx="20" fill="{look["bg"]}"/>\n'
-            f'<text class="i" x="{BAR_X}" y="114"><tspan class="b" font-size="96">{n:,}</tspan>'
-            f'<tspan font-size="36" dx="14">of {PLANNED:,} exercises</tspan></text>\n'
-            f'<text class="b" x="840" y="114" font-size="72" text-anchor="end" fill="{RED}">{percent(n)} %</text>\n'
-            f'<rect x="{BAR_X}" y="150" width="{BAR_WIDTH}" height="48" rx="6" fill="{look["track"]}"/>\n'
-            f"{fill}"
-            f'<text class="m" x="{BAR_X}" y="244" font-size="34">{figures_line(n, single)}</text>\n</svg>\n')
+            f'<defs><linearGradient id="red"><stop offset="0" stop-color="{SOFT_RED}"/>'
+            f'<stop offset="1" stop-color="{RED}"/></linearGradient>'
+            f'<radialGradient id="glow"><stop offset="0" stop-color="{RED}" stop-opacity=".75"/>'
+            f'<stop offset="1" stop-color="{RED}" stop-opacity="0"/></radialGradient>'
+            f'<clipPath id="clip"><rect {pill}/></clipPath></defs>\n'
+            f'<rect width="880" height="170" rx="20" fill="{look["bg"]}"/>\n'
+            f'<text class="i" x="{BAR_X}" y="83"><tspan class="b" font-size="60">{n:,}</tspan>'
+            f'<tspan class="m" font-size="30" dx="12">of {PLANNED:,} exercises</tspan></text>\n'
+            f'<text class="b" x="840" y="83" font-size="60" text-anchor="end" fill="{RED}">{percent(n)} %</text>\n'
+            f'<rect x="{BAR_X + .5}" y="{BAR_Y + .5}" width="{BAR_WIDTH - 1}" height="{BAR_HEIGHT - 1}" '
+            f'rx="{half - .5:g}" fill="{look["track"]}" stroke="{look["edge"]}"/>\n'
+            f"{fill}</svg>\n")
 
 
 def day(iso):
@@ -155,14 +166,14 @@ def replace_once(text, pattern, new, what):
 def update(library):
     """Redraws from the library's own files; returns the names of the files that changed."""
     with open(os.path.join(library, "index.json"), encoding="utf-8") as f:
-        n, single = count(json.load(f))
-    changed = draw(library, "roadmap", bar, n, single)
+        n = count(json.load(f))
+    changed = draw(library, "roadmap", bar, n)
     readme = os.path.join(library, "README.md")
     with open(readme, encoding="utf-8") as f:
         text = f.read()
     text = replace_once(text, r'<img alt="exercises: [^"]*" src="[^"]*">', lambda m: badge(n), "exercises badge")
     text = replace_once(text, r'(<img src="assets/roadmap-light\.svg" alt=")[^"]*',
-                        lambda m: m.group(1) + bar_title(n, single), "roadmap picture")
+                        lambda m: m.group(1) + bar_title(n), "roadmap picture")
     path = os.path.join(library, "data", "api-costs.json")
     if os.path.isfile(path):
         with open(path, encoding="utf-8") as f:
