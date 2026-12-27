@@ -10,11 +10,12 @@ This is a summary in plain words. The binding texts are [LICENSE](LICENSE) (Crea
 International), the additional permission below and, once concluded, the commercial licence. "The material" means the
 pictures, videos and data files in this repository.
 
-## The three cases
+## The cases
 
 | Use | Terms | Credit | Price |
 | --- | --- | --- | --- |
 | Personal and other non-commercial | anything | not needed | free |
+| Non-profit or open-source project: also the renders and the recolourable WebP files | permission per project, in writing ([below](#non-profit-and-open-source-projects)) | not needed | free |
 | Commercial | CC BY 4.0 | required | free |
 | Commercial | commercial licence (draft below) | not needed | 20 € once per version |
 | Customisation: full access to the renders and the files they are made from | individual agreement | by agreement | custom pricing |

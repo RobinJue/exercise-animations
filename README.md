@@ -168,15 +168,15 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>Free</h3><b>Non-commercial</b><br><sub>anything<br>no credit needed</sub></td>
-<td align="center" width="25%"><h3>Free</h3><b>Commercial, with credit</b><br><sub>use, change, share<br><a href="LICENSE">CC BY 4.0</a></sub></td>
-<td align="center" width="25%"><h3>20 € once</h3><b>Commercial, no credit</b><br><sub>in your own products<br>for the current version</sub></td>
-<td align="center" width="25%"><h3>Custom pricing</h3><b>Customisation</b><br><sub>full access to the renders<br>and source files</sub></td>
+<td align="center" width="20%"><h3>Free</h3><b>Non-commercial</b><br><sub>anything<br>no credit needed</sub></td>
+<td align="center" width="20%"><h3>Free</h3><b>Non-profit or open source</b><br><sub>also the renders and<br>recolourable WebP files<br><a href="https://www.robin-juengerich.com/#contact">just reach out</a></sub></td>
+<td align="center" width="20%"><h3>Free</h3><b>Commercial, with credit</b><br><sub>use, change, share<br><a href="LICENSE">CC BY 4.0</a></sub></td>
+<td align="center" width="20%"><h3>20 € once</h3><b>Commercial, no credit</b><br><sub>in your own products<br>for the current version</sub></td>
+<td align="center" width="20%"><h3>Custom pricing</h3><b>Customisation</b><br><sub>full access to the renders<br>and source files</sub></td>
 </tr>
 </table>
 
-**Non-profit or open-source project?** You may get the renders and the recolourable WebP files for free. Just
-[reach out](https://www.robin-juengerich.com/#contact).
+<p align="center"><a href="https://buymeacoffee.com/robinjue"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="48"></a></p>
 
 ```text
 © 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0
@@ -199,9 +199,6 @@ colours, poses, figure or look, is priced per project, by agreement. Ask via my
 The details, and the draft of the commercial licence, are in [LICENSING.md](LICENSING.md).
 
 </details>
-
-[Buy me a coffee](https://buymeacoffee.com/robinjue). That is a gift, not a purchase: it unlocks nothing and is no
-licence.
 
 <p align="center"><sub>© 2026 Robin Jüngerich · Exercise Animations · CC BY 4.0</sub></p>
 
