@@ -79,10 +79,16 @@ def day(iso):
     return f"{d.day} {d:%b %Y}"
 
 
+def about(usd):
+    """An estimate as it is shown: to hundreds, from 10,000 on to thousands."""
+    step = 100 if round(usd / 100) * 100 < 10_000 else 1000
+    return f"~${round(usd / step) * step:,}"
+
+
 def cost_title(data):
     estimate = data["estimate"]
     return (f"${data['total']:,.0f} of agent work at API list prices"
-            + (f"; still to come an estimated ${estimate:,.0f} at list prices" if estimate else "")
+            + (f"; still to come, estimated, + {about(estimate)} at list prices" if estimate else "")
             + f" (as of {day(data['date'])})")
 
 
@@ -94,7 +100,7 @@ def costs(look, data):
     title = cost_title(data)
     heads = [(40, f"${total:,.0f}", "so far, at API list prices")]
     if estimate:
-        heads.append((480, f"≈ ${estimate:,.0f}", "still to come, estimated"))
+        heads.append((480, f"+ {about(estimate)}", "still to come, estimated"))
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 {height}" width="880" height="{height}" role="img" aria-label="{title}">',
            f"<title>{title}</title>",
            f"<style>text{{font-family:{FONT};font-weight:600}}"
