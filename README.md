@@ -5,31 +5,35 @@
 
 <!-- BEGIN version -->
 <p align="center">
-<a href="CHANGELOG.md"><img alt="version: 0.2" src="https://img.shields.io/badge/version-0.2-F07A1E"></a>
-<img alt="exercises: 13 of 1,324" src="https://img.shields.io/badge/exercises-13%20of%201%2C324-555555">
+<a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
+<img alt="exercises: 37 of 1,324" src="https://img.shields.io/badge/exercises-37%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
 
-<p align="center"><sub>2026-12-26 · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/RobinJue/free-exercise-animations/tags">Older versions</a></sub></p>
+<p align="center"><sub>2026-12-27 · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/RobinJue/free-exercise-animations/tags">Older versions</a></sub></p>
 <!-- END version -->
 
 <!-- BEGIN hero -->
 <p align="center">
-<a href="exercises/glute-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-man-dark.gif"><img src="assets/readme/glute-bridge-man-light.gif" alt="Glute Bridge, man" width="18%"></picture></a>
-<a href="exercises/deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/deadlift-man-dark.gif"><img src="assets/readme/deadlift-man-light.gif" alt="Deadlift, man" width="18%"></picture></a>
-<a href="exercises/bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-man-dark.gif"><img src="assets/readme/bench-press-barbell-man-light.gif" alt="Barbell Bench Press, man" width="18%"></picture></a>
-<a href="exercises/lateral-raise-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-man-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-man-light.gif" alt="Dumbbell Lateral Raise, man" width="18%"></picture></a>
-<a href="exercises/curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-dumbbell-man-dark.gif"><img src="assets/readme/curl-dumbbell-man-light.gif" alt="Dumbbell Curl, man" width="18%"></picture></a><br>
-<a href="exercises/glute-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-woman-dark.gif"><img src="assets/readme/glute-bridge-woman-light.gif" alt="Glute Bridge, woman" width="18%"></picture></a>
-<a href="exercises/deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/deadlift-woman-dark.gif"><img src="assets/readme/deadlift-woman-light.gif" alt="Deadlift, woman" width="18%"></picture></a>
-<a href="exercises/bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-woman-dark.gif"><img src="assets/readme/bench-press-barbell-woman-light.gif" alt="Barbell Bench Press, woman" width="18%"></picture></a>
-<a href="exercises/lateral-raise-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-woman-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-woman-light.gif" alt="Dumbbell Lateral Raise, woman" width="18%"></picture></a>
-<a href="exercises/curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-dumbbell-woman-dark.gif"><img src="assets/readme/curl-dumbbell-woman-light.gif" alt="Dumbbell Curl, woman" width="18%"></picture></a>
+<a href="exercises/legs/legs_glute-bridge_body-weight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-man-dark.gif"><img src="assets/readme/glute-bridge-man-light.gif" alt="Glute Bridge, man" width="18%"></picture></a>
+<a href="exercises/legs/legs_deadlift_barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/deadlift-man-dark.gif"><img src="assets/readme/deadlift-man-light.gif" alt="Deadlift, man" width="18%"></picture></a>
+<a href="exercises/chest/chest_bench-press_barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-man-dark.gif"><img src="assets/readme/bench-press-barbell-man-light.gif" alt="Barbell Bench Press, man" width="18%"></picture></a>
+<a href="exercises/shoulders/shoulders_lateral-raise_dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-man-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-man-light.gif" alt="Dumbbell Lateral Raise, man" width="18%"></picture></a>
+<a href="exercises/biceps/biceps_curl_cable"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-cable-man-dark.gif"><img src="assets/readme/curl-cable-man-light.gif" alt="Cable Curl, man" width="18%"></picture></a><br>
+<a href="exercises/legs/legs_glute-bridge_body-weight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-woman-dark.gif"><img src="assets/readme/glute-bridge-woman-light.gif" alt="Glute Bridge, woman" width="18%"></picture></a>
+<a href="exercises/legs/legs_deadlift_barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/deadlift-woman-dark.gif"><img src="assets/readme/deadlift-woman-light.gif" alt="Deadlift, woman" width="18%"></picture></a>
+<a href="exercises/chest/chest_bench-press_barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-woman-dark.gif"><img src="assets/readme/bench-press-barbell-woman-light.gif" alt="Barbell Bench Press, woman" width="18%"></picture></a>
+<a href="exercises/shoulders/shoulders_lateral-raise_dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-woman-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-woman-light.gif" alt="Dumbbell Lateral Raise, woman" width="18%"></picture></a>
+<a href="exercises/biceps/biceps_curl_cable"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-cable-woman-dark.gif"><img src="assets/readme/curl-cable-woman-light.gif" alt="Cable Curl, woman" width="18%"></picture></a>
 </p>
 <!-- END hero -->
 
 <p align="center"><sub><img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-E5484D?style=flat-square" alt=""> primary muscles · <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F2A3A6?style=flat-square" alt=""> secondary muscles.</sub></p>
+
+<!-- BEGIN featured -->
+
+<!-- END featured -->
 
 <p align="center">
 <a href="#roadmap">Roadmap</a> · <a href="#colours">Colours</a> · <a href="#formats">Formats</a> · <a href="#licence">Licence</a> · <a href="#api-cost-of-the-exercise-library">API cost</a>
@@ -39,19 +43,20 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="13 of 1,324 exercises (1.0 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="37 of 1,324 exercises (2.8 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
-<img src="assets/numbers-light.svg" alt="1,324 exercises × 2 figures × 65 files = 172,120 files, about 40 GB" width="100%">
+<img src="assets/numbers-light.svg" alt="1,324 exercises × 2 figures × 64 files = 169,472 files, about 40 GB" width="100%">
 </picture></p>
 
 <details>
 <summary>What the numbers mean for downloads</summary>
 
-65 files per exercise and figure are more than a git repository should carry. The repository holds the eight orange ones;
-the other colours and the layered WebP come as one zip per exercise and figure on the [releases page](https://github.com/RobinJue/free-exercise-animations/releases).
+64 files per exercise and figure are more than a git repository should carry. The repository holds the red GIF and a
+small still; every colour and format comes in zips by muscle group and equipment on the
+[releases page](https://github.com/RobinJue/free-exercise-animations/releases).
 
 </details>
 
@@ -63,13 +68,16 @@ layers, not colours: the body, the primary muscles and the secondary muscles, ea
 the figure. An app turns it into the picture with a single colour matrix (Core Image on iOS, `ColorMatrix` on Android):
 grey body, any highlight colour, over a light or dark background.
 
+It comes with the [20 € licence](#licence), or free for non-profit and open-source projects by written permission
+([LICENSING.md](LICENSING.md#non-profit-and-open-source-projects)); it is not in this repository or its zips.
+
 </details>
 
 ## Colours
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/colours-dark.svg">
-<img src="assets/colours-light.svg" alt="Eight colours: orange (default), red, yellow, green, teal, blue, purple and pink" width="100%">
+<img src="assets/colours-light.svg" alt="Eight colours: red (default), orange, yellow, green, teal, blue, purple and pink" width="100%">
 </picture>
 
 <details>
@@ -77,8 +85,8 @@ grey body, any highlight colour, over a light or dark background.
 
 | Colour | Primary | Secondary |
 | --- | --- | --- |
-| Orange (default) | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F07A1E?style=flat-square" alt=""> `#F07A1E` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F7BC8E?style=flat-square" alt=""> `#F7BC8E` |
-| Red | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-E5484D?style=flat-square" alt=""> `#E5484D` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F2A3A6?style=flat-square" alt=""> `#F2A3A6` |
+| Red (default) | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-E5484D?style=flat-square" alt=""> `#E5484D` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F2A3A6?style=flat-square" alt=""> `#F2A3A6` |
+| Orange | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F07A1E?style=flat-square" alt=""> `#F07A1E` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F7BC8E?style=flat-square" alt=""> `#F7BC8E` |
 | Yellow | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-EBC500?style=flat-square" alt=""> `#EBC500` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-F5E280?style=flat-square" alt=""> `#F5E280` |
 | Green | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-30B36B?style=flat-square" alt=""> `#30B36B` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-97D9B5?style=flat-square" alt=""> `#97D9B5` |
 | Teal | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-14937A?style=flat-square" alt=""> `#14937A` | <img src="https://img.shields.io/badge/%E2%80%83%E2%80%83-89C9BC?style=flat-square" alt=""> `#89C9BC` |
@@ -95,16 +103,31 @@ The figure and the background stay the same in every colour.
 <!-- BEGIN formats -->
 <table>
 <tr>
-<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360 / 720 × 720</b><br>24 fps · 3.71–6.79 s loop<br>34–172 kB<br><code>&lt;man|woman&gt;/&lt;theme&gt;.mp4</code></sub></td>
-<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 3.71–6.79 s loop<br>226–1756 kB<br><code>&lt;man|woman&gt;/&lt;theme&gt;.gif</code></sub></td>
-<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–14 kB<br><code>&lt;man|woman&gt;/&lt;theme&gt;-thumb.png</code></sub></td>
-<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>2160 × 720</b><br>still<br>143–432 kB<br><code>&lt;man|woman&gt;/&lt;theme&gt;-strip.png</code></sub></td>
+<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 3.71–7.58 s loop<br>35–112 kB<br>in the zips</sub></td>
+<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 3.71–7.58 s loop<br>250–1315 kB<br>repository and zips</sub></td>
+<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>8–15 kB<br>repository and zips</sub></td>
+<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>62–138 kB<br>in the zips</sub></td>
 </tr>
 </table>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/squat-barbell-man-dark-strip.png"><img src="assets/readme/squat-barbell-man-light-strip.png" alt="Barbell Squat: start, halfway, end" width="100%"></picture></p>
 
-<sub>Shown here in red; the files in the repository are orange. All 8 colours and the layered WebP come as one zip per exercise and figure on the <a href="https://github.com/RobinJue/free-exercise-animations/releases">releases page</a>.</sub>
+<sub>The repository holds the red GIF and still of each figure. All 8 colours, light and dark, in all four formats come in the zips on the <a href="https://github.com/RobinJue/free-exercise-animations/releases">releases page</a>.</sub>
+
+<details>
+<summary>The zips, by muscle group and equipment</summary>
+
+- biceps · barbell: [biceps_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip)
+- biceps · cable: [biceps_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_cable_0-3.zip)
+- biceps · dumbbell: [biceps_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip)
+- chest · barbell: [chest_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_barbell_0-3.zip)
+- chest · dumbbell: [chest_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip)
+- core · body-weight: [core_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip)
+- legs · barbell: [legs_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip)
+- legs · body-weight: [legs_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip)
+- shoulders · dumbbell: [shoulders_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip)
+
+</details>
 <!-- END formats -->
 
 <details>
@@ -113,37 +136,41 @@ The figure and the background stay the same in every colour.
 ```text
 index.json                      the whole catalogue with versions
 CHANGELOG.md                    what changed in which version
-exercises/<id>/exercise.json    names (de, en), version and history, muscles, equipment, movement pattern, files
-exercises/<id>/<man|woman>/     the pictures of one figure, in orange: <theme>*, the same names in every folder
-exercises/pull-up/<theme>*      the earlier preview look has one figure and no folder for it
+exercises/<group>/<name>/       <name> is <group>_<exercise>_<equipment>, for example biceps_curl_dumbbell
+    exercise.json               id, names (de, en), version and history, muscles, equipment, files, its zip
+    <name>_<man|woman>.gif          the animation, in red
+    <name>_<man|woman>_thumb.png    the still
+exercises/pull-up/<theme>*      the earlier preview look: one figure, its own names
 
-<id>-<man|woman>.zip            on the releases page: <colour>-<theme>* in the other seven colours, the layered WebP
+<group>_<equipment>_<version>.zip   on the releases page: <name>/<man|woman>/ with
+    <name>_<man|woman>_<colour>_<light|dark>_<exercise version>.mp4, .gif, _thumb.png, _strip.png
 ```
+
+A release carries the zips that changed with it; `exercise.json` and `index.json` name the current one.
 
 Download the repository, or link a single file:
 
 <!-- BEGIN links -->
 ```text
 https://raw.githubusercontent.com/RobinJue/free-exercise-animations/main/index.json
-https://raw.githubusercontent.com/RobinJue/free-exercise-animations/main/exercises/squat-barbell/man/light.gif
-https://raw.githubusercontent.com/RobinJue/free-exercise-animations/main/exercises/squat-barbell/woman/dark.mp4
+https://raw.githubusercontent.com/RobinJue/free-exercise-animations/main/exercises/legs/legs_squat_barbell/legs_squat_barbell_man.gif
+https://raw.githubusercontent.com/RobinJue/free-exercise-animations/main/exercises/legs/legs_squat_barbell/legs_squat_barbell_woman_thumb.png
 
 # the same file, pinned to a library version
-https://raw.githubusercontent.com/RobinJue/free-exercise-animations/v0.2/exercises/squat-barbell/man/light.gif
+https://raw.githubusercontent.com/RobinJue/free-exercise-animations/v0.3/exercises/legs/legs_squat_barbell/legs_squat_barbell_man.gif
 ```
 <!-- END links -->
 
 On a web page, follow the visitor's theme:
 
 ```html
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="exercises/squat-barbell/man/dark.gif">
-  <img src="exercises/squat-barbell/man/light.gif" alt="Barbell Squat" width="360" height="360">
-</picture>
+<img src="exercises/legs/legs_squat_barbell/legs_squat_barbell_man.gif" alt="Barbell Squat" width="360" height="360">
 ```
 
+The MP4 is smaller than the GIF; take it from the zip and serve it yourself:
+
 ```html
-<video src="exercises/squat-barbell/man/light.mp4" width="360" height="360" autoplay loop muted playsinline></video>
+<video src="legs_squat_barbell_man_red_light_0-0-1.mp4" width="360" height="360" autoplay loop muted playsinline></video>
 ```
 
 </details>
@@ -151,12 +178,14 @@ On a web page, follow the visitor's theme:
 <details>
 <summary>Versions: how the library and each exercise are numbered</summary>
 
-- The **library** has a version `MAJOR.MINOR`. MAJOR goes up when all exercises are redone (a new look), MINOR when
-  single exercises change.
+- The **library** has a version `MAJOR.MINOR`. It changes when the library itself gets something new: MAJOR when all
+  exercises are redone (a new look), MINOR for a new feature, layout or format. New and redrawn exercises are added to
+  the current version.
 - Each **exercise** has its own version `a.b.c`: a for a new look or figure, b for a muscle-map update that affects it,
   c for its own changes. Versions starting with `0.` are previews. Its history is in its `exercise.json`.
-- Every library version is a git tag (`v0.1`, …) with a release. Older files are reachable there. Versions starting
-  with `0.` are previews.
+- Every library version is a git tag (`v0.1`, …) with a release. The tag stays where it was set, so exercises added
+  to a version afterwards are on the main branch and in that release's zips, not at the tag. Versions starting with
+  `0.` are previews.
 
 </details>
 
@@ -171,7 +200,7 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 <td align="center" valign="top" width="20%"><h3>Free</h3><b>Non&#8209;commercial<br>use</b><br><sub>anything&nbsp;goes<br>no&nbsp;credit&nbsp;needed</sub></td>
 <td align="center" valign="top" width="20%"><h3>Free</h3><b>Non&#8209;profit&nbsp;or<br>open&nbsp;source</b><br><sub>plus&nbsp;renders&nbsp;and<br>recolourable&nbsp;WebP<br><a href="https://www.robin-juengerich.com/#contact">just&nbsp;reach&nbsp;out</a></sub></td>
 <td align="center" valign="top" width="20%"><h3>Free</h3><b>Commercial,<br>with&nbsp;credit</b><br><sub>use,&nbsp;change,&nbsp;share<br><a href="LICENSE">CC&nbsp;BY&nbsp;4.0</a></sub></td>
-<td align="center" valign="top" width="20%"><h3>20&nbsp;€&nbsp;once</h3><b>Commercial,<br>no&nbsp;credit</b><br><sub>in&nbsp;your&nbsp;own&nbsp;products<br>for&nbsp;the&nbsp;current&nbsp;version</sub></td>
+<td align="center" valign="top" width="20%"><h3>20&nbsp;€&nbsp;once</h3><b>Commercial,<br>no&nbsp;credit</b><br><sub>in&nbsp;your&nbsp;own&nbsp;products<br>for&nbsp;the&nbsp;current&nbsp;version<br>with&nbsp;the&nbsp;WebP&nbsp;files</sub></td>
 <td align="center" valign="top" width="20%"><h3>Custom&nbsp;pricing</h3><b>Your&nbsp;own<br>version</b><br><sub>all&nbsp;renders&nbsp;and<br>source&nbsp;files</sub></td>
 </tr>
 </table>
@@ -189,7 +218,8 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 [licence](https://creativecommons.org/licenses/by/4.0/). If you changed a picture, say so.
 
 **Without credit.** One payment of 20 € covers every exercise of one version of this repository: the one that is current
-when you buy it (for example 0.2), without a time limit. Later versions need a new licence.
+when you buy it (for example 0.3), including exercises added to that version later, without a time limit, with
+the recolourable layered WebP files. Later versions need a new licence.
 There is no payment link yet: to buy it, contact me via my [contact form](https://www.robin-juengerich.com/#contact).
 
 **Customisation.** Full access to the renders and the files they are made from, to make the exercises in your own
@@ -212,3 +242,5 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 <img src="assets/api-costs-light.svg" alt="$2,882 of agent work at API list prices; still to come, estimated, + ~$6,700 at list prices (as of 27 Dec 2026)" width="100%">
 </picture>
 <!-- api-costs:end -->
+
+<!-- library 0.3 -->

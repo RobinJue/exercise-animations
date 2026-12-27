@@ -1,0 +1,175 @@
+{
+  "id": "seated-dumbbell-lateral-raise",
+  "fileName": "shoulders_seated-lateral-raise_dumbbell",
+  "group": "shoulders",
+  "zipGroup": "shoulders_dumbbell",
+  "name": {
+    "en": "Seated Dumbbell Lateral Raise",
+    "de": "Seitheben im Sitzen (Kurzhantel)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "traps",
+        "en": "Traps",
+        "de": "Trapezmuskel"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm raise",
+    "de": "Armheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 78409,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 700049,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 14846,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 114998,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 70608,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 656529,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14751,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 111471,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_seated-lateral-raise_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 700054,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "shoulders_seated-lateral-raise_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 14861,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_seated-lateral-raise_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 656534,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "shoulders_seated-lateral-raise_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14766,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+  }
+}

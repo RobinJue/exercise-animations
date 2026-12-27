@@ -3,11 +3,11 @@
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
 .i{fill:#1F2328}.m{fill:#59636E}.b{font-weight:800}.s{font-weight:600}
-@keyframes p{0%,9%{fill:#F07A1E}12.5%,21.5%{fill:#E5484D}25%,34%{fill:#EBC500}37.5%,46.5%{fill:#30B36B}50%,59%{fill:#14937A}62.5%,71.5%{fill:#2F7BEA}75%,84%{fill:#8B5CF6}87.5%,96.5%{fill:#E64C9A}100%{fill:#F07A1E}}
-@keyframes q{0%,9%{fill:#F7BC8E}12.5%,21.5%{fill:#F2A3A6}25%,34%{fill:#F5E280}37.5%,46.5%{fill:#97D9B5}50%,59%{fill:#89C9BC}62.5%,71.5%{fill:#97BDF4}75%,84%{fill:#C5ADFA}87.5%,96.5%{fill:#F2A5CC}100%{fill:#F7BC8E}}
-@keyframes o{0%,9%{stroke:#F07A1E}12.5%,21.5%{stroke:#E5484D}25%,34%{stroke:#EBC500}37.5%,46.5%{stroke:#30B36B}50%,59%{stroke:#14937A}62.5%,71.5%{stroke:#2F7BEA}75%,84%{stroke:#8B5CF6}87.5%,96.5%{stroke:#E64C9A}100%{stroke:#F07A1E}}
-.p{fill:#F07A1E;animation:p 16s infinite}.q{fill:#F7BC8E;animation:q 16s infinite}
-.o{stroke:#F07A1E;animation:o 16s infinite}
+@keyframes p{0%,9%{fill:#E5484D}12.5%,21.5%{fill:#F07A1E}25%,34%{fill:#EBC500}37.5%,46.5%{fill:#30B36B}50%,59%{fill:#14937A}62.5%,71.5%{fill:#2F7BEA}75%,84%{fill:#8B5CF6}87.5%,96.5%{fill:#E64C9A}100%{fill:#E5484D}}
+@keyframes q{0%,9%{fill:#F2A3A6}12.5%,21.5%{fill:#F7BC8E}25%,34%{fill:#F5E280}37.5%,46.5%{fill:#97D9B5}50%,59%{fill:#89C9BC}62.5%,71.5%{fill:#97BDF4}75%,84%{fill:#C5ADFA}87.5%,96.5%{fill:#F2A5CC}100%{fill:#F2A3A6}}
+@keyframes o{0%,9%{stroke:#E5484D}12.5%,21.5%{stroke:#F07A1E}25%,34%{stroke:#EBC500}37.5%,46.5%{stroke:#30B36B}50%,59%{stroke:#14937A}62.5%,71.5%{stroke:#2F7BEA}75%,84%{stroke:#8B5CF6}87.5%,96.5%{stroke:#E64C9A}100%{stroke:#E5484D}}
+.p{fill:#E5484D;animation:p 16s infinite}.q{fill:#F2A3A6;animation:q 16s infinite}
+.o{stroke:#E5484D;animation:o 16s infinite}
 @keyframes lift{0%,8%,100%{transform:translateY(0)}45%,58%{transform:translateY(-66px)}}
 @keyframes flex{0%,8%,100%{transform:scale(1.12,.7)}45%,58%{transform:scale(.88,1.28)}}
 @keyframes glow{0%,8%,100%{opacity:.12}45%,58%{opacity:.34}}

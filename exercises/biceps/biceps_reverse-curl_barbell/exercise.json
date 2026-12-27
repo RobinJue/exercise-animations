@@ -1,0 +1,169 @@
+{
+  "id": "reverse-barbell-curl",
+  "fileName": "biceps_reverse-curl_barbell",
+  "group": "biceps",
+  "zipGroup": "biceps_barbell",
+  "name": {
+    "en": "Reverse Barbell Curl",
+    "de": "Reverse-Curl (Langhantel)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      },
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 76904,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 627546,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 12196,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 107633,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 61887,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 553866,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11293,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 94712,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_reverse-curl_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 627551,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "file": "biceps_reverse-curl_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 12211,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_reverse-curl_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 553871,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "file": "biceps_reverse-curl_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11308,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working."
+    }
+  ],
+  "zip": {
+    "name": "biceps_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "deadlift",
+  "fileName": "legs_deadlift_barbell",
+  "group": "legs",
+  "zipGroup": "legs_barbell",
+  "name": {
+    "en": "Deadlift",
+    "de": "Kreuzheben"
+  },
+  "version": "0.0.1",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      },
+      {
+        "id": "lower back",
+        "en": "Lower back",
+        "de": "Unterer Rücken"
+      },
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      },
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Hip hinge",
+    "de": "Hüftbeuge"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 111663,
+      "width": 360,
+      "height": 360,
+      "frames": 122,
+      "fps": 24,
+      "seconds": 5.08
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1315069,
+      "width": 360,
+      "height": 360,
+      "frames": 122,
+      "fps": 24,
+      "seconds": 5.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10043,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 102595,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 103819,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 1240083,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9794,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 99186,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_deadlift_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1315074,
+      "width": 360,
+      "height": 360,
+      "frames": 122,
+      "fps": 24,
+      "seconds": 5.08
+    },
+    {
+      "file": "legs_deadlift_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10058,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_deadlift_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 1240088,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "file": "legs_deadlift_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9809,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.1",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working."
+    },
+    {
+      "version": "0.0.1",
+      "library": "0.2",
+      "date": "2026-12-26",
+      "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+    },
+    {
+      "version": "0.0",
+      "library": "0.1",
+      "date": "2026-12-24",
+      "note": "First preview: barbell squat, barbell bench press, pull-up, deadlift and dumbbell curl. The look is still being refined."
+    }
+  ],
+  "zip": {
+    "name": "legs_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip"
+  }
+}

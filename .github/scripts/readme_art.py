@@ -25,7 +25,10 @@ MODEL_COLOURS = ["#F07A1E", "#2F7BEA", "#8B5CF6", "#30B36B", "#14937A", "#E64C9A
 
 
 def count(index):
-    return len(index["exercises"])
+    """Exercises in the current look, which is made per figure; all of them while none is (an entry in an earlier look
+    keeps its files but is not counted)."""
+    current = [e for e in index["exercises"] if any(f.get("figure") for f in e.get("files", []))]
+    return len(current or index["exercises"])
 
 
 def percent(n, total=PLANNED):

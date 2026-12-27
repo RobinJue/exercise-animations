@@ -1,0 +1,176 @@
+{
+  "id": "dumbbell-raise",
+  "fileName": "shoulders_raise_dumbbell",
+  "group": "shoulders",
+  "zipGroup": "shoulders_dumbbell",
+  "name": {
+    "en": "Dumbbell Raise",
+    "de": "Kurzhantelheben"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "traps",
+        "en": "Traps",
+        "de": "Trapezmuskel"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm raise",
+    "de": "Armheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 61796,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 512830,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10981,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 85649,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 54191,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 435769,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 10397,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 78378,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_raise_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 512835,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "shoulders_raise_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10996,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_raise_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 435774,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "shoulders_raise_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10412,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working."
+    },
+    {
+      "version": "0.0.0",
+      "library": "0.2",
+      "date": "2026-12-26",
+      "note": "The new anatomical look, with a man and a woman figure, highlighted in orange. Barbell squat, deadlift, barbell bench press and dumbbell curl replace their first previews; eight exercises are new: high-bar squat, full squat, glute bridge, dumbbell lateral raise, dumbbell raise, hammer curl, barbell curl and curl-up. All eight colours and the layered WebP come as one zip per exercise and figure. Pull-up is unchanged."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+  }
+}

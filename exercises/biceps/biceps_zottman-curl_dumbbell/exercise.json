@@ -1,0 +1,170 @@
+{
+  "id": "zottman-curl",
+  "fileName": "biceps_zottman-curl_dumbbell",
+  "group": "biceps",
+  "zipGroup": "biceps_dumbbell",
+  "name": {
+    "en": "Zottman Curl",
+    "de": "Zottman-Curl"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 74198,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 477307,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 9447,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 79464,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 63319,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 419370,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 8894,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 70655,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_zottman-curl_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 477312,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "file": "biceps_zottman-curl_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 9462,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_zottman-curl_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 419375,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "file": "biceps_zottman-curl_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 8909,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working."
+    }
+  ],
+  "zip": {
+    "name": "biceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+  }
+}

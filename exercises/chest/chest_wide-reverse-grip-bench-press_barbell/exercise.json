@@ -1,0 +1,180 @@
+{
+  "id": "wide-reverse-grip-bench-press",
+  "fileName": "chest_wide-reverse-grip-bench-press_barbell",
+  "group": "chest",
+  "zipGroup": "chest_barbell",
+  "name": {
+    "en": "Wide Reverse-Grip Bench Press",
+    "de": "Bankdrücken mit weitem Untergriff"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      },
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 77161,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 702332,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13993,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 121344,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 68177,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 694957,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13678,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 118850,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "chest_wide-reverse-grip-bench-press_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 702337,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "file": "chest_wide-reverse-grip-bench-press_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 14008,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "chest_wide-reverse-grip-bench-press_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 694962,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "file": "chest_wide-reverse-grip-bench-press_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13693,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working."
+    }
+  ],
+  "zip": {
+    "name": "chest_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_barbell_0-3.zip"
+  }
+}

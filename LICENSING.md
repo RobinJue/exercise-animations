@@ -8,7 +8,8 @@ some of the costs of creating and maintaining it.
 
 This is a summary in plain words. The binding texts are [LICENSE](LICENSE) (Creative Commons Attribution 4.0
 International), the additional permission below and, once concluded, the commercial licence. "The material" means the
-pictures, videos and data files in this repository.
+pictures, videos and data files in this repository. The layered, recolourable WebP files of version 0.3 and later
+are not part of it and are not under CC BY 4.0.
 
 ## The cases
 
@@ -42,8 +43,8 @@ also not by someone who received the material from a non-commercial user. It tak
 **1. Parties.** The licensor is Robin Jüngerich. The licensee is exactly one natural person or one company.
 
 **2. Scope.** The licensee receives the non-exclusive, non-transferable, non-sublicensable, worldwide and perpetual right
-to use all exercises contained in the version of this repository named in the licence document; versions published later
-are not included. The licensee may use them in the licensee's own products and adapt them for that, for example in apps,
+to use all exercises contained in the version of this repository named in the licence document, including exercises
+added to that version later; later versions are not included. The licensee may use them in the licensee's own products and adapt them for that, for example in apps,
 on websites, in videos and in print. No attribution is required. Service providers may use the files as far as they work
 on those products; end customers may use the products.
 
@@ -67,7 +68,16 @@ Non-profit and open-source projects may get the renders and the recolourable Web
 is granted per project, in writing, and the files are not passed on separately. To ask, reach out via my
 [contact form](https://www.robin-juengerich.com/#contact).
 
+## The layered WebP files
+
+From version 0.3 the layered WebP files (one recolourable file per exercise and figure) are not part of this repository
+or its releases. They come only with the commercial licence or with the permission for non-profit and open-source projects, both
+described above, for the exercises of the licensed version, and are not licensed under CC BY 4.0. The commercial licence does not allow passing them on as files. Whoever received them with
+version 0.2 or earlier keeps the rights CC BY 4.0 gave for those files.
+
 ## How to buy
 
 There is no payment link yet. Contact me via my [contact form](https://www.robin-juengerich.com/#contact) and name the licensee; for
 customisation, say what you want to change.
+
+<!-- library 0.3 -->

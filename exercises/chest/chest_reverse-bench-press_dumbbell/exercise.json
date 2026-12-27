@@ -1,0 +1,180 @@
+{
+  "id": "dumbbell-reverse-bench-press",
+  "fileName": "chest_reverse-bench-press_dumbbell",
+  "group": "chest",
+  "zipGroup": "chest_dumbbell",
+  "name": {
+    "en": "Dumbbell Reverse Bench Press",
+    "de": "Kurzhantel-Bankdrücken im Untergriff"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-27",
+  "muscles": {
+    "primary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      },
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 56537,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 473404,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 12365,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 98368,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 56310,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 499500,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 12441,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 97987,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "chest_reverse-bench-press_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 473409,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "chest_reverse-bench-press_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 12380,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "chest_reverse-bench-press_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 499505,
+      "width": 360,
+      "height": 360,
+      "frames": 96,
+      "fps": 24,
+      "seconds": 4.0
+    },
+    {
+      "file": "chest_reverse-bench-press_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 12456,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-27",
+      "note": "Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working."
+    }
+  ],
+  "zip": {
+    "name": "chest_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip"
+  }
+}

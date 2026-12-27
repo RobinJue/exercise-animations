@@ -1,9 +1,57 @@
 # Changelog
 
 Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The library is versioned `MAJOR.MINOR`:
-MAJOR when all exercises are redone, MINOR when single exercises change. Each exercise has its own version `a.b.c`:
+MAJOR when all exercises are redone, MINOR when the library gets a new feature, layout or format. New and redrawn
+exercises are added to the current version, with a dated line under it. Each exercise has its own version `a.b.c`:
 a for a new look or figure, b for a muscle-map update that affects it, c for its own changes.
-Older files are reachable through the tags.
+A tag holds its version as it was first published.
+
+## [0.3] - 2026-12-27
+
+Exercises are now highlighted in red. 25 new exercises, 37 in total, each as a man and a woman; the 12 from 0.2 are red too. The repository holds the red GIF and a still of each; every colour and format comes as zips by muscle group and equipment. The recolourable layered WebP files are not part of the free files from 0.3 on; LICENSING.md says how to get them. From now on, new and redrawn exercises are added to the current version. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.2 keep working.
+
+### Added
+
+- `one-arm-reverse-dumbbell-curl` 0.0.0
+- `seated-inner-biceps-curl` 0.0.0
+- `single-leg-glute-bridge` 0.0.0
+- `cable-inner-curl` 0.0.0
+- `cable-one-arm-reverse-curl` 0.0.0
+- `cross-body-hammer-curl` 0.0.0
+- `reverse-barbell-curl` 0.0.0
+- `reverse-dumbbell-curl` 0.0.0
+- `alternating-dumbbell-curl` 0.0.0
+- `curl-cable` 0.0.0
+- `cable-drag-curl` 0.0.0
+- `cable-one-arm-curl` 0.0.0
+- `cable-reverse-curl` 0.0.0
+- `one-arm-hammer-curl` 0.0.0
+- `one-arm-dumbbell-curl` 0.0.0
+- `zottman-curl` 0.0.0
+- `deadlift-romanian` 0.0.0
+- `close-grip-barbell-curl` 0.0.0
+- `standing-inner-biceps-curl` 0.0.0
+- `seated-dumbbell-hammer-curl` 0.0.0
+- `alternating-seated-hammer-curl` 0.0.0
+- `seated-dumbbell-lateral-raise` 0.0.0
+- `dumbbell-bench-press` 0.0.0
+- `dumbbell-reverse-bench-press` 0.0.0
+- `wide-reverse-grip-bench-press` 0.0.0
+
+### Changed
+
+- `squat-barbell` 0.0.1
+- `bench-press-barbell` 0.0.1
+- `deadlift` 0.0.1
+- `curl-dumbbell` 0.0.1
+- `barbell-high-bar-squat` 0.0.0
+- `barbell-full-squat-side-view` 0.0.0
+- `glute-bridge` 0.0.0
+- `lateral-raise-dumbbell` 0.0.0
+- `dumbbell-raise` 0.0.0
+- `curl-hammer` 0.0.1
+- `curl-barbell` 0.0.0
+- `curl-up` 0.0.0
 
 ## [0.2] - 2026-12-26
 
@@ -39,5 +87,6 @@ First preview: barbell squat, barbell bench press, pull-up, deadlift and dumbbel
 - `deadlift` 0.0
 - `curl-dumbbell` 0.0
 
+[0.3]: https://github.com/RobinJue/free-exercise-animations/releases/tag/v0.3
 [0.2]: https://github.com/RobinJue/free-exercise-animations/releases/tag/v0.2
 [0.1]: https://github.com/RobinJue/free-exercise-animations/releases/tag/v0.1
