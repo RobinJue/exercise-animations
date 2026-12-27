@@ -16,16 +16,16 @@
 
 <!-- BEGIN hero -->
 <p align="center">
-<a href="exercises/squat-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/squat-barbell-man-dark.gif"><img src="assets/readme/squat-barbell-man-light.gif" alt="Barbell Squat, man" width="19%"></picture></a>
-<a href="exercises/bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-woman-dark.gif"><img src="assets/readme/bench-press-barbell-woman-light.gif" alt="Barbell Bench Press, woman" width="19%"></picture></a>
-<a href="exercises/deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/deadlift-man-dark.gif"><img src="assets/readme/deadlift-man-light.gif" alt="Deadlift, man" width="19%"></picture></a>
-<a href="exercises/curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-dumbbell-woman-dark.gif"><img src="assets/readme/curl-dumbbell-woman-light.gif" alt="Dumbbell Curl, woman" width="19%"></picture></a>
-<a href="exercises/barbell-high-bar-squat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/barbell-high-bar-squat-man-dark.gif"><img src="assets/readme/barbell-high-bar-squat-man-light.gif" alt="Barbell High Bar Squat, man" width="19%"></picture></a>
-<a href="exercises/barbell-full-squat-side-view"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/barbell-full-squat-side-view-woman-dark.gif"><img src="assets/readme/barbell-full-squat-side-view-woman-light.gif" alt="Barbell Full Squat (Side View), woman" width="19%"></picture></a>
-<a href="exercises/glute-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-man-dark.gif"><img src="assets/readme/glute-bridge-man-light.gif" alt="Glute Bridge, man" width="19%"></picture></a>
-<a href="exercises/lateral-raise-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-woman-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-woman-light.gif" alt="Dumbbell Lateral Raise, woman" width="19%"></picture></a>
-<a href="exercises/dumbbell-raise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dumbbell-raise-man-dark.gif"><img src="assets/readme/dumbbell-raise-man-light.gif" alt="Dumbbell Raise, man" width="19%"></picture></a>
-<a href="exercises/curl-hammer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-hammer-woman-dark.gif"><img src="assets/readme/curl-hammer-woman-light.gif" alt="Hammer Curl, woman" width="19%"></picture></a>
+<a href="exercises/glute-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-man-dark.gif"><img src="assets/readme/glute-bridge-man-light.gif" alt="Glute Bridge, man" width="18%"></picture></a>
+<a href="exercises/deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/deadlift-man-dark.gif"><img src="assets/readme/deadlift-man-light.gif" alt="Deadlift, man" width="18%"></picture></a>
+<a href="exercises/bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-man-dark.gif"><img src="assets/readme/bench-press-barbell-man-light.gif" alt="Barbell Bench Press, man" width="18%"></picture></a>
+<a href="exercises/lateral-raise-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-man-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-man-light.gif" alt="Dumbbell Lateral Raise, man" width="18%"></picture></a>
+<a href="exercises/curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-dumbbell-man-dark.gif"><img src="assets/readme/curl-dumbbell-man-light.gif" alt="Dumbbell Curl, man" width="18%"></picture></a><br>
+<a href="exercises/glute-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-woman-dark.gif"><img src="assets/readme/glute-bridge-woman-light.gif" alt="Glute Bridge, woman" width="18%"></picture></a>
+<a href="exercises/deadlift"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/deadlift-woman-dark.gif"><img src="assets/readme/deadlift-woman-light.gif" alt="Deadlift, woman" width="18%"></picture></a>
+<a href="exercises/bench-press-barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-woman-dark.gif"><img src="assets/readme/bench-press-barbell-woman-light.gif" alt="Barbell Bench Press, woman" width="18%"></picture></a>
+<a href="exercises/lateral-raise-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-woman-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-woman-light.gif" alt="Dumbbell Lateral Raise, woman" width="18%"></picture></a>
+<a href="exercises/curl-dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-dumbbell-woman-dark.gif"><img src="assets/readme/curl-dumbbell-woman-light.gif" alt="Dumbbell Curl, woman" width="18%"></picture></a>
 </p>
 <!-- END hero -->
 
