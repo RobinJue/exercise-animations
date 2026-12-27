@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 41 of 1,324" src="https://img.shields.io/badge/exercises-41%20of%201%2C324-555555">
+<img alt="exercises: 42 of 1,324" src="https://img.shields.io/badge/exercises-42%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="41 of 1,324 exercises (3.1 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="42 of 1,324 exercises (3.2 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -105,8 +105,8 @@ The figure and the background stay the same in every colour.
 <tr>
 <td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 3.71–7.58 s loop<br>28–113 kB<br>in the zips</sub></td>
 <td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 3.71–7.58 s loop<br>194–1376 kB<br>repository and zips</sub></td>
-<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–16 kB<br>repository and zips</sub></td>
-<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>49–139 kB<br>in the zips</sub></td>
+<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–17 kB<br>repository and zips</sub></td>
+<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>49–144 kB<br>in the zips</sub></td>
 </tr>
 </table>
 
