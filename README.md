@@ -162,6 +162,10 @@ On a web page, follow the visitor's theme:
 
 ## Licence
 
+The idea behind this library: make it available to as many people as possible, for as many projects as possible. That's
+why most of it is free, including for commercial projects that give credit. If you need it without credit, there is a
+cheap paid licence, and that money helps cover some of the costs of creating and maintaining the library.
+
 <table>
 <tr>
 <td align="center" width="25%"><h3>Free</h3><b>Non-commercial</b><br><sub>anything<br>no credit needed</sub></td>
@@ -192,8 +196,6 @@ colours, poses, figure or look, is priced per project, by agreement. Ask via my
 The details, and the draft of the commercial licence, are in [LICENSING.md](LICENSING.md).
 
 </details>
-
-Payments help cover some of the costs of creating and maintaining this library.
 
 [Buy me a coffee](https://buymeacoffee.com/robinjue). That is a gift, not a purchase: it unlocks nothing and is no
 licence.

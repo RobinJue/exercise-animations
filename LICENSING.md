@@ -2,6 +2,10 @@
 
 Copyright © 2026 Robin Jüngerich.
 
+The idea behind this library is to make it available to as many people as possible, for as many projects as possible:
+most of it is free, also for commercial projects that give credit, and the cheap paid licence without credit helps cover
+some of the costs of creating and maintaining it.
+
 This is a summary in plain words. The binding texts are [LICENSE](LICENSE) (Creative Commons Attribution 4.0
 International), the additional permission below and, once concluded, the commercial licence. "The material" means the
 pictures, videos and data files in this repository.
