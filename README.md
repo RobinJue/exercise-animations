@@ -168,8 +168,8 @@ cheap paid licence, and that money helps cover some of the costs of creating and
 
 <table>
 <tr>
-<td align="center" width="20%"><h3>Free</h3><b>Non-commercial</b><br><sub>anything<br>no credit needed</sub></td>
-<td align="center" width="20%"><h3>Free</h3><b>Non-profit or open source</b><br><sub>also the renders and<br>recolourable WebP files<br><a href="https://www.robin-juengerich.com/#contact">just reach out</a></sub></td>
+<td align="center" width="20%"><h3>Free</h3><b>Non&#8209;commercial</b><br><sub>anything<br>no credit needed</sub></td>
+<td align="center" width="20%"><h3>Free</h3><b>Non&#8209;profit or open source</b><br><sub>also the renders and<br>recolourable WebP files<br><a href="https://www.robin-juengerich.com/#contact">just reach out</a></sub></td>
 <td align="center" width="20%"><h3>Free</h3><b>Commercial, with credit</b><br><sub>use, change, share<br><a href="LICENSE">CC BY 4.0</a></sub></td>
 <td align="center" width="20%"><h3>20 € once</h3><b>Commercial, no credit</b><br><sub>in your own products<br>for the current version</sub></td>
 <td align="center" width="20%"><h3>Custom pricing</h3><b>Customisation</b><br><sub>full access to the renders<br>and source files</sub></td>
