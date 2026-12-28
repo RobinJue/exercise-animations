@@ -1,0 +1,175 @@
+{
+  "id": "bench-dips-knees-bent",
+  "fileName": "triceps_bench-dip-knees-bent_body-weight",
+  "group": "triceps",
+  "zipGroup": "triceps_body-weight",
+  "name": {
+    "en": "Bench Dips (Knees Bent)",
+    "de": "Bank-Dips mit gebeugten Knien"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      },
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dip-bench",
+      "en": "Dip bench",
+      "de": "Dip-Bank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 84500,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1017088,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 14644,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 144222,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 81948,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 987433,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14613,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 141358,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_bench-dip-knees-bent_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1017088,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "triceps_bench-dip-knees-bent_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 14644,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_bench-dip-knees-bent_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 987433,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "triceps_bench-dip-knees-bent_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14613,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "triceps_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_body-weight_0-3.zip"
+  }
+}

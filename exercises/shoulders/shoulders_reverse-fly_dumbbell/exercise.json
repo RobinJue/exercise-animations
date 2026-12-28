@@ -1,0 +1,169 @@
+{
+  "id": "dumbbell-reverse-fly",
+  "fileName": "shoulders_reverse-fly_dumbbell",
+  "group": "shoulders",
+  "zipGroup": "shoulders_dumbbell",
+  "name": {
+    "en": "Dumbbell Reverse Fly",
+    "de": "Kurzhantel Reverse Flys"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      },
+      {
+        "id": "upper back",
+        "en": "Upper back",
+        "de": "Oberer Rücken"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Reverse fly",
+    "de": "Reverse Fly"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 102139,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1044423,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13717,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 135680,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 91657,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 881731,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13848,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 128786,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_reverse-fly_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1044423,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "shoulders_reverse-fly_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13717,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_reverse-fly_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 881731,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "shoulders_reverse-fly_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13848,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+  }
+}

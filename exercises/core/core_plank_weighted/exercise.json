@@ -1,0 +1,185 @@
+{
+  "id": "plank",
+  "fileName": "core_plank_weighted",
+  "group": "core",
+  "zipGroup": "core_weighted",
+  "name": {
+    "en": "Plank",
+    "de": "Unterarmstütz"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "abs",
+        "en": "Abs",
+        "de": "Bauchmuskeln"
+      },
+      {
+        "id": "core",
+        "en": "Core",
+        "de": "Rumpf"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      },
+      {
+        "id": "serratus",
+        "en": "Serratus",
+        "de": "Sägemuskel"
+      },
+      {
+        "id": "obliques",
+        "en": "Obliques",
+        "de": "Schräge Bauchmuskeln"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Trunk flexion",
+    "de": "Rumpfbeugung"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 12774,
+      "width": 360,
+      "height": 360,
+      "frames": 82,
+      "fps": 24,
+      "seconds": 3.42
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 17927,
+      "width": 360,
+      "height": 360,
+      "frames": 82,
+      "fps": 24,
+      "seconds": 3.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 9930,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 44447,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 12972,
+      "width": 360,
+      "height": 360,
+      "frames": 82,
+      "fps": 24,
+      "seconds": 3.42
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 18201,
+      "width": 360,
+      "height": 360,
+      "frames": 82,
+      "fps": 24,
+      "seconds": 3.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 10138,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 45499,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "core_plank_weighted_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 17927,
+      "width": 360,
+      "height": 360,
+      "frames": 82,
+      "fps": 24,
+      "seconds": 3.42
+    },
+    {
+      "file": "core_plank_weighted_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 9930,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "core_plank_weighted_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 18201,
+      "width": 360,
+      "height": 360,
+      "frames": 82,
+      "fps": 24,
+      "seconds": 3.42
+    },
+    {
+      "file": "core_plank_weighted_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10138,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "core_weighted_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_weighted_0-3.zip"
+  }
+}

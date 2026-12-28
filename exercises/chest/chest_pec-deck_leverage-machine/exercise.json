@@ -1,0 +1,170 @@
+{
+  "id": "pec-deck",
+  "fileName": "chest_pec-deck_leverage-machine",
+  "group": "chest",
+  "zipGroup": "chest_leverage-machine",
+  "name": {
+    "en": "Pec Deck Machine",
+    "de": "Butterfly-Maschine"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "lever-machine",
+      "en": "Lever machine",
+      "de": "Hebelmaschine"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 96863,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 706176,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 12532,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 117127,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 82601,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 586500,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 12047,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 108236,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "chest_pec-deck_leverage-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 706176,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "chest_pec-deck_leverage-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 12532,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "chest_pec-deck_leverage-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 586500,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "chest_pec-deck_leverage-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 12047,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "chest_leverage-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_leverage-machine_0-3.zip"
+  }
+}

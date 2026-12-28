@@ -1,0 +1,169 @@
+{
+  "id": "dumbbell-reverse-spider-curl",
+  "fileName": "biceps_reverse-spider-curl_dumbbell",
+  "group": "biceps",
+  "zipGroup": "biceps_dumbbell",
+  "name": {
+    "en": "Dumbbell Reverse Spider Curl",
+    "de": "Reverse-Spider-Curl (Kurzhantel)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      },
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 67088,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 546803,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13904,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 114175,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 63316,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 554944,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14237,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 116072,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_reverse-spider-curl_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 546803,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "biceps_reverse-spider-curl_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13904,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_reverse-spider-curl_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 554944,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "biceps_reverse-spider-curl_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14237,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "biceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+  }
+}

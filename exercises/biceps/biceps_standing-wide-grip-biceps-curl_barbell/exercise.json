@@ -1,0 +1,170 @@
+{
+  "id": "wide-grip-barbell-curl",
+  "fileName": "biceps_standing-wide-grip-biceps-curl_barbell",
+  "group": "biceps",
+  "zipGroup": "biceps_barbell",
+  "name": {
+    "en": "Wide-Grip Barbell Curl",
+    "de": "Langhantel-Curl, breiter Griff"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 63825,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 504161,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 9988,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 84534,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 52849,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 425137,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 8929,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 70688,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_standing-wide-grip-biceps-curl_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 504161,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "file": "biceps_standing-wide-grip-biceps-curl_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 9988,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_standing-wide-grip-biceps-curl_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 425137,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "file": "biceps_standing-wide-grip-biceps-curl_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 8929,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "biceps_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
+  }
+}

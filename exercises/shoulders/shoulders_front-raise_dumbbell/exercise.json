@@ -1,0 +1,170 @@
+{
+  "id": "front-raise-dumbbell",
+  "fileName": "shoulders_front-raise_dumbbell",
+  "group": "shoulders",
+  "zipGroup": "shoulders_dumbbell",
+  "name": {
+    "en": "Dumbbell Front Raise",
+    "de": "Frontheben (Kurzhanteln)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm raise",
+    "de": "Armheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 94617,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 886173,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 12654,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 120741,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 84973,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 766599,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11966,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 109138,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_front-raise_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 886173,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "file": "shoulders_front-raise_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 12654,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_front-raise_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 766599,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "file": "shoulders_front-raise_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11966,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+  }
+}

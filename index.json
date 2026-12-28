@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-28",
-          "note": "Crunch, negative crunch, lying leg-hip raise, lower back curl, butterfly stretch and barbell speed squat added.",
+          "note": "Crunch, negative crunch, lying leg-hip raise, lower back curl, butterfly stretch and barbell speed squat added. 25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches.",
           "added": [
             {
               "id": "crunch",
@@ -190,6 +190,106 @@
             },
             {
               "id": "barbell-speed-squat",
+              "version": "0.0.0"
+            },
+            {
+              "id": "wide-grip-barbell-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "bench-dips-knees-bent",
+              "version": "0.0.0"
+            },
+            {
+              "id": "barbell-lying-preacher-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-prone-incline-hammer-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-reverse-spider-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dead-bug",
+              "version": "0.0.0"
+            },
+            {
+              "id": "front-raise-dumbbell",
+              "version": "0.0.0"
+            },
+            {
+              "id": "hanging-leg-hip-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "hanging-knee-and-hip-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "hanging-leg-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "side-lying-hip-abduction",
+              "version": "0.0.0"
+            },
+            {
+              "id": "side-lying-hip-adduction",
+              "version": "0.0.0"
+            },
+            {
+              "id": "bent-knee-hip-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "pec-deck",
+              "version": "0.0.0"
+            },
+            {
+              "id": "plank",
+              "version": "0.0.0"
+            },
+            {
+              "id": "quarter-sit-up",
+              "version": "0.0.0"
+            },
+            {
+              "id": "rear-delt-fly",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-reverse-fly",
+              "version": "0.0.0"
+            },
+            {
+              "id": "rotation-reverse-fly",
+              "version": "0.0.0"
+            },
+            {
+              "id": "seated-wide-angle-forward-fold",
+              "version": "0.0.0"
+            },
+            {
+              "id": "side-plank-with-leg-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "sphinx",
+              "version": "0.0.0"
+            },
+            {
+              "id": "tricep-pushdown",
+              "version": "0.0.0"
+            },
+            {
+              "id": "wrist-curl-barbell",
+              "version": "0.0.0"
+            },
+            {
+              "id": "wrist-curl-dumbbell",
               "version": "0.0.0"
             }
           ],
@@ -9075,6 +9175,4334 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip"
       },
       "path": "exercises/legs/legs_speed-squat_barbell"
+    },
+    {
+      "id": "wide-grip-barbell-curl",
+      "fileName": "biceps_standing-wide-grip-biceps-curl_barbell",
+      "group": "biceps",
+      "zipGroup": "biceps_barbell",
+      "name": {
+        "en": "Wide-Grip Barbell Curl",
+        "de": "Langhantel-Curl, breiter Griff"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 63825,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 504161,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9988,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 84534,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 52849,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 425137,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 8929,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 70688,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_standing-wide-grip-biceps-curl_barbell/biceps_standing-wide-grip-biceps-curl_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 504161,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/biceps/biceps_standing-wide-grip-biceps-curl_barbell/biceps_standing-wide-grip-biceps-curl_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9988,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_standing-wide-grip-biceps-curl_barbell/biceps_standing-wide-grip-biceps-curl_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 425137,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/biceps/biceps_standing-wide-grip-biceps-curl_barbell/biceps_standing-wide-grip-biceps-curl_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 8929,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "biceps_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_standing-wide-grip-biceps-curl_barbell"
+    },
+    {
+      "id": "bench-dips-knees-bent",
+      "fileName": "triceps_bench-dip-knees-bent_body-weight",
+      "group": "triceps",
+      "zipGroup": "triceps_body-weight",
+      "name": {
+        "en": "Bench Dips (Knees Bent)",
+        "de": "Bank-Dips mit gebeugten Knien"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dip-bench",
+          "en": "Dip bench",
+          "de": "Dip-Bank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 84500,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1017088,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14644,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 144222,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 81948,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 987433,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14613,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 141358,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_bench-dip-knees-bent_body-weight/triceps_bench-dip-knees-bent_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1017088,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/triceps/triceps_bench-dip-knees-bent_body-weight/triceps_bench-dip-knees-bent_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14644,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_bench-dip-knees-bent_body-weight/triceps_bench-dip-knees-bent_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 987433,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/triceps/triceps_bench-dip-knees-bent_body-weight/triceps_bench-dip-knees-bent_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14613,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "triceps_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_body-weight_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_bench-dip-knees-bent_body-weight"
+    },
+    {
+      "id": "barbell-lying-preacher-curl",
+      "fileName": "biceps_lying-preacher-curl_barbell",
+      "group": "biceps",
+      "zipGroup": "biceps_barbell",
+      "name": {
+        "en": "Barbell Lying Preacher Curl",
+        "de": "Langhantel-Curl in Bauchlage auf der Schrägbank"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 78061,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 734195,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12746,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 115374,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 78106,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 750340,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13207,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 116898,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_lying-preacher-curl_barbell/biceps_lying-preacher-curl_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 734195,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/biceps/biceps_lying-preacher-curl_barbell/biceps_lying-preacher-curl_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12746,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_lying-preacher-curl_barbell/biceps_lying-preacher-curl_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 750340,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/biceps/biceps_lying-preacher-curl_barbell/biceps_lying-preacher-curl_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13207,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "biceps_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_lying-preacher-curl_barbell"
+    },
+    {
+      "id": "dumbbell-prone-incline-hammer-curl",
+      "fileName": "biceps_prone-incline-hammer-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Prone Incline Hammer Curl",
+        "de": "Hammercurl in Bauchlage auf der Schrägbank"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 81406,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 619211,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14048,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 118939,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 79383,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 623005,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14815,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 119150,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_prone-incline-hammer-curl_dumbbell/biceps_prone-incline-hammer-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 619211,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/biceps/biceps_prone-incline-hammer-curl_dumbbell/biceps_prone-incline-hammer-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14048,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_prone-incline-hammer-curl_dumbbell/biceps_prone-incline-hammer-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 623005,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/biceps/biceps_prone-incline-hammer-curl_dumbbell/biceps_prone-incline-hammer-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14815,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_prone-incline-hammer-curl_dumbbell"
+    },
+    {
+      "id": "dumbbell-reverse-spider-curl",
+      "fileName": "biceps_reverse-spider-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Reverse Spider Curl",
+        "de": "Reverse-Spider-Curl (Kurzhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          },
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 67088,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 546803,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13904,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 114175,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 63316,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 554944,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14237,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 116072,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_reverse-spider-curl_dumbbell/biceps_reverse-spider-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 546803,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/biceps/biceps_reverse-spider-curl_dumbbell/biceps_reverse-spider-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13904,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_reverse-spider-curl_dumbbell/biceps_reverse-spider-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 554944,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/biceps/biceps_reverse-spider-curl_dumbbell/biceps_reverse-spider-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14237,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_reverse-spider-curl_dumbbell"
+    },
+    {
+      "id": "dead-bug",
+      "fileName": "core_dead-bug_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Dead Bug",
+        "de": "Dead Bug"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 111635,
+          "width": 360,
+          "height": 360,
+          "frames": 194,
+          "fps": 24,
+          "seconds": 8.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1399253,
+          "width": 360,
+          "height": 360,
+          "frames": 194,
+          "fps": 24,
+          "seconds": 8.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11361,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 96114,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 106812,
+          "width": 360,
+          "height": 360,
+          "frames": 194,
+          "fps": 24,
+          "seconds": 8.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 1367117,
+          "width": 360,
+          "height": 360,
+          "frames": 194,
+          "fps": 24,
+          "seconds": 8.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11176,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 94584,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_dead-bug_body-weight/core_dead-bug_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1399253,
+          "width": 360,
+          "height": 360,
+          "frames": 194,
+          "fps": 24,
+          "seconds": 8.08
+        },
+        {
+          "file": "exercises/core/core_dead-bug_body-weight/core_dead-bug_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11361,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_dead-bug_body-weight/core_dead-bug_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1367117,
+          "width": 360,
+          "height": 360,
+          "frames": 194,
+          "fps": 24,
+          "seconds": 8.08
+        },
+        {
+          "file": "exercises/core/core_dead-bug_body-weight/core_dead-bug_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11176,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_dead-bug_body-weight"
+    },
+    {
+      "id": "front-raise-dumbbell",
+      "fileName": "shoulders_front-raise_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Dumbbell Front Raise",
+        "de": "Frontheben (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 94617,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 886173,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12654,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 120741,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 84973,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 766599,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11966,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 109138,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_dumbbell/shoulders_front-raise_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 886173,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_dumbbell/shoulders_front-raise_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12654,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_dumbbell/shoulders_front-raise_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 766599,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_dumbbell/shoulders_front-raise_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11966,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_front-raise_dumbbell"
+    },
+    {
+      "id": "hanging-leg-hip-raise",
+      "fileName": "core_hanging-straight-leg-hip-raise_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Hanging Leg Hip Raise",
+        "de": "Beinheben mit Beckenheben im Hang"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          },
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          },
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pullup-bar",
+          "en": "Pull-up bar",
+          "de": "Klimmzugstange"
+        }
+      ],
+      "movementPattern": {
+        "en": "Hip and trunk flexion",
+        "de": "Hüft- und Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 75126,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 506501,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9276,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 73247,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 71725,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 492780,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9346,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 72988,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_hanging-straight-leg-hip-raise_body-weight/core_hanging-straight-leg-hip-raise_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 506501,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "file": "exercises/core/core_hanging-straight-leg-hip-raise_body-weight/core_hanging-straight-leg-hip-raise_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9276,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_hanging-straight-leg-hip-raise_body-weight/core_hanging-straight-leg-hip-raise_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 492780,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "file": "exercises/core/core_hanging-straight-leg-hip-raise_body-weight/core_hanging-straight-leg-hip-raise_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9346,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_hanging-straight-leg-hip-raise_body-weight"
+    },
+    {
+      "id": "hanging-knee-and-hip-raise",
+      "fileName": "core_hanging-leg-hip-raise_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Hanging Knee and Hip Raise",
+        "de": "Knieheben mit Beckenheben im Hang"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          },
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          },
+          {
+            "id": "abductors",
+            "en": "Abductors",
+            "de": "Abduktoren"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pullup-bar",
+          "en": "Pull-up bar",
+          "de": "Klimmzugstange"
+        }
+      ],
+      "movementPattern": {
+        "en": "Hip and trunk flexion",
+        "de": "Hüft- und Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 56478,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 475660,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 8700,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 66496,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 54225,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 444349,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 8716,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 64436,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_hanging-leg-hip-raise_body-weight/core_hanging-leg-hip-raise_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 475660,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "file": "exercises/core/core_hanging-leg-hip-raise_body-weight/core_hanging-leg-hip-raise_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 8700,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_hanging-leg-hip-raise_body-weight/core_hanging-leg-hip-raise_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 444349,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "file": "exercises/core/core_hanging-leg-hip-raise_body-weight/core_hanging-leg-hip-raise_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 8716,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_hanging-leg-hip-raise_body-weight"
+    },
+    {
+      "id": "hanging-leg-raise",
+      "fileName": "core_hanging-leg-raise_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Hanging Leg Raise",
+        "de": "Beinheben im Hang"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          },
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          },
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pullup-bar",
+          "en": "Pull-up bar",
+          "de": "Klimmzugstange"
+        }
+      ],
+      "movementPattern": {
+        "en": "Hip and trunk flexion",
+        "de": "Hüft- und Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 65428,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 470327,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9104,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 71462,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 61592,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 447525,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 8965,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 70687,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_hanging-leg-raise_body-weight/core_hanging-leg-raise_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 470327,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "file": "exercises/core/core_hanging-leg-raise_body-weight/core_hanging-leg-raise_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9104,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_hanging-leg-raise_body-weight/core_hanging-leg-raise_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 447525,
+          "width": 360,
+          "height": 360,
+          "frames": 127,
+          "fps": 24,
+          "seconds": 5.29
+        },
+        {
+          "file": "exercises/core/core_hanging-leg-raise_body-weight/core_hanging-leg-raise_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 8965,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_hanging-leg-raise_body-weight"
+    },
+    {
+      "id": "side-lying-hip-abduction",
+      "fileName": "legs_straight-leg-outer-hip-abductor_body-weight",
+      "group": "legs",
+      "zipGroup": "legs_body-weight",
+      "name": {
+        "en": "Side-Lying Hip Abduction",
+        "de": "Seitliches Beinheben"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abductors",
+            "en": "Abductors",
+            "de": "Abduktoren"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 31064,
+          "width": 360,
+          "height": 360,
+          "frames": 110,
+          "fps": 24,
+          "seconds": 4.58
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 230628,
+          "width": 360,
+          "height": 360,
+          "frames": 110,
+          "fps": 24,
+          "seconds": 4.58
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 7888,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 54192,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 34878,
+          "width": 360,
+          "height": 360,
+          "frames": 110,
+          "fps": 24,
+          "seconds": 4.58
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 252766,
+          "width": 360,
+          "height": 360,
+          "frames": 110,
+          "fps": 24,
+          "seconds": 4.58
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 7793,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 55961,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_straight-leg-outer-hip-abductor_body-weight/legs_straight-leg-outer-hip-abductor_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 230628,
+          "width": 360,
+          "height": 360,
+          "frames": 110,
+          "fps": 24,
+          "seconds": 4.58
+        },
+        {
+          "file": "exercises/legs/legs_straight-leg-outer-hip-abductor_body-weight/legs_straight-leg-outer-hip-abductor_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 7888,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_straight-leg-outer-hip-abductor_body-weight/legs_straight-leg-outer-hip-abductor_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 252766,
+          "width": 360,
+          "height": 360,
+          "frames": 110,
+          "fps": 24,
+          "seconds": 4.58
+        },
+        {
+          "file": "exercises/legs/legs_straight-leg-outer-hip-abductor_body-weight/legs_straight-leg-outer-hip-abductor_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7793,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "legs_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+      },
+      "path": "exercises/legs/legs_straight-leg-outer-hip-abductor_body-weight"
+    },
+    {
+      "id": "side-lying-hip-adduction",
+      "fileName": "legs_side-lying-hip-adduction_body-weight",
+      "group": "legs",
+      "zipGroup": "legs_body-weight",
+      "name": {
+        "en": "Side-Lying Hip Adduction",
+        "de": "Seitliches Beinheben innen"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "abductors",
+            "en": "Abductors",
+            "de": "Abduktoren"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 35800,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 381812,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 7623,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 74974,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 32656,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 307465,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 7860,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 75370,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_side-lying-hip-adduction_body-weight/legs_side-lying-hip-adduction_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 381812,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/legs/legs_side-lying-hip-adduction_body-weight/legs_side-lying-hip-adduction_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 7623,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_side-lying-hip-adduction_body-weight/legs_side-lying-hip-adduction_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 307465,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/legs/legs_side-lying-hip-adduction_body-weight/legs_side-lying-hip-adduction_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7860,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "legs_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+      },
+      "path": "exercises/legs/legs_side-lying-hip-adduction_body-weight"
+    },
+    {
+      "id": "bent-knee-hip-raise",
+      "fileName": "core_hip-raise-bent-knee_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Bent-Knee Hip Raise",
+        "de": "Hüftheben mit gebeugten Knien"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          },
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Hip hinge",
+        "de": "Hüftbeuge"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 87366,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1186215,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12599,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 132548,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 73905,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 995337,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11897,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 121384,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_hip-raise-bent-knee_body-weight/core_hip-raise-bent-knee_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1186215,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/core/core_hip-raise-bent-knee_body-weight/core_hip-raise-bent-knee_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12599,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_hip-raise-bent-knee_body-weight/core_hip-raise-bent-knee_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 995337,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/core/core_hip-raise-bent-knee_body-weight/core_hip-raise-bent-knee_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11897,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_hip-raise-bent-knee_body-weight"
+    },
+    {
+      "id": "pec-deck",
+      "fileName": "chest_pec-deck_leverage-machine",
+      "group": "chest",
+      "zipGroup": "chest_leverage-machine",
+      "name": {
+        "en": "Pec Deck Machine",
+        "de": "Butterfly-Maschine"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "lever-machine",
+          "en": "Lever machine",
+          "de": "Hebelmaschine"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 96863,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 706176,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12532,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 117127,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 82601,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 586500,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12047,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 108236,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_pec-deck_leverage-machine/chest_pec-deck_leverage-machine_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 706176,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/chest/chest_pec-deck_leverage-machine/chest_pec-deck_leverage-machine_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12532,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_pec-deck_leverage-machine/chest_pec-deck_leverage-machine_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 586500,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/chest/chest_pec-deck_leverage-machine/chest_pec-deck_leverage-machine_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12047,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "chest_leverage-machine_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_leverage-machine_0-3.zip"
+      },
+      "path": "exercises/chest/chest_pec-deck_leverage-machine"
+    },
+    {
+      "id": "plank",
+      "fileName": "core_plank_weighted",
+      "group": "core",
+      "zipGroup": "core_weighted",
+      "name": {
+        "en": "Plank",
+        "de": "Unterarmstütz"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          },
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "serratus",
+            "en": "Serratus",
+            "de": "Sägemuskel"
+          },
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 12774,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 17927,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9930,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 44447,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 12972,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 18201,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 10138,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 45499,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_plank_weighted/core_plank_weighted_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 17927,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "file": "exercises/core/core_plank_weighted/core_plank_weighted_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9930,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_plank_weighted/core_plank_weighted_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 18201,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "file": "exercises/core/core_plank_weighted/core_plank_weighted_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10138,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "core_weighted_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_weighted_0-3.zip"
+      },
+      "path": "exercises/core/core_plank_weighted"
+    },
+    {
+      "id": "quarter-sit-up",
+      "fileName": "core_quarter-sit-up_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Quarter Sit-Up",
+        "de": "Viertel-Sit-up"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          },
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 61305,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 821068,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15306,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 143980,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 55751,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 722962,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14573,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 141034,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_quarter-sit-up_body-weight/core_quarter-sit-up_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 821068,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "file": "exercises/core/core_quarter-sit-up_body-weight/core_quarter-sit-up_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15306,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_quarter-sit-up_body-weight/core_quarter-sit-up_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 722962,
+          "width": 360,
+          "height": 360,
+          "frames": 82,
+          "fps": 24,
+          "seconds": 3.42
+        },
+        {
+          "file": "exercises/core/core_quarter-sit-up_body-weight/core_quarter-sit-up_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14573,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_quarter-sit-up_body-weight"
+    },
+    {
+      "id": "rear-delt-fly",
+      "fileName": "shoulders_rear-delt-fly_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Rear Delt Fly",
+        "de": "Reverse Flys"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Reverse fly",
+        "de": "Reverse Fly"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 101826,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1047026,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13700,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 135793,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 91459,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 917182,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13835,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 128625,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_rear-delt-fly_dumbbell/shoulders_rear-delt-fly_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1047026,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/shoulders/shoulders_rear-delt-fly_dumbbell/shoulders_rear-delt-fly_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13700,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_rear-delt-fly_dumbbell/shoulders_rear-delt-fly_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 917182,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/shoulders/shoulders_rear-delt-fly_dumbbell/shoulders_rear-delt-fly_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13835,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_rear-delt-fly_dumbbell"
+    },
+    {
+      "id": "dumbbell-reverse-fly",
+      "fileName": "shoulders_reverse-fly_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Dumbbell Reverse Fly",
+        "de": "Kurzhantel Reverse Flys"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Reverse fly",
+        "de": "Reverse Fly"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 102139,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1044423,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13717,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 135680,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 91657,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 881731,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13848,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 128786,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_reverse-fly_dumbbell/shoulders_reverse-fly_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1044423,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/shoulders/shoulders_reverse-fly_dumbbell/shoulders_reverse-fly_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13717,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_reverse-fly_dumbbell/shoulders_reverse-fly_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 881731,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/shoulders/shoulders_reverse-fly_dumbbell/shoulders_reverse-fly_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13848,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_reverse-fly_dumbbell"
+    },
+    {
+      "id": "rotation-reverse-fly",
+      "fileName": "shoulders_rotation-reverse-fly_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Rotation Reverse Fly",
+        "de": "Reverse Flys mit Drehung"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Reverse fly",
+        "de": "Reverse Fly"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 106429,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1038699,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14296,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 139361,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 95177,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 872907,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14331,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 132372,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_rotation-reverse-fly_dumbbell/shoulders_rotation-reverse-fly_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1038699,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/shoulders/shoulders_rotation-reverse-fly_dumbbell/shoulders_rotation-reverse-fly_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14296,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_rotation-reverse-fly_dumbbell/shoulders_rotation-reverse-fly_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 872907,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/shoulders/shoulders_rotation-reverse-fly_dumbbell/shoulders_rotation-reverse-fly_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14331,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_rotation-reverse-fly_dumbbell"
+    },
+    {
+      "id": "seated-wide-angle-forward-fold",
+      "fileName": "legs_seated-wide-angle-pose-sequence_body-weight",
+      "group": "legs",
+      "zipGroup": "legs_body-weight",
+      "name": {
+        "en": "Seated Wide Angle Forward Fold",
+        "de": "Grätschsitz mit Vorbeuge"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          },
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "calves",
+            "en": "Calves",
+            "de": "Waden"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 145807,
+          "width": 360,
+          "height": 360,
+          "frames": 274,
+          "fps": 24,
+          "seconds": 11.42
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1688279,
+          "width": 360,
+          "height": 360,
+          "frames": 274,
+          "fps": 24,
+          "seconds": 11.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13517,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 152333,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 145258,
+          "width": 360,
+          "height": 360,
+          "frames": 274,
+          "fps": 24,
+          "seconds": 11.42
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 1705976,
+          "width": 360,
+          "height": 360,
+          "frames": 274,
+          "fps": 24,
+          "seconds": 11.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13970,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 162441,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_seated-wide-angle-pose-sequence_body-weight/legs_seated-wide-angle-pose-sequence_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1688279,
+          "width": 360,
+          "height": 360,
+          "frames": 274,
+          "fps": 24,
+          "seconds": 11.42
+        },
+        {
+          "file": "exercises/legs/legs_seated-wide-angle-pose-sequence_body-weight/legs_seated-wide-angle-pose-sequence_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13517,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_seated-wide-angle-pose-sequence_body-weight/legs_seated-wide-angle-pose-sequence_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1705976,
+          "width": 360,
+          "height": 360,
+          "frames": 274,
+          "fps": 24,
+          "seconds": 11.42
+        },
+        {
+          "file": "exercises/legs/legs_seated-wide-angle-pose-sequence_body-weight/legs_seated-wide-angle-pose-sequence_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13970,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "legs_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+      },
+      "path": "exercises/legs/legs_seated-wide-angle-pose-sequence_body-weight"
+    },
+    {
+      "id": "side-plank-with-leg-raise",
+      "fileName": "legs_side-bridge-hip-abduction_body-weight",
+      "group": "legs",
+      "zipGroup": "legs_body-weight",
+      "name": {
+        "en": "Side Plank with Leg Raise",
+        "de": "Seitstütz mit Beinheben"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abductors",
+            "en": "Abductors",
+            "de": "Abduktoren"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 91899,
+          "width": 360,
+          "height": 360,
+          "frames": 170,
+          "fps": 24,
+          "seconds": 7.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1255539,
+          "width": 360,
+          "height": 360,
+          "frames": 170,
+          "fps": 24,
+          "seconds": 7.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 10704,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 107216,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 88048,
+          "width": 360,
+          "height": 360,
+          "frames": 170,
+          "fps": 24,
+          "seconds": 7.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 1170982,
+          "width": 360,
+          "height": 360,
+          "frames": 170,
+          "fps": 24,
+          "seconds": 7.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 10211,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 97650,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_side-bridge-hip-abduction_body-weight/legs_side-bridge-hip-abduction_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1255539,
+          "width": 360,
+          "height": 360,
+          "frames": 170,
+          "fps": 24,
+          "seconds": 7.08
+        },
+        {
+          "file": "exercises/legs/legs_side-bridge-hip-abduction_body-weight/legs_side-bridge-hip-abduction_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 10704,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_side-bridge-hip-abduction_body-weight/legs_side-bridge-hip-abduction_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1170982,
+          "width": 360,
+          "height": 360,
+          "frames": 170,
+          "fps": 24,
+          "seconds": 7.08
+        },
+        {
+          "file": "exercises/legs/legs_side-bridge-hip-abduction_body-weight/legs_side-bridge-hip-abduction_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10211,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "legs_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+      },
+      "path": "exercises/legs/legs_side-bridge-hip-abduction_body-weight"
+    },
+    {
+      "id": "sphinx",
+      "fileName": "back_sphinx_body-weight",
+      "group": "back",
+      "zipGroup": "back_body-weight",
+      "name": {
+        "en": "Sphinx",
+        "de": "Sphinx"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lower back",
+            "en": "Lower back",
+            "de": "Unterer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Stretch",
+        "de": "Dehnung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 51568,
+          "width": 360,
+          "height": 360,
+          "frames": 242,
+          "fps": 24,
+          "seconds": 10.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 485682,
+          "width": 360,
+          "height": 360,
+          "frames": 242,
+          "fps": 24,
+          "seconds": 10.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 7102,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 54561,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 52473,
+          "width": 360,
+          "height": 360,
+          "frames": 242,
+          "fps": 24,
+          "seconds": 10.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 544152,
+          "width": 360,
+          "height": 360,
+          "frames": 242,
+          "fps": 24,
+          "seconds": 10.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 7217,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 55899,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_sphinx_body-weight/back_sphinx_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 485682,
+          "width": 360,
+          "height": 360,
+          "frames": 242,
+          "fps": 24,
+          "seconds": 10.08
+        },
+        {
+          "file": "exercises/back/back_sphinx_body-weight/back_sphinx_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 7102,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_sphinx_body-weight/back_sphinx_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 544152,
+          "width": 360,
+          "height": 360,
+          "frames": 242,
+          "fps": 24,
+          "seconds": 10.08
+        },
+        {
+          "file": "exercises/back/back_sphinx_body-weight/back_sphinx_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7217,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "back_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_body-weight_0-3.zip"
+      },
+      "path": "exercises/back/back_sphinx_body-weight"
+    },
+    {
+      "id": "tricep-pushdown",
+      "fileName": "triceps_tricep-pushdown_cable",
+      "group": "triceps",
+      "zipGroup": "triceps_cable",
+      "name": {
+        "en": "Tricep Pushdown",
+        "de": "Trizepsdrücken am Kabel"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 45674,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 314270,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12259,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 82920,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 39422,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 285855,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12349,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 79156,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_tricep-pushdown_cable/triceps_tricep-pushdown_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 314270,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_tricep-pushdown_cable/triceps_tricep-pushdown_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12259,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_tricep-pushdown_cable/triceps_tricep-pushdown_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 285855,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_tricep-pushdown_cable/triceps_tricep-pushdown_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12349,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "triceps_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_tricep-pushdown_cable"
+    },
+    {
+      "id": "wrist-curl-barbell",
+      "fileName": "forearms_wrist-curl_barbell",
+      "group": "forearms",
+      "zipGroup": "forearms_barbell",
+      "name": {
+        "en": "Barbell Wrist Curl",
+        "de": "Langhantel-Handgelenkcurl"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 42838,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 297617,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13133,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 92723,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 38703,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 302370,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12605,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 89647,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/forearms/forearms_wrist-curl_barbell/forearms_wrist-curl_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 297617,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "file": "exercises/forearms/forearms_wrist-curl_barbell/forearms_wrist-curl_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13133,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/forearms/forearms_wrist-curl_barbell/forearms_wrist-curl_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 302370,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "file": "exercises/forearms/forearms_wrist-curl_barbell/forearms_wrist-curl_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12605,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "forearms_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/forearms_barbell_0-3.zip"
+      },
+      "path": "exercises/forearms/forearms_wrist-curl_barbell"
+    },
+    {
+      "id": "wrist-curl-dumbbell",
+      "fileName": "forearms_wrist-curl_dumbbell",
+      "group": "forearms",
+      "zipGroup": "forearms_dumbbell",
+      "name": {
+        "en": "Dumbbell Wrist Curl",
+        "de": "Kurzhantel-Handgelenkcurl"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-28",
+      "muscles": {
+        "primary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 33000,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 221280,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15325,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 104356,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 31601,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 207448,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14006,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 97369,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/forearms/forearms_wrist-curl_dumbbell/forearms_wrist-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 221280,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "file": "exercises/forearms/forearms_wrist-curl_dumbbell/forearms_wrist-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15325,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/forearms/forearms_wrist-curl_dumbbell/forearms_wrist-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 207448,
+          "width": 360,
+          "height": 360,
+          "frames": 72,
+          "fps": 24,
+          "seconds": 3.0
+        },
+        {
+          "file": "exercises/forearms/forearms_wrist-curl_dumbbell/forearms_wrist-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14006,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-28",
+          "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+        }
+      ],
+      "zip": {
+        "name": "forearms_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/forearms_dumbbell_0-3.zip"
+      },
+      "path": "exercises/forearms/forearms_wrist-curl_dumbbell"
     }
   ]
 }

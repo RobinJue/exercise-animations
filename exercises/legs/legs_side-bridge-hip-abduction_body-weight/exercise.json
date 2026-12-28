@@ -1,0 +1,170 @@
+{
+  "id": "side-plank-with-leg-raise",
+  "fileName": "legs_side-bridge-hip-abduction_body-weight",
+  "group": "legs",
+  "zipGroup": "legs_body-weight",
+  "name": {
+    "en": "Side Plank with Leg Raise",
+    "de": "Seitstütz mit Beinheben"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "abductors",
+        "en": "Abductors",
+        "de": "Abduktoren"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Trunk flexion",
+    "de": "Rumpfbeugung"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 91899,
+      "width": 360,
+      "height": 360,
+      "frames": 170,
+      "fps": 24,
+      "seconds": 7.08
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1255539,
+      "width": 360,
+      "height": 360,
+      "frames": 170,
+      "fps": 24,
+      "seconds": 7.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10704,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 107216,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 88048,
+      "width": 360,
+      "height": 360,
+      "frames": 170,
+      "fps": 24,
+      "seconds": 7.08
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 1170982,
+      "width": 360,
+      "height": 360,
+      "frames": 170,
+      "fps": 24,
+      "seconds": 7.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 10211,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 97650,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_side-bridge-hip-abduction_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1255539,
+      "width": 360,
+      "height": 360,
+      "frames": 170,
+      "fps": 24,
+      "seconds": 7.08
+    },
+    {
+      "file": "legs_side-bridge-hip-abduction_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10704,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_side-bridge-hip-abduction_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 1170982,
+      "width": 360,
+      "height": 360,
+      "frames": 170,
+      "fps": 24,
+      "seconds": 7.08
+    },
+    {
+      "file": "legs_side-bridge-hip-abduction_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10211,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "legs_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+  }
+}

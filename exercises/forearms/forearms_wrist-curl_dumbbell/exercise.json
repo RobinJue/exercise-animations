@@ -1,0 +1,169 @@
+{
+  "id": "wrist-curl-dumbbell",
+  "fileName": "forearms_wrist-curl_dumbbell",
+  "group": "forearms",
+  "zipGroup": "forearms_dumbbell",
+  "name": {
+    "en": "Dumbbell Wrist Curl",
+    "de": "Kurzhantel-Handgelenkcurl"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 33000,
+      "width": 360,
+      "height": 360,
+      "frames": 72,
+      "fps": 24,
+      "seconds": 3.0
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 221280,
+      "width": 360,
+      "height": 360,
+      "frames": 72,
+      "fps": 24,
+      "seconds": 3.0
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 15325,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 104356,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 31601,
+      "width": 360,
+      "height": 360,
+      "frames": 72,
+      "fps": 24,
+      "seconds": 3.0
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 207448,
+      "width": 360,
+      "height": 360,
+      "frames": 72,
+      "fps": 24,
+      "seconds": 3.0
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14006,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 97369,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "forearms_wrist-curl_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 221280,
+      "width": 360,
+      "height": 360,
+      "frames": 72,
+      "fps": 24,
+      "seconds": 3.0
+    },
+    {
+      "file": "forearms_wrist-curl_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 15325,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "forearms_wrist-curl_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 207448,
+      "width": 360,
+      "height": 360,
+      "frames": 72,
+      "fps": 24,
+      "seconds": 3.0
+    },
+    {
+      "file": "forearms_wrist-curl_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14006,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "forearms_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/forearms_dumbbell_0-3.zip"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "bent-knee-hip-raise",
+  "fileName": "core_hip-raise-bent-knee_body-weight",
+  "group": "core",
+  "zipGroup": "core_body-weight",
+  "name": {
+    "en": "Bent-Knee Hip Raise",
+    "de": "Hüftheben mit gebeugten Knien"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      },
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Hip hinge",
+    "de": "Hüftbeuge"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 87366,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1186215,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 12599,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 132548,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 73905,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 995337,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11897,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 121384,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "core_hip-raise-bent-knee_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1186215,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "file": "core_hip-raise-bent-knee_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 12599,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "core_hip-raise-bent-knee_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 995337,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "file": "core_hip-raise-bent-knee_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11897,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches."
+    }
+  ],
+  "zip": {
+    "name": "core_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+  }
+}

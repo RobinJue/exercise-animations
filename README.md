@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 49 of 1,324" src="https://img.shields.io/badge/exercises-49%20of%201%2C324-555555">
+<img alt="exercises: 74 of 1,324" src="https://img.shields.io/badge/exercises-74%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="49 of 1,324 exercises (3.7 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="74 of 1,324 exercises (5.6 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -103,10 +103,10 @@ The figure and the background stay the same in every colour.
 <!-- BEGIN formats -->
 <table>
 <tr>
-<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 2.83–10.21 s loop<br>28–199 kB<br>in the zips</sub></td>
-<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 2.83–10.21 s loop<br>194–3275 kB<br>repository and zips</sub></td>
+<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>11–199 kB<br>in the zips</sub></td>
+<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>15–3275 kB<br>repository and zips</sub></td>
 <td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–17 kB<br>repository and zips</sub></td>
-<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>49–208 kB<br>in the zips</sub></td>
+<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>34–208 kB<br>in the zips</sub></td>
 </tr>
 </table>
 
@@ -124,12 +124,18 @@ The figure and the background stay the same in every colour.
 - chest · barbell: [chest_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_barbell_0-3.zip)
 - chest · body-weight: [chest_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_body-weight_0-3.zip)
 - chest · dumbbell: [chest_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip)
+- chest · leverage-machine: [chest_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_leverage-machine_0-3.zip)
 - core · body-weight: [core_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip)
+- core · weighted: [core_weighted_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_weighted_0-3.zip)
+- forearms · barbell: [forearms_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/forearms_barbell_0-3.zip)
+- forearms · dumbbell: [forearms_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/forearms_dumbbell_0-3.zip)
 - legs · barbell: [legs_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip)
 - legs · body-weight: [legs_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip)
 - legs · leverage-machine: [legs_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_leverage-machine_0-3.zip)
 - shoulders · barbell: [shoulders_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_barbell_0-3.zip)
 - shoulders · dumbbell: [shoulders_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip)
+- triceps · body-weight: [triceps_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_body-weight_0-3.zip)
+- triceps · cable: [triceps_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip)
 
 </details>
 <!-- END formats -->
@@ -254,7 +260,7 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/api-costs-dark.svg">
-<img src="assets/api-costs-light.svg" alt="$3,235 of agent work at API list prices; still to come, estimated, + ~$7,500 at list prices (as of 28 Dec 2026)" width="100%">
+<img src="assets/api-costs-light.svg" alt="$3,230 of agent work at API list prices; still to come, estimated, + ~$7,400 at list prices (as of 28 Dec 2026)" width="100%">
 </picture>
 <!-- api-costs:end -->
 
