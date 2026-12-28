@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 74 of 1,324" src="https://img.shields.io/badge/exercises-74%20of%201%2C324-555555">
+<img alt="exercises: 75 of 1,324" src="https://img.shields.io/badge/exercises-75%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="74 of 1,324 exercises (5.6 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="75 of 1,324 exercises (5.7 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -260,7 +260,7 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/api-costs-dark.svg">
-<img src="assets/api-costs-light.svg" alt="$3,236 of agent work at API list prices; still to come, estimated, + ~$7,500 at list prices (as of 28 Dec 2026)" width="100%">
+<img src="assets/api-costs-light.svg" alt="$3,237 of agent work at API list prices; still to come, estimated, + ~$7,500 at list prices (as of 28 Dec 2026)" width="100%">
 </picture>
 <!-- api-costs:end -->
 
