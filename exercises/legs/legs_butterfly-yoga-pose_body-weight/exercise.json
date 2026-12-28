@@ -1,0 +1,164 @@
+{
+  "id": "butterfly-stretch",
+  "fileName": "legs_butterfly-yoga-pose_body-weight",
+  "group": "legs",
+  "zipGroup": "legs_body-weight",
+  "name": {
+    "en": "Butterfly Stretch",
+    "de": "Schmetterlingsdehnung"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Trunk flexion",
+    "de": "Rumpfbeugung"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 196056,
+      "width": 360,
+      "height": 360,
+      "frames": 245,
+      "fps": 24,
+      "seconds": 10.21
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 3201847,
+      "width": 360,
+      "height": 360,
+      "frames": 245,
+      "fps": 24,
+      "seconds": 10.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 15905,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 205517,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 174583,
+      "width": 360,
+      "height": 360,
+      "frames": 245,
+      "fps": 24,
+      "seconds": 10.21
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 2746390,
+      "width": 360,
+      "height": 360,
+      "frames": 245,
+      "fps": 24,
+      "seconds": 10.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 15164,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 189115,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_butterfly-yoga-pose_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 3201847,
+      "width": 360,
+      "height": 360,
+      "frames": 245,
+      "fps": 24,
+      "seconds": 10.21
+    },
+    {
+      "file": "legs_butterfly-yoga-pose_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 15905,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_butterfly-yoga-pose_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 2746390,
+      "width": 360,
+      "height": 360,
+      "frames": 245,
+      "fps": 24,
+      "seconds": 10.21
+    },
+    {
+      "file": "legs_butterfly-yoga-pose_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 15164,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "Crunch, negative crunch, lying leg-hip raise, lower back curl, butterfly stretch and barbell speed squat added."
+    }
+  ],
+  "zip": {
+    "name": "legs_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+  }
+}

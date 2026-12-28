@@ -1,0 +1,175 @@
+{
+  "id": "lying-leg-hip-raise",
+  "fileName": "core_lying-leg-hip-raise_body-weight",
+  "group": "core",
+  "zipGroup": "core_body-weight",
+  "name": {
+    "en": "Lying Leg-Hip Raise",
+    "de": "Beinheben mit Hüftheben"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "abs",
+        "en": "Abs",
+        "de": "Bauchmuskeln"
+      },
+      {
+        "id": "core",
+        "en": "Core",
+        "de": "Rumpf"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Trunk flexion",
+    "de": "Rumpfbeugung"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 114072,
+      "width": 360,
+      "height": 360,
+      "frames": 149,
+      "fps": 24,
+      "seconds": 6.21
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1084222,
+      "width": 360,
+      "height": 360,
+      "frames": 149,
+      "fps": 24,
+      "seconds": 6.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10255,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 110667,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 98090,
+      "width": 360,
+      "height": 360,
+      "frames": 149,
+      "fps": 24,
+      "seconds": 6.21
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 951570,
+      "width": 360,
+      "height": 360,
+      "frames": 149,
+      "fps": 24,
+      "seconds": 6.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9419,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 99361,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "core_lying-leg-hip-raise_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1084222,
+      "width": 360,
+      "height": 360,
+      "frames": 149,
+      "fps": 24,
+      "seconds": 6.21
+    },
+    {
+      "file": "core_lying-leg-hip-raise_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10255,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "core_lying-leg-hip-raise_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 951570,
+      "width": 360,
+      "height": 360,
+      "frames": 149,
+      "fps": 24,
+      "seconds": 6.21
+    },
+    {
+      "file": "core_lying-leg-hip-raise_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9419,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "Crunch, negative crunch, lying leg-hip raise, lower back curl, butterfly stretch and barbell speed squat added."
+    }
+  ],
+  "zip": {
+    "name": "core_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+  }
+}

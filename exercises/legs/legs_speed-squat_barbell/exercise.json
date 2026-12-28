@@ -1,0 +1,180 @@
+{
+  "id": "barbell-speed-squat",
+  "fileName": "legs_speed-squat_barbell",
+  "group": "legs",
+  "zipGroup": "legs_barbell",
+  "name": {
+    "en": "Barbell Speed Squat",
+    "de": "Speed-Kniebeuge (Langhantel)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      },
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      },
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Squat",
+    "de": "Kniebeuge"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 65399,
+      "width": 360,
+      "height": 360,
+      "frames": 68,
+      "fps": 24,
+      "seconds": 2.83
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 618864,
+      "width": 360,
+      "height": 360,
+      "frames": 68,
+      "fps": 24,
+      "seconds": 2.83
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 9376,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 106889,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 65049,
+      "width": 360,
+      "height": 360,
+      "frames": 68,
+      "fps": 24,
+      "seconds": 2.83
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 630755,
+      "width": 360,
+      "height": 360,
+      "frames": 68,
+      "fps": 24,
+      "seconds": 2.83
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9562,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 107339,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_speed-squat_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 618864,
+      "width": 360,
+      "height": 360,
+      "frames": 68,
+      "fps": 24,
+      "seconds": 2.83
+    },
+    {
+      "file": "legs_speed-squat_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 9376,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_speed-squat_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 630755,
+      "width": 360,
+      "height": 360,
+      "frames": 68,
+      "fps": 24,
+      "seconds": 2.83
+    },
+    {
+      "file": "legs_speed-squat_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9562,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "Crunch, negative crunch, lying leg-hip raise, lower back curl, butterfly stretch and barbell speed squat added."
+    }
+  ],
+  "zip": {
+    "name": "legs_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip"
+  }
+}

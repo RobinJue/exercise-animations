@@ -1,0 +1,175 @@
+{
+  "id": "lower-back-curl",
+  "fileName": "back_lower-back-curl_body-weight",
+  "group": "back",
+  "zipGroup": "back_body-weight",
+  "name": {
+    "en": "Lower Back Curl",
+    "de": "Rückenstrecken am Boden"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-28",
+  "muscles": {
+    "primary": [
+      {
+        "id": "lower back",
+        "en": "Lower back",
+        "de": "Unterer Rücken"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      },
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Trunk flexion",
+    "de": "Rumpfbeugung"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 57884,
+      "width": 360,
+      "height": 360,
+      "frames": 128,
+      "fps": 24,
+      "seconds": 5.33
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 714531,
+      "width": 360,
+      "height": 360,
+      "frames": 128,
+      "fps": 24,
+      "seconds": 5.33
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 9706,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 87459,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 51323,
+      "width": 360,
+      "height": 360,
+      "frames": 128,
+      "fps": 24,
+      "seconds": 5.33
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 651977,
+      "width": 360,
+      "height": 360,
+      "frames": 128,
+      "fps": 24,
+      "seconds": 5.33
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9394,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 81594,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "back_lower-back-curl_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 714531,
+      "width": 360,
+      "height": 360,
+      "frames": 128,
+      "fps": 24,
+      "seconds": 5.33
+    },
+    {
+      "file": "back_lower-back-curl_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 9706,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "back_lower-back-curl_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 651977,
+      "width": 360,
+      "height": 360,
+      "frames": 128,
+      "fps": 24,
+      "seconds": 5.33
+    },
+    {
+      "file": "back_lower-back-curl_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9394,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-28",
+      "note": "Crunch, negative crunch, lying leg-hip raise, lower back curl, butterfly stretch and barbell speed squat added."
+    }
+  ],
+  "zip": {
+    "name": "back_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_body-weight_0-3.zip"
+  }
+}
