@@ -1,0 +1,185 @@
+{
+  "id": "row-cable",
+  "fileName": "back_row_cable",
+  "group": "back",
+  "zipGroup": "back_cable",
+  "name": {
+    "en": "Seated Cable Row",
+    "de": "Rudern sitzend am Kabelzug"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-29",
+  "muscles": {
+    "primary": [
+      {
+        "id": "lats",
+        "en": "Lats",
+        "de": "Latissimus"
+      },
+      {
+        "id": "upper back",
+        "en": "Upper back",
+        "de": "Oberer Rücken"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      },
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      },
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "cable",
+      "en": "Cable machine",
+      "de": "Kabelzug"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal pull",
+    "de": "Horizontales Ziehen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 68861,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 563572,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 15980,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 121640,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 62688,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 514546,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 16090,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 116383,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "back_row_cable_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 563572,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "file": "back_row_cable_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 15980,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "back_row_cable_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 514546,
+      "width": 360,
+      "height": 360,
+      "frames": 110,
+      "fps": 24,
+      "seconds": 4.58
+    },
+    {
+      "file": "back_row_cable_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 16090,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-29",
+      "note": "Cable crunch, seated cable row and seated dumbbell shoulder press."
+    }
+  ],
+  "zip": {
+    "name": "back_cable_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip"
+  }
+}
