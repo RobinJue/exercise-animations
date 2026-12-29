@@ -7,8 +7,8 @@
     "en": "Tricep Pushdown",
     "de": "Trizepsdrücken am Kabel"
   },
-  "version": "0.0.0",
-  "date": "2026-12-28",
+  "version": "0.0.1",
+  "date": "2026-12-29",
   "muscles": {
     "primary": [
       {
@@ -34,7 +34,7 @@
     {
       "kind": "video",
       "figure": "man",
-      "bytes": 45674,
+      "bytes": 43179,
       "width": 360,
       "height": 360,
       "frames": 91,
@@ -44,7 +44,7 @@
     {
       "kind": "loop",
       "figure": "man",
-      "bytes": 314270,
+      "bytes": 312831,
       "width": 360,
       "height": 360,
       "frames": 91,
@@ -54,21 +54,21 @@
     {
       "kind": "thumbnail",
       "figure": "man",
-      "bytes": 12259,
+      "bytes": 13420,
       "width": 132,
       "height": 132
     },
     {
       "kind": "strip",
       "figure": "man",
-      "bytes": 82920,
+      "bytes": 90657,
       "width": 1080,
       "height": 360
     },
     {
       "kind": "video",
       "figure": "woman",
-      "bytes": 39422,
+      "bytes": 38124,
       "width": 360,
       "height": 360,
       "frames": 91,
@@ -78,7 +78,7 @@
     {
       "kind": "loop",
       "figure": "woman",
-      "bytes": 285855,
+      "bytes": 284037,
       "width": 360,
       "height": 360,
       "frames": 91,
@@ -88,14 +88,14 @@
     {
       "kind": "thumbnail",
       "figure": "woman",
-      "bytes": 12349,
+      "bytes": 13469,
       "width": 132,
       "height": 132
     },
     {
       "kind": "strip",
       "figure": "woman",
-      "bytes": 79156,
+      "bytes": 86976,
       "width": 1080,
       "height": 360
     }
@@ -107,7 +107,7 @@
       "theme": "light",
       "format": "gif",
       "figure": "man",
-      "bytes": 314270,
+      "bytes": 312831,
       "width": 360,
       "height": 360,
       "frames": 91,
@@ -120,7 +120,7 @@
       "theme": "light",
       "format": "png",
       "figure": "man",
-      "bytes": 12259,
+      "bytes": 13420,
       "width": 132,
       "height": 132
     },
@@ -130,7 +130,7 @@
       "theme": "light",
       "format": "gif",
       "figure": "woman",
-      "bytes": 285855,
+      "bytes": 284037,
       "width": 360,
       "height": 360,
       "frames": 91,
@@ -143,12 +143,18 @@
       "theme": "light",
       "format": "png",
       "figure": "woman",
-      "bytes": 12349,
+      "bytes": 13469,
       "width": 132,
       "height": 132
     }
   ],
   "history": [
+    {
+      "version": "0.0.1",
+      "library": "0.3",
+      "date": "2026-12-29",
+      "note": "Bar triceps pushdown redrawn with a soft elbow at the bottom."
+    },
     {
       "version": "0.0.0",
       "library": "0.3",
