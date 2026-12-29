@@ -1,0 +1,170 @@
+{
+  "id": "weighted-round-arm",
+  "fileName": "shoulders_round-arm_weighted",
+  "group": "shoulders",
+  "zipGroup": "shoulders_weighted",
+  "name": {
+    "en": "Weighted Round Arm",
+    "de": "Vorgebeugtes Seitheben (Kurzhanteln)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-29",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "upper back",
+        "en": "Upper back",
+        "de": "Oberer Rücken"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm raise",
+    "de": "Armheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 72551,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 625206,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 11146,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 91465,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 71103,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 656950,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11647,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 94141,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_round-arm_weighted_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 625206,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "shoulders_round-arm_weighted_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 11146,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_round-arm_weighted_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 656950,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "shoulders_round-arm_weighted_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11647,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-29",
+      "note": "Hanging reverse crunch, bent-over lateral raise and pelvic tilt into bridge."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_weighted_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_weighted_0-3.zip"
+  }
+}

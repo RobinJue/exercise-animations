@@ -1,0 +1,170 @@
+{
+  "id": "suspended-reverse-crunch",
+  "fileName": "core_suspended-reverse-crunch_body-weight",
+  "group": "core",
+  "zipGroup": "core_body-weight",
+  "name": {
+    "en": "Suspended Reverse Crunch",
+    "de": "Reverse Crunch im Hang"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-29",
+  "muscles": {
+    "primary": [
+      {
+        "id": "abs",
+        "en": "Abs",
+        "de": "Bauchmuskeln"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "core",
+        "en": "Core",
+        "de": "Rumpf"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "pullup-bar",
+      "en": "Pull-up bar",
+      "de": "Klimmzugstange"
+    }
+  ],
+  "movementPattern": {
+    "en": "Hip and trunk flexion",
+    "de": "Hüft- und Rumpfbeugung"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 56928,
+      "width": 360,
+      "height": 360,
+      "frames": 127,
+      "fps": 24,
+      "seconds": 5.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 511545,
+      "width": 360,
+      "height": 360,
+      "frames": 127,
+      "fps": 24,
+      "seconds": 5.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 9476,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 70969,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 55187,
+      "width": 360,
+      "height": 360,
+      "frames": 127,
+      "fps": 24,
+      "seconds": 5.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 466416,
+      "width": 360,
+      "height": 360,
+      "frames": 127,
+      "fps": 24,
+      "seconds": 5.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9287,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 68919,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "core_suspended-reverse-crunch_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 511545,
+      "width": 360,
+      "height": 360,
+      "frames": 127,
+      "fps": 24,
+      "seconds": 5.29
+    },
+    {
+      "file": "core_suspended-reverse-crunch_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 9476,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "core_suspended-reverse-crunch_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 466416,
+      "width": 360,
+      "height": 360,
+      "frames": 127,
+      "fps": 24,
+      "seconds": 5.29
+    },
+    {
+      "file": "core_suspended-reverse-crunch_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9287,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-29",
+      "note": "Hanging reverse crunch, bent-over lateral raise and pelvic tilt into bridge."
+    }
+  ],
+  "zip": {
+    "name": "core_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+  }
+}
