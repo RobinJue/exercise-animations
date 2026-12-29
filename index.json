@@ -165,6 +165,21 @@
       "removed": [],
       "additions": [
         {
+          "date": "2026-12-29",
+          "note": "Reverse-grip triceps pushdown and the cable lying fly.",
+          "added": [
+            {
+              "id": "reverse-grip-pushdown",
+              "version": "0.0.0"
+            },
+            {
+              "id": "cable-lying-fly",
+              "version": "0.0.1"
+            }
+          ],
+          "changed": []
+        },
+        {
           "date": "2026-12-28",
           "note": "Crunch, negative crunch, lying leg-hip raise, lower back curl, butterfly stretch and barbell speed squat added. 25 exercises added: curls, dips, front raises, reverse flys, hanging raises, abdominal, hip, wrist, cable and machine exercises and two stretches. Half sit-up added.",
           "added": [
@@ -13683,6 +13698,347 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
       },
       "path": "exercises/core/core_half-sit-up_body-weight"
+    },
+    {
+      "id": "reverse-grip-pushdown",
+      "fileName": "triceps_reverse-grip-pushdown_cable",
+      "group": "triceps",
+      "zipGroup": "triceps_cable",
+      "name": {
+        "en": "Reverse-Grip Pushdown",
+        "de": "Trizepsdrücken im Untergriff"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-29",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 44163,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 315246,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13457,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 90830,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 39077,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 290968,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13432,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 87465,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_reverse-grip-pushdown_cable/triceps_reverse-grip-pushdown_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 315246,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_reverse-grip-pushdown_cable/triceps_reverse-grip-pushdown_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13457,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_reverse-grip-pushdown_cable/triceps_reverse-grip-pushdown_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 290968,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_reverse-grip-pushdown_cable/triceps_reverse-grip-pushdown_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13432,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-29",
+          "note": "Reverse-grip triceps pushdown and the cable lying fly."
+        }
+      ],
+      "zip": {
+        "name": "triceps_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_reverse-grip-pushdown_cable"
+    },
+    {
+      "id": "cable-lying-fly",
+      "fileName": "chest_lying-fly_cable",
+      "group": "chest",
+      "zipGroup": "chest_cable",
+      "name": {
+        "en": "Cable Lying Fly",
+        "de": "Fliegende am Kabelzug im Liegen"
+      },
+      "version": "0.0.1",
+      "date": "2026-12-29",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Chest fly",
+        "de": "Fliegende"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 49149,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 298015,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 10771,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 81698,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 44591,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 285717,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 10834,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 80548,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_lying-fly_cable/chest_lying-fly_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 298015,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/chest/chest_lying-fly_cable/chest_lying-fly_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 10771,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_lying-fly_cable/chest_lying-fly_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 285717,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/chest/chest_lying-fly_cable/chest_lying-fly_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10834,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.1",
+          "library": "0.3",
+          "date": "2026-12-29",
+          "note": "Reverse-grip triceps pushdown and the cable lying fly."
+        }
+      ],
+      "zip": {
+        "name": "chest_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_cable_0-3.zip"
+      },
+      "path": "exercises/chest/chest_lying-fly_cable"
     }
   ]
 }

@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 75 of 1,324" src="https://img.shields.io/badge/exercises-75%20of%201%2C324-555555">
+<img alt="exercises: 77 of 1,324" src="https://img.shields.io/badge/exercises-77%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="75 of 1,324 exercises (5.7 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="77 of 1,324 exercises (5.8 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -123,6 +123,7 @@ The figure and the background stay the same in every colour.
 - biceps · dumbbell: [biceps_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip)
 - chest · barbell: [chest_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_barbell_0-3.zip)
 - chest · body-weight: [chest_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_body-weight_0-3.zip)
+- chest · cable: [chest_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_cable_0-3.zip)
 - chest · dumbbell: [chest_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip)
 - chest · leverage-machine: [chest_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_leverage-machine_0-3.zip)
 - core · body-weight: [core_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip)

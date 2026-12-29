@@ -1,0 +1,175 @@
+{
+  "id": "cable-lying-fly",
+  "fileName": "chest_lying-fly_cable",
+  "group": "chest",
+  "zipGroup": "chest_cable",
+  "name": {
+    "en": "Cable Lying Fly",
+    "de": "Fliegende am Kabelzug im Liegen"
+  },
+  "version": "0.0.1",
+  "date": "2026-12-29",
+  "muscles": {
+    "primary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "cable",
+      "en": "Cable machine",
+      "de": "Kabelzug"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Chest fly",
+    "de": "Fliegende"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 49149,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 298015,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10771,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 81698,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 44591,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 285717,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 10834,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 80548,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "chest_lying-fly_cable_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 298015,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "chest_lying-fly_cable_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10771,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "chest_lying-fly_cable_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 285717,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "chest_lying-fly_cable_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10834,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.1",
+      "library": "0.3",
+      "date": "2026-12-29",
+      "note": "Reverse-grip triceps pushdown and the cable lying fly."
+    }
+  ],
+  "zip": {
+    "name": "chest_cable_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_cable_0-3.zip"
+  }
+}
