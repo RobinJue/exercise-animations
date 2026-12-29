@@ -1,0 +1,164 @@
+{
+  "id": "v-bar-pushdown",
+  "fileName": "triceps_triceps-pushdown-v-bar_cable",
+  "group": "triceps",
+  "zipGroup": "triceps_cable",
+  "name": {
+    "en": "V-Bar Pushdown",
+    "de": "Trizepsdrücken mit V-Griff"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-29",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "cable",
+      "en": "Cable machine",
+      "de": "Kabelzug"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm extension",
+    "de": "Armstrecken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 40157,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 281329,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13276,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 87592,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 36760,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 281315,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13340,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 85341,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_triceps-pushdown-v-bar_cable_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 281329,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "triceps_triceps-pushdown-v-bar_cable_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13276,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_triceps-pushdown-v-bar_cable_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 281315,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "triceps_triceps-pushdown-v-bar_cable_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13340,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-29",
+      "note": "Rope and V-bar triceps pushdown."
+    }
+  ],
+  "zip": {
+    "name": "triceps_cable_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip"
+  }
+}
