@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 83 of 1,324" src="https://img.shields.io/badge/exercises-83%20of%201%2C324-555555">
+<img alt="exercises: 84 of 1,324" src="https://img.shields.io/badge/exercises-84%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -16,12 +16,12 @@
 
 <!-- BEGIN hero -->
 <p align="center">
-<a href="exercises/legs/legs_glute-bridge_body-weight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-man-dark.gif"><img src="assets/readme/glute-bridge-man-light.gif" alt="Glute Bridge, man" width="18%"></picture></a>
+<a href="exercises/back/back_pull-up_body-weight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/pull-up-man-dark.gif"><img src="assets/readme/pull-up-man-light.gif" alt="Pull-Up, man" width="18%"></picture></a>
 <a href="exercises/legs/legs_leg-extension_leverage-machine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/leg-extension-man-dark.gif"><img src="assets/readme/leg-extension-man-light.gif" alt="Leg Extension, man" width="18%"></picture></a>
 <a href="exercises/chest/chest_bench-press_barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-man-dark.gif"><img src="assets/readme/bench-press-barbell-man-light.gif" alt="Barbell Bench Press, man" width="18%"></picture></a>
 <a href="exercises/shoulders/shoulders_lateral-raise_dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-man-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-man-light.gif" alt="Dumbbell Lateral Raise, man" width="18%"></picture></a>
 <a href="exercises/biceps/biceps_curl_cable"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/curl-cable-man-dark.gif"><img src="assets/readme/curl-cable-man-light.gif" alt="Cable Curl, man" width="18%"></picture></a><br>
-<a href="exercises/legs/legs_glute-bridge_body-weight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/glute-bridge-woman-dark.gif"><img src="assets/readme/glute-bridge-woman-light.gif" alt="Glute Bridge, woman" width="18%"></picture></a>
+<a href="exercises/back/back_pull-up_body-weight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/pull-up-woman-dark.gif"><img src="assets/readme/pull-up-woman-light.gif" alt="Pull-Up, woman" width="18%"></picture></a>
 <a href="exercises/legs/legs_leg-extension_leverage-machine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/leg-extension-woman-dark.gif"><img src="assets/readme/leg-extension-woman-light.gif" alt="Leg Extension, woman" width="18%"></picture></a>
 <a href="exercises/chest/chest_bench-press_barbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/bench-press-barbell-woman-dark.gif"><img src="assets/readme/bench-press-barbell-woman-light.gif" alt="Barbell Bench Press, woman" width="18%"></picture></a>
 <a href="exercises/shoulders/shoulders_lateral-raise_dumbbell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/lateral-raise-dumbbell-woman-dark.gif"><img src="assets/readme/lateral-raise-dumbbell-woman-light.gif" alt="Dumbbell Lateral Raise, woman" width="18%"></picture></a>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="83 of 1,324 exercises (6.3 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="84 of 1,324 exercises (6.3 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
