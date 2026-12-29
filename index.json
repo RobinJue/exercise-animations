@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-29",
-          "note": "Reverse-grip triceps pushdown and the cable lying fly. Rope and V-bar triceps pushdown. Hanging reverse crunch, bent-over lateral raise and pelvic tilt into bridge. Bar triceps pushdown redrawn with a soft elbow at the bottom.",
+          "note": "Reverse-grip triceps pushdown and the cable lying fly. Rope and V-bar triceps pushdown. Hanging reverse crunch, bent-over lateral raise and pelvic tilt into bridge. Bar triceps pushdown redrawn with a soft elbow at the bottom. Incline dumbbell press, palms facing each other.",
           "added": [
             {
               "id": "reverse-grip-pushdown",
@@ -194,6 +194,10 @@
             },
             {
               "id": "pelvic-tilt-into-bridge",
+              "version": "0.0.0"
+            },
+            {
+              "id": "incline-press-dumbbell",
               "version": "0.0.0"
             }
           ],
@@ -14913,6 +14917,182 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
       },
       "path": "exercises/legs/legs_pelvic-tilt-into-bridge_body-weight"
+    },
+    {
+      "id": "incline-press-dumbbell",
+      "fileName": "chest_incline-press_dumbbell",
+      "group": "chest",
+      "zipGroup": "chest_dumbbell",
+      "name": {
+        "en": "Incline Dumbbell Press",
+        "de": "Schrägbankdrücken (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-29",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 58935,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 445333,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13315,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 104209,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 58167,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 453862,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13428,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 100966,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_incline-press_dumbbell/chest_incline-press_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 445333,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "file": "exercises/chest/chest_incline-press_dumbbell/chest_incline-press_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13315,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_incline-press_dumbbell/chest_incline-press_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 453862,
+          "width": 360,
+          "height": 360,
+          "frames": 96,
+          "fps": 24,
+          "seconds": 4.0
+        },
+        {
+          "file": "exercises/chest/chest_incline-press_dumbbell/chest_incline-press_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13428,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-29",
+          "note": "Incline dumbbell press, palms facing each other."
+        }
+      ],
+      "zip": {
+        "name": "chest_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip"
+      },
+      "path": "exercises/chest/chest_incline-press_dumbbell"
     }
   ]
 }
