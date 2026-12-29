@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-29",
-          "note": "Reverse-grip triceps pushdown and the cable lying fly. Rope and V-bar triceps pushdown. Hanging reverse crunch, bent-over lateral raise and pelvic tilt into bridge. Bar triceps pushdown redrawn with a soft elbow at the bottom. Incline dumbbell press, palms facing each other. Pull-up with the back foot resting on the front leg. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.3 keep working. Cable crunch, seated cable row and seated dumbbell shoulder press.",
+          "note": "Reverse-grip triceps pushdown and the cable lying fly. Rope and V-bar triceps pushdown. Hanging reverse crunch, bent-over lateral raise and pelvic tilt into bridge. Bar triceps pushdown redrawn with a soft elbow at the bottom. Incline dumbbell press, palms facing each other. Pull-up with the back foot resting on the front leg. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.3 keep working. Cable crunch, seated cable row and seated dumbbell shoulder press. Barbell row.",
           "added": [
             {
               "id": "reverse-grip-pushdown",
@@ -210,6 +210,10 @@
             },
             {
               "id": "seated-dumbbell-shoulder-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "row-barbell",
               "version": "0.0.0"
             }
           ],
@@ -15707,6 +15711,192 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
       },
       "path": "exercises/shoulders/shoulders_seated-shoulder-press_dumbbell"
+    },
+    {
+      "id": "row-barbell",
+      "fileName": "back_row_barbell",
+      "group": "back",
+      "zipGroup": "back_barbell",
+      "name": {
+        "en": "Barbell Row",
+        "de": "Langhantelrudern vorgebeugt"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-29",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal pull",
+        "de": "Horizontales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 72222,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 589160,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11244,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 112495,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 61300,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 542868,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11133,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 106316,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_row_barbell/back_row_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 589160,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_row_barbell/back_row_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11244,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_row_barbell/back_row_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 542868,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_row_barbell/back_row_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11133,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-29",
+          "note": "Barbell row."
+        }
+      ],
+      "zip": {
+        "name": "back_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_barbell_0-3.zip"
+      },
+      "path": "exercises/back/back_row_barbell"
     }
   ]
 }
