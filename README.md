@@ -265,7 +265,7 @@ The details, and the draft of the commercial licence, are in [LICENSING.md](LICE
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/api-costs-dark.svg">
-<img src="assets/api-costs-light.svg" alt="$3,328 of agent work at API list prices; still to come, estimated, + ~$6,300 at list prices (as of 29 Dec 2026)" width="100%">
+<img src="assets/api-costs-light.svg" alt="$3,332 of agent work at API list prices; still to come, estimated, + ~$6,100 at list prices (as of 29 Dec 2026)" width="100%">
 </picture>
 <!-- api-costs:end -->
 
