@@ -166,10 +166,26 @@
       "additions": [
         {
           "date": "2026-12-30",
-          "note": "Standing dumbbell shoulder press.",
+          "note": "Standing dumbbell shoulder press. Standing calf raise, lat pulldown, lying leg curl and leg press.",
           "added": [
             {
               "id": "standing-dumbbell-overhead-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "calf-raise-standing",
+              "version": "0.0.0"
+            },
+            {
+              "id": "lat-pulldown",
+              "version": "0.0.0"
+            },
+            {
+              "id": "leg-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "leg-press",
               "version": "0.0.0"
             }
           ],
@@ -16089,6 +16105,699 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
       },
       "path": "exercises/shoulders/shoulders_standing-overhead-press_dumbbell"
+    },
+    {
+      "id": "calf-raise-standing",
+      "fileName": "legs_standing-calf-raise_leverage-machine",
+      "group": "legs",
+      "zipGroup": "legs_leverage-machine",
+      "name": {
+        "en": "Standing Calf Raise",
+        "de": "Wadenheben stehend"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-30",
+      "muscles": {
+        "primary": [
+          {
+            "id": "calves",
+            "en": "Calves",
+            "de": "Waden"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "calf-machine",
+          "en": "Calf raise machine",
+          "de": "Wadenmaschine"
+        }
+      ],
+      "movementPattern": {
+        "en": "Calf raise",
+        "de": "Wadenheben"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 57028,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 774160,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13667,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 122195,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 54130,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 711409,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13852,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 118258,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_standing-calf-raise_leverage-machine/legs_standing-calf-raise_leverage-machine_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 774160,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/legs/legs_standing-calf-raise_leverage-machine/legs_standing-calf-raise_leverage-machine_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13667,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_standing-calf-raise_leverage-machine/legs_standing-calf-raise_leverage-machine_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 711409,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/legs/legs_standing-calf-raise_leverage-machine/legs_standing-calf-raise_leverage-machine_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13852,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-30",
+          "note": "Standing calf raise, lat pulldown, lying leg curl and leg press."
+        }
+      ],
+      "zip": {
+        "name": "legs_leverage-machine_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_leverage-machine_0-3.zip"
+      },
+      "path": "exercises/legs/legs_standing-calf-raise_leverage-machine"
+    },
+    {
+      "id": "lat-pulldown",
+      "fileName": "back_lat-pulldown_cable",
+      "group": "back",
+      "zipGroup": "back_cable",
+      "name": {
+        "en": "Lat Pulldown",
+        "de": "Latzug"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-30",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          },
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pulldown-station",
+          "en": "Lat pulldown machine",
+          "de": "Latzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical pull",
+        "de": "Vertikales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 73758,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 584560,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13564,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 100271,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 66010,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 535185,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13538,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 93755,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_lat-pulldown_cable/back_lat-pulldown_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 584560,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/back/back_lat-pulldown_cable/back_lat-pulldown_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13564,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_lat-pulldown_cable/back_lat-pulldown_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 535185,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/back/back_lat-pulldown_cable/back_lat-pulldown_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13538,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-30",
+          "note": "Standing calf raise, lat pulldown, lying leg curl and leg press."
+        }
+      ],
+      "zip": {
+        "name": "back_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip"
+      },
+      "path": "exercises/back/back_lat-pulldown_cable"
+    },
+    {
+      "id": "leg-curl",
+      "fileName": "legs_leg-curl_leverage-machine",
+      "group": "legs",
+      "zipGroup": "legs_leverage-machine",
+      "name": {
+        "en": "Lying Leg Curl",
+        "de": "Beinbeugen liegend"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-30",
+      "muscles": {
+        "primary": [
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "calves",
+            "en": "Calves",
+            "de": "Waden"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "curl-machine",
+          "en": "Leg curl machine",
+          "de": "Beinbeuger-Maschine"
+        }
+      ],
+      "movementPattern": {
+        "en": "Knee flexion",
+        "de": "Kniebeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 57475,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 390896,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12072,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 87482,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 54079,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 367744,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11814,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 84530,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_leg-curl_leverage-machine/legs_leg-curl_leverage-machine_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 390896,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/legs/legs_leg-curl_leverage-machine/legs_leg-curl_leverage-machine_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12072,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_leg-curl_leverage-machine/legs_leg-curl_leverage-machine_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 367744,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/legs/legs_leg-curl_leverage-machine/legs_leg-curl_leverage-machine_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11814,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-30",
+          "note": "Standing calf raise, lat pulldown, lying leg curl and leg press."
+        }
+      ],
+      "zip": {
+        "name": "legs_leverage-machine_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_leverage-machine_0-3.zip"
+      },
+      "path": "exercises/legs/legs_leg-curl_leverage-machine"
+    },
+    {
+      "id": "leg-press",
+      "fileName": "legs_leg-press_sled-machine",
+      "group": "legs",
+      "zipGroup": "legs_sled-machine",
+      "name": {
+        "en": "Leg Press",
+        "de": "Beinpresse"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-30",
+      "muscles": {
+        "primary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          },
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "leg-sled",
+          "en": "Leg press machine",
+          "de": "Beinpresse"
+        }
+      ],
+      "movementPattern": {
+        "en": "Squat",
+        "de": "Kniebeuge"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 70515,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 797112,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 17128,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 143473,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 66681,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 746225,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 17029,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 136781,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_leg-press_sled-machine/legs_leg-press_sled-machine_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 797112,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/legs/legs_leg-press_sled-machine/legs_leg-press_sled-machine_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 17128,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_leg-press_sled-machine/legs_leg-press_sled-machine_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 746225,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/legs/legs_leg-press_sled-machine/legs_leg-press_sled-machine_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 17029,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-30",
+          "note": "Standing calf raise, lat pulldown, lying leg curl and leg press."
+        }
+      ],
+      "zip": {
+        "name": "legs_sled-machine_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_sled-machine_0-3.zip"
+      },
+      "path": "exercises/legs/legs_leg-press_sled-machine"
     }
   ]
 }

@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 89 of 1,324" src="https://img.shields.io/badge/exercises-89%20of%201%2C324-555555">
+<img alt="exercises: 93 of 1,324" src="https://img.shields.io/badge/exercises-93%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="89 of 1,324 exercises (6.7 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="93 of 1,324 exercises (7.0 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -136,6 +136,7 @@ The figure and the background stay the same in every colour.
 - legs · barbell: [legs_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip)
 - legs · body-weight: [legs_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip)
 - legs · leverage-machine: [legs_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_leverage-machine_0-3.zip)
+- legs · sled-machine: [legs_sled-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_sled-machine_0-3.zip)
 - shoulders · barbell: [shoulders_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_barbell_0-3.zip)
 - shoulders · dumbbell: [shoulders_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip)
 - shoulders · weighted: [shoulders_weighted_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_weighted_0-3.zip)

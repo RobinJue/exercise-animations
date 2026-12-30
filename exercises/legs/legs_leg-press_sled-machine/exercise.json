@@ -1,0 +1,175 @@
+{
+  "id": "leg-press",
+  "fileName": "legs_leg-press_sled-machine",
+  "group": "legs",
+  "zipGroup": "legs_sled-machine",
+  "name": {
+    "en": "Leg Press",
+    "de": "Beinpresse"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-30",
+  "muscles": {
+    "primary": [
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      },
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "leg-sled",
+      "en": "Leg press machine",
+      "de": "Beinpresse"
+    }
+  ],
+  "movementPattern": {
+    "en": "Squat",
+    "de": "Kniebeuge"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 70515,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 797112,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 17128,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 143473,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 66681,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 746225,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 17029,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 136781,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_leg-press_sled-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 797112,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "file": "legs_leg-press_sled-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 17128,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_leg-press_sled-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 746225,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "file": "legs_leg-press_sled-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 17029,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-30",
+      "note": "Standing calf raise, lat pulldown, lying leg curl and leg press."
+    }
+  ],
+  "zip": {
+    "name": "legs_sled-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_sled-machine_0-3.zip"
+  }
+}

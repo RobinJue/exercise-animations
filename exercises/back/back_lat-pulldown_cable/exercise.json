@@ -1,0 +1,180 @@
+{
+  "id": "lat-pulldown",
+  "fileName": "back_lat-pulldown_cable",
+  "group": "back",
+  "zipGroup": "back_cable",
+  "name": {
+    "en": "Lat Pulldown",
+    "de": "Latzug"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-30",
+  "muscles": {
+    "primary": [
+      {
+        "id": "lats",
+        "en": "Lats",
+        "de": "Latissimus"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "upper back",
+        "en": "Upper back",
+        "de": "Oberer Rücken"
+      },
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      },
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "pulldown-station",
+      "en": "Lat pulldown machine",
+      "de": "Latzug"
+    }
+  ],
+  "movementPattern": {
+    "en": "Vertical pull",
+    "de": "Vertikales Ziehen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 73758,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 584560,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13564,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 100271,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 66010,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 535185,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13538,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 93755,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "back_lat-pulldown_cable_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 584560,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "file": "back_lat-pulldown_cable_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13564,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "back_lat-pulldown_cable_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 535185,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "file": "back_lat-pulldown_cable_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13538,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-30",
+      "note": "Standing calf raise, lat pulldown, lying leg curl and leg press."
+    }
+  ],
+  "zip": {
+    "name": "back_cable_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip"
+  }
+}
