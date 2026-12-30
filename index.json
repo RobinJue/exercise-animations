@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-30",
-          "note": "Standing dumbbell shoulder press. Standing calf raise, lat pulldown, lying leg curl and leg press. Narrow stance squat. Alternating dumbbell presses seated and standing, the one-arm incline hammer press, the close-grip bench press, the overhead triceps extension and the Smith machine squat.",
+          "note": "Standing dumbbell shoulder press. Standing calf raise, lat pulldown, lying leg curl and leg press. Narrow stance squat. Alternating dumbbell presses seated and standing, the one-arm incline hammer press, the close-grip bench press, the overhead triceps extension and the Smith machine squat. Barbell hip thrust.",
           "added": [
             {
               "id": "standing-dumbbell-overhead-press",
@@ -222,6 +222,10 @@
             },
             {
               "id": "squat-smith-machine",
+              "version": "0.0.0"
+            },
+            {
+              "id": "hip-thrust",
               "version": "0.0.0"
             }
           ],
@@ -18467,6 +18471,182 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_smith-machine_0-3.zip"
       },
       "path": "exercises/legs/legs_squat_smith-machine"
+    },
+    {
+      "id": "hip-thrust",
+      "fileName": "legs_hip-thrust_barbell",
+      "group": "legs",
+      "zipGroup": "legs_barbell",
+      "name": {
+        "en": "Barbell Hip Thrust",
+        "de": "Hip Thrust mit Langhantel"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-30",
+      "muscles": {
+        "primary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          },
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "hip-bar",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Hip hinge",
+        "de": "Hüftbeuge"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 83278,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1137677,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13868,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 134871,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 72090,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 1005693,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13629,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 127795,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_hip-thrust_barbell/legs_hip-thrust_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1137677,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/legs/legs_hip-thrust_barbell/legs_hip-thrust_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13868,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_hip-thrust_barbell/legs_hip-thrust_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1005693,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/legs/legs_hip-thrust_barbell/legs_hip-thrust_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13629,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-30",
+          "note": "Barbell hip thrust."
+        }
+      ],
+      "zip": {
+        "name": "legs_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip"
+      },
+      "path": "exercises/legs/legs_hip-thrust_barbell"
     }
   ]
 }
