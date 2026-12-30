@@ -165,6 +165,17 @@
       "removed": [],
       "additions": [
         {
+          "date": "2026-12-30",
+          "note": "Standing dumbbell shoulder press.",
+          "added": [
+            {
+              "id": "standing-dumbbell-overhead-press",
+              "version": "0.0.0"
+            }
+          ],
+          "changed": []
+        },
+        {
           "date": "2026-12-29",
           "note": "Reverse-grip triceps pushdown and the cable lying fly. Rope and V-bar triceps pushdown. Hanging reverse crunch, bent-over lateral raise and pelvic tilt into bridge. Bar triceps pushdown redrawn with a soft elbow at the bottom. Incline dumbbell press, palms facing each other. Pull-up with the back foot resting on the front leg. The paths and file names changed with this version: `exercises/<muscle group>/<name>/`, with the red GIF and still of each figure. Links pinned to v0.3 keep working. Cable crunch, seated cable row and seated dumbbell shoulder press. Barbell row.",
           "added": [
@@ -15897,6 +15908,187 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_barbell_0-3.zip"
       },
       "path": "exercises/back/back_row_barbell"
+    },
+    {
+      "id": "standing-dumbbell-overhead-press",
+      "fileName": "shoulders_standing-overhead-press_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Standing Dumbbell Overhead Press",
+        "de": "Schulterdrücken im Stehen (Kurzhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-30",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "serratus",
+            "en": "Serratus",
+            "de": "Sägemuskel"
+          },
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical push",
+        "de": "Vertikales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 47591,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 392028,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9668,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 77625,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 46144,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 377318,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9341,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 73257,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_standing-overhead-press_dumbbell/shoulders_standing-overhead-press_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 392028,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-overhead-press_dumbbell/shoulders_standing-overhead-press_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9668,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-overhead-press_dumbbell/shoulders_standing-overhead-press_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 377318,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-overhead-press_dumbbell/shoulders_standing-overhead-press_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9341,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-30",
+          "note": "Standing dumbbell shoulder press."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_standing-overhead-press_dumbbell"
     }
   ]
 }
