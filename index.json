@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-30",
-          "note": "Standing dumbbell shoulder press. Standing calf raise, lat pulldown, lying leg curl and leg press.",
+          "note": "Standing dumbbell shoulder press. Standing calf raise, lat pulldown, lying leg curl and leg press. Narrow stance squat.",
           "added": [
             {
               "id": "standing-dumbbell-overhead-press",
@@ -186,6 +186,10 @@
             },
             {
               "id": "leg-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "barbell-narrow-stance-squat",
               "version": "0.0.0"
             }
           ],
@@ -16798,6 +16802,187 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_sled-machine_0-3.zip"
       },
       "path": "exercises/legs/legs_leg-press_sled-machine"
+    },
+    {
+      "id": "barbell-narrow-stance-squat",
+      "fileName": "legs_narrow-stance-squat_barbell",
+      "group": "legs",
+      "zipGroup": "legs_barbell",
+      "name": {
+        "en": "Barbell Narrow Stance Squat",
+        "de": "Kniebeuge mit engem Stand (Langhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-30",
+      "muscles": {
+        "primary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          },
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          },
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Squat",
+        "de": "Kniebeuge"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 74191,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 811466,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9250,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 111347,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 75115,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 812925,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9430,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 111403,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_narrow-stance-squat_barbell/legs_narrow-stance-squat_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 811466,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/legs/legs_narrow-stance-squat_barbell/legs_narrow-stance-squat_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9250,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_narrow-stance-squat_barbell/legs_narrow-stance-squat_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 812925,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/legs/legs_narrow-stance-squat_barbell/legs_narrow-stance-squat_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9430,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-30",
+          "note": "Narrow stance squat."
+        }
+      ],
+      "zip": {
+        "name": "legs_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip"
+      },
+      "path": "exercises/legs/legs_narrow-stance-squat_barbell"
     }
   ]
 }
