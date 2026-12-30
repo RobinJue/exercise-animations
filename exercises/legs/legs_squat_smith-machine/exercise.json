@@ -1,0 +1,180 @@
+{
+  "id": "squat-smith-machine",
+  "fileName": "legs_squat_smith-machine",
+  "group": "legs",
+  "zipGroup": "legs_smith-machine",
+  "name": {
+    "en": "Smith Machine Squat",
+    "de": "Kniebeuge (Multipresse)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-30",
+  "muscles": {
+    "primary": [
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      },
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      },
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "smith",
+      "en": "Smith machine",
+      "de": "Multipresse"
+    }
+  ],
+  "movementPattern": {
+    "en": "Squat",
+    "de": "Kniebeuge"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 73049,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 639154,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 12031,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 113173,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 68388,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 625180,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 12415,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 113292,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_squat_smith-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 639154,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "file": "legs_squat_smith-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 12031,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_squat_smith-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 625180,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "file": "legs_squat_smith-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 12415,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-30",
+      "note": "Alternating dumbbell presses seated and standing, the one-arm incline hammer press, the close-grip bench press, the overhead triceps extension and the Smith machine squat."
+    }
+  ],
+  "zip": {
+    "name": "legs_smith-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_smith-machine_0-3.zip"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": "bench-press-close-grip",
+  "fileName": "triceps_close-grip-bench-press_barbell",
+  "group": "triceps",
+  "zipGroup": "triceps_barbell",
+  "name": {
+    "en": "Close-Grip Bench Press",
+    "de": "Enges Bankdrücken"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-30",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      },
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 114496,
+      "width": 360,
+      "height": 360,
+      "frames": 119,
+      "fps": 24,
+      "seconds": 4.96
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1145950,
+      "width": 360,
+      "height": 360,
+      "frames": 119,
+      "fps": 24,
+      "seconds": 4.96
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 14411,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 137498,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 92391,
+      "width": 360,
+      "height": 360,
+      "frames": 119,
+      "fps": 24,
+      "seconds": 4.96
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 1068725,
+      "width": 360,
+      "height": 360,
+      "frames": 119,
+      "fps": 24,
+      "seconds": 4.96
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13394,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 121110,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_close-grip-bench-press_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1145950,
+      "width": 360,
+      "height": 360,
+      "frames": 119,
+      "fps": 24,
+      "seconds": 4.96
+    },
+    {
+      "file": "triceps_close-grip-bench-press_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 14411,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_close-grip-bench-press_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 1068725,
+      "width": 360,
+      "height": 360,
+      "frames": 119,
+      "fps": 24,
+      "seconds": 4.96
+    },
+    {
+      "file": "triceps_close-grip-bench-press_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13394,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-30",
+      "note": "Alternating dumbbell presses seated and standing, the one-arm incline hammer press, the close-grip bench press, the overhead triceps extension and the Smith machine squat."
+    }
+  ],
+  "zip": {
+    "name": "triceps_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_barbell_0-3.zip"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": "alternating-side-press",
+  "fileName": "shoulders_alternate-side-press_dumbbell",
+  "group": "shoulders",
+  "zipGroup": "shoulders_dumbbell",
+  "name": {
+    "en": "Alternating Side Press",
+    "de": "Abwechselndes seitliches Drücken (Kurzhantel)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-30",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      },
+      {
+        "id": "traps",
+        "en": "Traps",
+        "de": "Trapezmuskel"
+      },
+      {
+        "id": "serratus",
+        "en": "Serratus",
+        "de": "Sägemuskel"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Vertical push",
+    "de": "Vertikales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 49603,
+      "width": 360,
+      "height": 360,
+      "frames": 154,
+      "fps": 24,
+      "seconds": 6.42
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 394115,
+      "width": 360,
+      "height": 360,
+      "frames": 154,
+      "fps": 24,
+      "seconds": 6.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 9418,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 63961,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 46950,
+      "width": 360,
+      "height": 360,
+      "frames": 154,
+      "fps": 24,
+      "seconds": 6.42
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 373618,
+      "width": 360,
+      "height": 360,
+      "frames": 154,
+      "fps": 24,
+      "seconds": 6.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9307,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 60150,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_alternate-side-press_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 394115,
+      "width": 360,
+      "height": 360,
+      "frames": 154,
+      "fps": 24,
+      "seconds": 6.42
+    },
+    {
+      "file": "shoulders_alternate-side-press_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 9418,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_alternate-side-press_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 373618,
+      "width": 360,
+      "height": 360,
+      "frames": 154,
+      "fps": 24,
+      "seconds": 6.42
+    },
+    {
+      "file": "shoulders_alternate-side-press_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9307,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-30",
+      "note": "Alternating dumbbell presses seated and standing, the one-arm incline hammer press, the close-grip bench press, the overhead triceps extension and the Smith machine squat."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+  }
+}
