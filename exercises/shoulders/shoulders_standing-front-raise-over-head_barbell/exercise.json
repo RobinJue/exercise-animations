@@ -1,0 +1,175 @@
+{
+  "id": "barbell-front-raise-overhead",
+  "fileName": "shoulders_standing-front-raise-over-head_barbell",
+  "group": "shoulders",
+  "zipGroup": "shoulders_barbell",
+  "name": {
+    "en": "Barbell Front Raise Overhead",
+    "de": "Frontheben über Kopf (Langhantel)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "traps",
+        "en": "Traps",
+        "de": "Trapezmuskel"
+      },
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm raise",
+    "de": "Armheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 99042,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 791111,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10599,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 90285,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 83842,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 712898,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9439,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 79133,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_standing-front-raise-over-head_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 791111,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "file": "shoulders_standing-front-raise-over-head_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10599,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_standing-front-raise-over-head_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 712898,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "file": "shoulders_standing-front-raise-over-head_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9439,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_barbell_0-3.zip"
+  }
+}

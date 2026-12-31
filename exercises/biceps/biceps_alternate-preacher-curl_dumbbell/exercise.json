@@ -1,0 +1,170 @@
+{
+  "id": "dumbbell-alternate-preacher-curl",
+  "fileName": "biceps_alternate-preacher-curl_dumbbell",
+  "group": "biceps",
+  "zipGroup": "biceps_dumbbell",
+  "name": {
+    "en": "Dumbbell Alternate Preacher Curl",
+    "de": "Preacher-Curl im Wechsel (Kurzhanteln)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 107947,
+      "width": 360,
+      "height": 360,
+      "frames": 232,
+      "fps": 24,
+      "seconds": 9.67
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 859222,
+      "width": 360,
+      "height": 360,
+      "frames": 232,
+      "fps": 24,
+      "seconds": 9.67
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 16144,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 124540,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 91876,
+      "width": 360,
+      "height": 360,
+      "frames": 232,
+      "fps": 24,
+      "seconds": 9.67
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 637558,
+      "width": 360,
+      "height": 360,
+      "frames": 232,
+      "fps": 24,
+      "seconds": 9.67
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 15674,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 111697,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_alternate-preacher-curl_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 859222,
+      "width": 360,
+      "height": 360,
+      "frames": 232,
+      "fps": 24,
+      "seconds": 9.67
+    },
+    {
+      "file": "biceps_alternate-preacher-curl_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 16144,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_alternate-preacher-curl_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 637558,
+      "width": 360,
+      "height": 360,
+      "frames": 232,
+      "fps": 24,
+      "seconds": 9.67
+    },
+    {
+      "file": "biceps_alternate-preacher-curl_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 15674,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+    }
+  ],
+  "zip": {
+    "name": "biceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+  }
+}

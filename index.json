@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-31",
-          "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge. Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press. Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl. Dumbbell rear lunge, Smith machine bench press, wide grip push-up, forward lunge, dumbbell lunge with biceps curl, reverse lunge with overhead reach, weighted lunge with swing, band split squat, barbell overhead squat, resistance band curl and its alternating version, and the barbell reverse preacher curl.",
+          "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge. Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press. Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl. Dumbbell rear lunge, Smith machine bench press, wide grip push-up, forward lunge, dumbbell lunge with biceps curl, reverse lunge with overhead reach, weighted lunge with swing, band split squat, barbell overhead squat, resistance band curl and its alternating version, and the barbell reverse preacher curl. Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks.",
           "added": [
             {
               "id": "standing-one-arm-overhead-extension",
@@ -294,6 +294,54 @@
             },
             {
               "id": "barbell-reverse-preacher-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-reverse-preacher-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-alternate-preacher-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "barbell-front-raise-overhead",
+              "version": "0.0.0"
+            },
+            {
+              "id": "seated-barbell-overhead-triceps-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "standing-barbell-overhead-triceps-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "hanging-pike",
+              "version": "0.0.1"
+            },
+            {
+              "id": "donkey-kick",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-prone-incline-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-decline-fly",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-seated-kickback",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-seated-bent-over-alternate-kickback",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-standing-alternating-triceps-kickback",
               "version": "0.0.0"
             }
           ],
@@ -24541,6 +24589,2056 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
       },
       "path": "exercises/biceps/biceps_reverse-preacher-curl_barbell"
+    },
+    {
+      "id": "dumbbell-reverse-preacher-curl",
+      "fileName": "biceps_reverse-preacher-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Reverse Preacher Curl",
+        "de": "Reverse-Preacher-Curl (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          },
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 88198,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 789047,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 16577,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 144324,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 77686,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 614420,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 15778,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 131879,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_reverse-preacher-curl_dumbbell/biceps_reverse-preacher-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 789047,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/biceps/biceps_reverse-preacher-curl_dumbbell/biceps_reverse-preacher-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 16577,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_reverse-preacher-curl_dumbbell/biceps_reverse-preacher-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 614420,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/biceps/biceps_reverse-preacher-curl_dumbbell/biceps_reverse-preacher-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 15778,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_reverse-preacher-curl_dumbbell"
+    },
+    {
+      "id": "dumbbell-alternate-preacher-curl",
+      "fileName": "biceps_alternate-preacher-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Alternate Preacher Curl",
+        "de": "Preacher-Curl im Wechsel (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 107947,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 859222,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 16144,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 124540,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 91876,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 637558,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 15674,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 111697,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_alternate-preacher-curl_dumbbell/biceps_alternate-preacher-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 859222,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "file": "exercises/biceps/biceps_alternate-preacher-curl_dumbbell/biceps_alternate-preacher-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 16144,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_alternate-preacher-curl_dumbbell/biceps_alternate-preacher-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 637558,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "file": "exercises/biceps/biceps_alternate-preacher-curl_dumbbell/biceps_alternate-preacher-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 15674,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_alternate-preacher-curl_dumbbell"
+    },
+    {
+      "id": "barbell-front-raise-overhead",
+      "fileName": "shoulders_standing-front-raise-over-head_barbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_barbell",
+      "name": {
+        "en": "Barbell Front Raise Overhead",
+        "de": "Frontheben über Kopf (Langhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          },
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 99042,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 791111,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 10599,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 90285,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 83842,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 712898,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9439,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 79133,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_standing-front-raise-over-head_barbell/shoulders_standing-front-raise-over-head_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 791111,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-front-raise-over-head_barbell/shoulders_standing-front-raise-over-head_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 10599,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-front-raise-over-head_barbell/shoulders_standing-front-raise-over-head_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 712898,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-front-raise-over-head_barbell/shoulders_standing-front-raise-over-head_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9439,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_barbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_standing-front-raise-over-head_barbell"
+    },
+    {
+      "id": "seated-barbell-overhead-triceps-extension",
+      "fileName": "triceps_seated-overhead-triceps-extension_barbell",
+      "group": "triceps",
+      "zipGroup": "triceps_barbell",
+      "name": {
+        "en": "Seated Barbell Overhead Triceps Extension",
+        "de": "Trizepsdrücken über Kopf sitzend (Langhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 61579,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 475114,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11954,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 97222,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 56551,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 465312,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12253,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 92631,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_seated-overhead-triceps-extension_barbell/triceps_seated-overhead-triceps-extension_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 475114,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-overhead-triceps-extension_barbell/triceps_seated-overhead-triceps-extension_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11954,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-overhead-triceps-extension_barbell/triceps_seated-overhead-triceps-extension_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 465312,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-overhead-triceps-extension_barbell/triceps_seated-overhead-triceps-extension_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12253,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "triceps_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_barbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_seated-overhead-triceps-extension_barbell"
+    },
+    {
+      "id": "standing-barbell-overhead-triceps-extension",
+      "fileName": "triceps_standing-overhead-triceps-extension_barbell",
+      "group": "triceps",
+      "zipGroup": "triceps_barbell",
+      "name": {
+        "en": "Standing Barbell Overhead Triceps Extension",
+        "de": "Trizepsdrücken über Kopf stehend (Langhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 46731,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 362250,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 7966,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 68941,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 44115,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 358414,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 7941,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 64255,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_standing-overhead-triceps-extension_barbell/triceps_standing-overhead-triceps-extension_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 362250,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-overhead-triceps-extension_barbell/triceps_standing-overhead-triceps-extension_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 7966,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-overhead-triceps-extension_barbell/triceps_standing-overhead-triceps-extension_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 358414,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-overhead-triceps-extension_barbell/triceps_standing-overhead-triceps-extension_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7941,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "triceps_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_barbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_standing-overhead-triceps-extension_barbell"
+    },
+    {
+      "id": "hanging-pike",
+      "fileName": "core_hanging-pike_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Hanging Pike",
+        "de": "Hängende Klappmesser"
+      },
+      "version": "0.0.1",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          },
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          },
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pullup-bar",
+          "en": "Pull-up bar",
+          "de": "Klimmzugstange"
+        }
+      ],
+      "movementPattern": {
+        "en": "Hip and trunk flexion",
+        "de": "Hüft- und Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 81840,
+          "width": 360,
+          "height": 360,
+          "frames": 137,
+          "fps": 24,
+          "seconds": 5.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 551779,
+          "width": 360,
+          "height": 360,
+          "frames": 137,
+          "fps": 24,
+          "seconds": 5.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9965,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 81195,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 79191,
+          "width": 360,
+          "height": 360,
+          "frames": 137,
+          "fps": 24,
+          "seconds": 5.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 519380,
+          "width": 360,
+          "height": 360,
+          "frames": 137,
+          "fps": 24,
+          "seconds": 5.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 10314,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 81548,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_hanging-pike_body-weight/core_hanging-pike_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 551779,
+          "width": 360,
+          "height": 360,
+          "frames": 137,
+          "fps": 24,
+          "seconds": 5.71
+        },
+        {
+          "file": "exercises/core/core_hanging-pike_body-weight/core_hanging-pike_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9965,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_hanging-pike_body-weight/core_hanging-pike_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 519380,
+          "width": 360,
+          "height": 360,
+          "frames": 137,
+          "fps": 24,
+          "seconds": 5.71
+        },
+        {
+          "file": "exercises/core/core_hanging-pike_body-weight/core_hanging-pike_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10314,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.1",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_hanging-pike_body-weight"
+    },
+    {
+      "id": "donkey-kick",
+      "fileName": "legs_donkey-kick_body-weight",
+      "group": "legs",
+      "zipGroup": "legs_body-weight",
+      "name": {
+        "en": "Donkey Kick",
+        "de": "Donkey Kick"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Hip hinge",
+        "de": "Hüftbeuge"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 52927,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 396666,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12186,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 92929,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 50624,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 378559,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11586,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 88398,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_donkey-kick_body-weight/legs_donkey-kick_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 396666,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/legs/legs_donkey-kick_body-weight/legs_donkey-kick_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12186,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_donkey-kick_body-weight/legs_donkey-kick_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 378559,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/legs/legs_donkey-kick_body-weight/legs_donkey-kick_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11586,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "legs_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+      },
+      "path": "exercises/legs/legs_donkey-kick_body-weight"
+    },
+    {
+      "id": "dumbbell-prone-incline-curl",
+      "fileName": "biceps_prone-incline-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Prone Incline Curl",
+        "de": "Curl in Bauchlage auf der Schrägbank (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 65497,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 571665,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13060,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 110340,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 61733,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 583654,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13715,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 113735,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_prone-incline-curl_dumbbell/biceps_prone-incline-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 571665,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/biceps/biceps_prone-incline-curl_dumbbell/biceps_prone-incline-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13060,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_prone-incline-curl_dumbbell/biceps_prone-incline-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 583654,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/biceps/biceps_prone-incline-curl_dumbbell/biceps_prone-incline-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13715,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_prone-incline-curl_dumbbell"
+    },
+    {
+      "id": "dumbbell-decline-fly",
+      "fileName": "chest_decline-fly_dumbbell",
+      "group": "chest",
+      "zipGroup": "chest_dumbbell",
+      "name": {
+        "en": "Dumbbell Decline Fly",
+        "de": "Negativ-Fliegende mit Kurzhanteln"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Chest fly",
+        "de": "Fliegende"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 78270,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 743358,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15820,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 129281,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 73277,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 744732,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 15849,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 124393,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_decline-fly_dumbbell/chest_decline-fly_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 743358,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/chest/chest_decline-fly_dumbbell/chest_decline-fly_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15820,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_decline-fly_dumbbell/chest_decline-fly_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 744732,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/chest/chest_decline-fly_dumbbell/chest_decline-fly_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 15849,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "chest_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip"
+      },
+      "path": "exercises/chest/chest_decline-fly_dumbbell"
+    },
+    {
+      "id": "dumbbell-seated-kickback",
+      "fileName": "triceps_seated-kickback_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Seated Kickback",
+        "de": "Kurzhantel-Kickback im Sitzen"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 50652,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 284822,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 10664,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 73789,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 40007,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 231112,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 10101,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 65207,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_seated-kickback_dumbbell/triceps_seated-kickback_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 284822,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-kickback_dumbbell/triceps_seated-kickback_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 10664,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-kickback_dumbbell/triceps_seated-kickback_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 231112,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-kickback_dumbbell/triceps_seated-kickback_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10101,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_seated-kickback_dumbbell"
+    },
+    {
+      "id": "dumbbell-seated-bent-over-alternate-kickback",
+      "fileName": "triceps_seated-bent-over-alternate-kickback_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Seated Bent Over Alternate Kickback",
+        "de": "Vorgebeugter Kurzhantel-Kickback im Wechsel (sitzend)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 55309,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 273743,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 10034,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 63179,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 46691,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 223022,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9362,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 56496,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_seated-bent-over-alternate-kickback_dumbbell/triceps_seated-bent-over-alternate-kickback_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 273743,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-bent-over-alternate-kickback_dumbbell/triceps_seated-bent-over-alternate-kickback_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 10034,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-bent-over-alternate-kickback_dumbbell/triceps_seated-bent-over-alternate-kickback_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 223022,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-bent-over-alternate-kickback_dumbbell/triceps_seated-bent-over-alternate-kickback_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9362,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_seated-bent-over-alternate-kickback_dumbbell"
+    },
+    {
+      "id": "dumbbell-standing-alternating-triceps-kickback",
+      "fileName": "triceps_standing-alternating-tricep-kickback_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Standing Alternating Triceps Kickback",
+        "de": "Alternierender Kurzhantel-Kickback im Stehen"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 83695,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 565666,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12969,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 103800,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 74028,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 486475,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12896,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 96685,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_standing-alternating-tricep-kickback_dumbbell/triceps_standing-alternating-tricep-kickback_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 565666,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-alternating-tricep-kickback_dumbbell/triceps_standing-alternating-tricep-kickback_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12969,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-alternating-tricep-kickback_dumbbell/triceps_standing-alternating-tricep-kickback_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 486475,
+          "width": 360,
+          "height": 360,
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6.0
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-alternating-tricep-kickback_dumbbell/triceps_standing-alternating-tricep-kickback_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12896,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Dumbbell reverse and alternate preacher curls, barbell front raise overhead, seated and standing barbell overhead triceps extensions, hanging pike, donkey kick, prone incline curl, decline fly and three dumbbell kickbacks."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_standing-alternating-tricep-kickback_dumbbell"
     }
   ]
 }
