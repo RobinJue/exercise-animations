@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "total": 3563.1,
-  "estimate": 5547.39,
+  "total": 3570.98,
+  "estimate": 5187.07,
   "models": [
     {
       "model": "Sonnet 5.6",
-      "usd": 2600.99
+      "usd": 2608.86
     },
     {
       "model": "Fable 5.2",
