@@ -1,0 +1,164 @@
+{
+  "id": "standing-one-arm-overhead-extension",
+  "fileName": "triceps_standing-triceps-extension_dumbbell",
+  "group": "triceps",
+  "zipGroup": "triceps_dumbbell",
+  "name": {
+    "en": "Standing One-Arm Overhead Extension",
+    "de": "Einarmiges Trizepsdrücken über Kopf stehend"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm extension",
+    "de": "Armstrecken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 30013,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 172150,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 7390,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 51182,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 29187,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 169557,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 7352,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 48726,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_standing-triceps-extension_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 172150,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_standing-triceps-extension_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 7390,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_standing-triceps-extension_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 169557,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_standing-triceps-extension_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 7352,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge."
+    }
+  ],
+  "zip": {
+    "name": "triceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+  }
+}

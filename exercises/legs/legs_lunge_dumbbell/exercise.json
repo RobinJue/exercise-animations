@@ -1,0 +1,180 @@
+{
+  "id": "dumbbell-lunge",
+  "fileName": "legs_lunge_dumbbell",
+  "group": "legs",
+  "zipGroup": "legs_dumbbell",
+  "name": {
+    "en": "Dumbbell Lunge",
+    "de": "Ausfallschritt mit Kurzhanteln"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      },
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      },
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Lunge",
+    "de": "Ausfallschritt"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 222168,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 2773264,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10980,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 110010,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 202176,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 2532562,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 10428,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 102403,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_lunge_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 2773264,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "file": "legs_lunge_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10980,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_lunge_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 2532562,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "file": "legs_lunge_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10428,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge."
+    }
+  ],
+  "zip": {
+    "name": "legs_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_dumbbell_0-3.zip"
+  }
+}

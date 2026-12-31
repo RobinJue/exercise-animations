@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 103 of 1,324" src="https://img.shields.io/badge/exercises-103%20of%201%2C324-555555">
+<img alt="exercises: 107 of 1,324" src="https://img.shields.io/badge/exercises-107%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="103 of 1,324 exercises (7.8 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="107 of 1,324 exercises (8.1 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -103,7 +103,7 @@ The figure and the background stay the same in every colour.
 <!-- BEGIN formats -->
 <table>
 <tr>
-<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>11–199 kB<br>in the zips</sub></td>
+<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>11–231 kB<br>in the zips</sub></td>
 <td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>15–3275 kB<br>repository and zips</sub></td>
 <td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–17 kB<br>repository and zips</sub></td>
 <td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>34–208 kB<br>in the zips</sub></td>
@@ -135,6 +135,7 @@ The figure and the background stay the same in every colour.
 - forearms · dumbbell: [forearms_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/forearms_dumbbell_0-3.zip)
 - legs · barbell: [legs_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip)
 - legs · body-weight: [legs_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip)
+- legs · dumbbell: [legs_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_dumbbell_0-3.zip)
 - legs · leverage-machine: [legs_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_leverage-machine_0-3.zip)
 - legs · sled-machine: [legs_sled-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_sled-machine_0-3.zip)
 - legs · smith-machine: [legs_smith-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_smith-machine_0-3.zip)

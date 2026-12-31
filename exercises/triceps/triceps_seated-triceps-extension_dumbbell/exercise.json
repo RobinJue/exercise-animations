@@ -1,0 +1,175 @@
+{
+  "id": "seated-two-dumbbell-overhead-extension",
+  "fileName": "triceps_seated-triceps-extension_dumbbell",
+  "group": "triceps",
+  "zipGroup": "triceps_dumbbell",
+  "name": {
+    "en": "Seated Two-Dumbbell Overhead Extension",
+    "de": "Trizepsdrücken über Kopf sitzend (zwei Kurzhanteln)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm extension",
+    "de": "Armstrecken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 49975,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 307206,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 11435,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 86676,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 46507,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 267700,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11717,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 80127,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_seated-triceps-extension_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 307206,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_seated-triceps-extension_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 11435,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_seated-triceps-extension_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 267700,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_seated-triceps-extension_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11717,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge."
+    }
+  ],
+  "zip": {
+    "name": "triceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+  }
+}
