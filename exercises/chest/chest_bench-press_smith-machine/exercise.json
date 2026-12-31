@@ -1,0 +1,180 @@
+{
+  "id": "smith-machine-bench-press",
+  "fileName": "chest_bench-press_smith-machine",
+  "group": "chest",
+  "zipGroup": "chest_smith-machine",
+  "name": {
+    "en": "Smith Machine Bench Press",
+    "de": "Bankdrücken (Multipresse)"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      },
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "smith",
+      "en": "Smith machine",
+      "de": "Multipresse"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 87355,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 620310,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 16152,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 139856,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 74853,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 565026,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 15858,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 133523,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "chest_bench-press_smith-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 620310,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "file": "chest_bench-press_smith-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 16152,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "chest_bench-press_smith-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 565026,
+      "width": 360,
+      "height": 360,
+      "frames": 92,
+      "fps": 24,
+      "seconds": 3.83
+    },
+    {
+      "file": "chest_bench-press_smith-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 15858,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Dumbbell rear lunge, Smith machine bench press, wide grip push-up, forward lunge, dumbbell lunge with biceps curl, reverse lunge with overhead reach, weighted lunge with swing, band split squat, barbell overhead squat, resistance band curl and its alternating version, and the barbell reverse preacher curl."
+    }
+  ],
+  "zip": {
+    "name": "chest_smith-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_smith-machine_0-3.zip"
+  }
+}

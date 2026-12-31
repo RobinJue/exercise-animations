@@ -1,0 +1,185 @@
+{
+  "id": "reverse-lunge-with-overhead-reach",
+  "fileName": "core_posterior-step-to-overhead-reach_body-weight",
+  "group": "core",
+  "zipGroup": "core_body-weight",
+  "name": {
+    "en": "Reverse Lunge with Overhead Reach",
+    "de": "Ausfallschritt rückwärts mit Überkopfstrecken"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      },
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      },
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      },
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Lunge",
+    "de": "Ausfallschritt"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 299035,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 2575317,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10964,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 102205,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 263636,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 2440082,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 10339,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 97672,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "core_posterior-step-to-overhead-reach_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 2575317,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "file": "core_posterior-step-to-overhead-reach_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10964,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "core_posterior-step-to-overhead-reach_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 2440082,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "file": "core_posterior-step-to-overhead-reach_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10339,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Dumbbell rear lunge, Smith machine bench press, wide grip push-up, forward lunge, dumbbell lunge with biceps curl, reverse lunge with overhead reach, weighted lunge with swing, band split squat, barbell overhead squat, resistance band curl and its alternating version, and the barbell reverse preacher curl."
+    }
+  ],
+  "zip": {
+    "name": "core_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+  }
+}

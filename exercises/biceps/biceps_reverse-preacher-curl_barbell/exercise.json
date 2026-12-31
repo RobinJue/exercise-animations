@@ -1,0 +1,169 @@
+{
+  "id": "barbell-reverse-preacher-curl",
+  "fileName": "biceps_reverse-preacher-curl_barbell",
+  "group": "biceps",
+  "zipGroup": "biceps_barbell",
+  "name": {
+    "en": "Barbell Reverse Preacher Curl",
+    "de": "Reverse-Preacher-Curl mit der Langhantel"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      },
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 123252,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1197432,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 15213,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 156032,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 105138,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 966938,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14155,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 134041,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_reverse-preacher-curl_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1197432,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "file": "biceps_reverse-preacher-curl_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 15213,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_reverse-preacher-curl_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 966938,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "file": "biceps_reverse-preacher-curl_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14155,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Dumbbell rear lunge, Smith machine bench press, wide grip push-up, forward lunge, dumbbell lunge with biceps curl, reverse lunge with overhead reach, weighted lunge with swing, band split squat, barbell overhead squat, resistance band curl and its alternating version, and the barbell reverse preacher curl."
+    }
+  ],
+  "zip": {
+    "name": "biceps_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
+  }
+}

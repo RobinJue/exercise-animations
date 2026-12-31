@@ -1,0 +1,180 @@
+{
+  "id": "dumbbell-lunge-with-biceps-curl",
+  "fileName": "biceps_lunge-with-bicep-curl_dumbbell",
+  "group": "biceps",
+  "zipGroup": "biceps_dumbbell",
+  "name": {
+    "en": "Dumbbell Lunge with Biceps Curl",
+    "de": "Ausfallschritt mit Bizepscurl"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      },
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      },
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Lunge",
+    "de": "Ausfallschritt"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 273360,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 2844681,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 11211,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 112943,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 248884,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 2692180,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 10789,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 103451,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_lunge-with-bicep-curl_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 2844681,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "file": "biceps_lunge-with-bicep-curl_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 11211,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_lunge-with-bicep-curl_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 2692180,
+      "width": 360,
+      "height": 360,
+      "frames": 223,
+      "fps": 24,
+      "seconds": 9.29
+    },
+    {
+      "file": "biceps_lunge-with-bicep-curl_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 10789,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Dumbbell rear lunge, Smith machine bench press, wide grip push-up, forward lunge, dumbbell lunge with biceps curl, reverse lunge with overhead reach, weighted lunge with swing, band split squat, barbell overhead squat, resistance band curl and its alternating version, and the barbell reverse preacher curl."
+    }
+  ],
+  "zip": {
+    "name": "biceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+  }
+}

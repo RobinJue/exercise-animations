@@ -1,0 +1,180 @@
+{
+  "id": "band-split-squat",
+  "fileName": "legs_single-leg-split-squat_band",
+  "group": "legs",
+  "zipGroup": "legs_band",
+  "name": {
+    "en": "Band Split Squat",
+    "de": "Split-Kniebeuge mit Band"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      },
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      },
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "band",
+      "en": "Resistance band",
+      "de": "Widerstandsband"
+    }
+  ],
+  "movementPattern": {
+    "en": "Lunge",
+    "de": "Ausfallschritt"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 80300,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 949312,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 11714,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 140680,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 75436,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 889960,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11126,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 132825,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_single-leg-split-squat_band_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 949312,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "legs_single-leg-split-squat_band_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 11714,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_single-leg-split-squat_band_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 889960,
+      "width": 360,
+      "height": 360,
+      "frames": 91,
+      "fps": 24,
+      "seconds": 3.79
+    },
+    {
+      "file": "legs_single-leg-split-squat_band_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11126,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Dumbbell rear lunge, Smith machine bench press, wide grip push-up, forward lunge, dumbbell lunge with biceps curl, reverse lunge with overhead reach, weighted lunge with swing, band split squat, barbell overhead squat, resistance band curl and its alternating version, and the barbell reverse preacher curl."
+    }
+  ],
+  "zip": {
+    "name": "legs_band_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_band_0-3.zip"
+  }
+}

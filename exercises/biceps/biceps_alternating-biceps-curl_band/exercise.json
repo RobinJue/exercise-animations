@@ -1,0 +1,170 @@
+{
+  "id": "alternating-resistance-band-curl",
+  "fileName": "biceps_alternating-biceps-curl_band",
+  "group": "biceps",
+  "zipGroup": "biceps_band",
+  "name": {
+    "en": "Alternating Resistance Band Curl",
+    "de": "Alternierender Bizeps-Curl mit Widerstandsband"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "band",
+      "en": "Resistance band",
+      "de": "Widerstandsband"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 93141,
+      "width": 360,
+      "height": 360,
+      "frames": 180,
+      "fps": 24,
+      "seconds": 7.5
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 569986,
+      "width": 360,
+      "height": 360,
+      "frames": 180,
+      "fps": 24,
+      "seconds": 7.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 10029,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 90860,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 79649,
+      "width": 360,
+      "height": 360,
+      "frames": 180,
+      "fps": 24,
+      "seconds": 7.5
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 465426,
+      "width": 360,
+      "height": 360,
+      "frames": 180,
+      "fps": 24,
+      "seconds": 7.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9395,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 82004,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_alternating-biceps-curl_band_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 569986,
+      "width": 360,
+      "height": 360,
+      "frames": 180,
+      "fps": 24,
+      "seconds": 7.5
+    },
+    {
+      "file": "biceps_alternating-biceps-curl_band_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 10029,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_alternating-biceps-curl_band_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 465426,
+      "width": 360,
+      "height": 360,
+      "frames": 180,
+      "fps": 24,
+      "seconds": 7.5
+    },
+    {
+      "file": "biceps_alternating-biceps-curl_band_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9395,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Dumbbell rear lunge, Smith machine bench press, wide grip push-up, forward lunge, dumbbell lunge with biceps curl, reverse lunge with overhead reach, weighted lunge with swing, band split squat, barbell overhead squat, resistance band curl and its alternating version, and the barbell reverse preacher curl."
+    }
+  ],
+  "zip": {
+    "name": "biceps_band_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_band_0-3.zip"
+  }
+}

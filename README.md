@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 123 of 1,324" src="https://img.shields.io/badge/exercises-123%20of%201%2C324-555555">
+<img alt="exercises: 135 of 1,324" src="https://img.shields.io/badge/exercises-135%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="123 of 1,324 exercises (9.3 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="135 of 1,324 exercises (10 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -103,7 +103,7 @@ The figure and the background stay the same in every colour.
 <!-- BEGIN formats -->
 <table>
 <tr>
-<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>11–231 kB<br>in the zips</sub></td>
+<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>11–316 kB<br>in the zips</sub></td>
 <td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>15–3275 kB<br>repository and zips</sub></td>
 <td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–17 kB<br>repository and zips</sub></td>
 <td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>34–208 kB<br>in the zips</sub></td>
@@ -121,25 +121,30 @@ The figure and the background stay the same in every colour.
 - back · body-weight: [back_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_body-weight_0-3.zip)
 - back · cable: [back_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip)
 - back · kettlebell: [back_kettlebell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_kettlebell_0-3.zip)
+- biceps · band: [biceps_band_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_band_0-3.zip)
 - biceps · barbell: [biceps_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip)
 - biceps · cable: [biceps_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_cable_0-3.zip)
 - biceps · dumbbell: [biceps_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip)
+- biceps · resistance-band: [biceps_resistance-band_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_resistance-band_0-3.zip)
 - chest · barbell: [chest_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_barbell_0-3.zip)
 - chest · body-weight: [chest_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_body-weight_0-3.zip)
 - chest · cable: [chest_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_cable_0-3.zip)
 - chest · dumbbell: [chest_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip)
 - chest · leverage-machine: [chest_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_leverage-machine_0-3.zip)
+- chest · smith-machine: [chest_smith-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_smith-machine_0-3.zip)
 - core · body-weight: [core_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip)
 - core · cable: [core_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_cable_0-3.zip)
 - core · weighted: [core_weighted_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_weighted_0-3.zip)
 - forearms · barbell: [forearms_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/forearms_barbell_0-3.zip)
 - forearms · dumbbell: [forearms_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/forearms_dumbbell_0-3.zip)
+- legs · band: [legs_band_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_band_0-3.zip)
 - legs · barbell: [legs_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_barbell_0-3.zip)
 - legs · body-weight: [legs_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip)
 - legs · dumbbell: [legs_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_dumbbell_0-3.zip)
 - legs · leverage-machine: [legs_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_leverage-machine_0-3.zip)
 - legs · sled-machine: [legs_sled-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_sled-machine_0-3.zip)
 - legs · smith-machine: [legs_smith-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_smith-machine_0-3.zip)
+- legs · weighted: [legs_weighted_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_weighted_0-3.zip)
 - shoulders · barbell: [shoulders_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_barbell_0-3.zip)
 - shoulders · dumbbell: [shoulders_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip)
 - shoulders · leverage-machine: [shoulders_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_leverage-machine_0-3.zip)
