@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-31",
-          "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge.",
+          "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge. Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press.",
           "added": [
             {
               "id": "standing-one-arm-overhead-extension",
@@ -182,6 +182,46 @@
             },
             {
               "id": "dumbbell-lunge",
+              "version": "0.0.0"
+            },
+            {
+              "id": "straight-bar-lat-pulldown",
+              "version": "0.0.0"
+            },
+            {
+              "id": "v-bar-lat-pulldown",
+              "version": "0.0.0"
+            },
+            {
+              "id": "parallel-grip-lat-pulldown",
+              "version": "0.0.0"
+            },
+            {
+              "id": "kettlebell-bent-over-row",
+              "version": "0.0.0"
+            },
+            {
+              "id": "rear-pull-up",
+              "version": "0.0.0"
+            },
+            {
+              "id": "seated-press-parallel-grip",
+              "version": "0.0.0"
+            },
+            {
+              "id": "standing-press-parallel-grip",
+              "version": "0.0.0"
+            },
+            {
+              "id": "bench-seated-dumbbell-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "w-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "scott-press",
               "version": "0.0.0"
             }
           ],
@@ -19362,6 +19402,1841 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_dumbbell_0-3.zip"
       },
       "path": "exercises/legs/legs_lunge_dumbbell"
+    },
+    {
+      "id": "straight-bar-lat-pulldown",
+      "fileName": "back_bar-lateral-pulldown_cable",
+      "group": "back",
+      "zipGroup": "back_cable",
+      "name": {
+        "en": "Straight Bar Lat Pulldown",
+        "de": "Latzug mit gerader Stange"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          },
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pulldown-station",
+          "en": "Lat pulldown machine",
+          "de": "Latzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical pull",
+        "de": "Vertikales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 70513,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 545693,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13242,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 96848,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 61653,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 490096,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13180,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 89547,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_bar-lateral-pulldown_cable/back_bar-lateral-pulldown_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 545693,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/back/back_bar-lateral-pulldown_cable/back_bar-lateral-pulldown_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13242,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_bar-lateral-pulldown_cable/back_bar-lateral-pulldown_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 490096,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/back/back_bar-lateral-pulldown_cable/back_bar-lateral-pulldown_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13180,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "back_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip"
+      },
+      "path": "exercises/back/back_bar-lateral-pulldown_cable"
+    },
+    {
+      "id": "v-bar-lat-pulldown",
+      "fileName": "back_lateral-pulldown-with-v-bar_cable",
+      "group": "back",
+      "zipGroup": "back_cable",
+      "name": {
+        "en": "V-Bar Lat Pulldown",
+        "de": "Latzug am V-Griff"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pulldown-station",
+          "en": "Lat pulldown machine",
+          "de": "Latzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical pull",
+        "de": "Vertikales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 67174,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 502561,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12987,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 91950,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 58065,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 454857,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13025,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 86191,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_lateral-pulldown-with-v-bar_cable/back_lateral-pulldown-with-v-bar_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 502561,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/back/back_lateral-pulldown-with-v-bar_cable/back_lateral-pulldown-with-v-bar_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12987,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_lateral-pulldown-with-v-bar_cable/back_lateral-pulldown-with-v-bar_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 454857,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/back/back_lateral-pulldown-with-v-bar_cable/back_lateral-pulldown-with-v-bar_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13025,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "back_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip"
+      },
+      "path": "exercises/back/back_lateral-pulldown-with-v-bar_cable"
+    },
+    {
+      "id": "parallel-grip-lat-pulldown",
+      "fileName": "back_twin-handle-parallel-grip-lat-pulldown_cable",
+      "group": "back",
+      "zipGroup": "back_cable",
+      "name": {
+        "en": "Parallel Grip Lat Pulldown",
+        "de": "Latzug im Parallelgriff"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          },
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pulldown-station",
+          "en": "Lat pulldown machine",
+          "de": "Latzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical pull",
+        "de": "Vertikales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 71074,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 505030,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13239,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 96669,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 59162,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 452620,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13088,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 89695,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_twin-handle-parallel-grip-lat-pulldown_cable/back_twin-handle-parallel-grip-lat-pulldown_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 505030,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/back/back_twin-handle-parallel-grip-lat-pulldown_cable/back_twin-handle-parallel-grip-lat-pulldown_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13239,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_twin-handle-parallel-grip-lat-pulldown_cable/back_twin-handle-parallel-grip-lat-pulldown_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 452620,
+          "width": 360,
+          "height": 360,
+          "frames": 113,
+          "fps": 24,
+          "seconds": 4.71
+        },
+        {
+          "file": "exercises/back/back_twin-handle-parallel-grip-lat-pulldown_cable/back_twin-handle-parallel-grip-lat-pulldown_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13088,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "back_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip"
+      },
+      "path": "exercises/back/back_twin-handle-parallel-grip-lat-pulldown_cable"
+    },
+    {
+      "id": "kettlebell-bent-over-row",
+      "fileName": "back_two-arm-row_kettlebell",
+      "group": "back",
+      "zipGroup": "back_kettlebell",
+      "name": {
+        "en": "Kettlebell Bent-Over Row",
+        "de": "Kettlebell-Rudern vorgebeugt"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "kettlebell",
+          "en": "Kettlebell",
+          "de": "Kettlebell"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal pull",
+        "de": "Horizontales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 80659,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 672037,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11820,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 117468,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 73219,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 597470,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11476,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 111674,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_two-arm-row_kettlebell/back_two-arm-row_kettlebell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 672037,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_two-arm-row_kettlebell/back_two-arm-row_kettlebell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11820,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_two-arm-row_kettlebell/back_two-arm-row_kettlebell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 597470,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_two-arm-row_kettlebell/back_two-arm-row_kettlebell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11476,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "back_kettlebell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_kettlebell_0-3.zip"
+      },
+      "path": "exercises/back/back_two-arm-row_kettlebell"
+    },
+    {
+      "id": "rear-pull-up",
+      "fileName": "back_rear-pull-up_body-weight",
+      "group": "back",
+      "zipGroup": "back_body-weight",
+      "name": {
+        "en": "Rear Pull-Up",
+        "de": "Klimmzug in den Nacken"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          },
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "pullup-bar",
+          "en": "Pull-up bar",
+          "de": "Klimmzugstange"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical pull",
+        "de": "Vertikales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 87992,
+          "width": 360,
+          "height": 360,
+          "frames": 120,
+          "fps": 24,
+          "seconds": 5.0
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1022614,
+          "width": 360,
+          "height": 360,
+          "frames": 120,
+          "fps": 24,
+          "seconds": 5.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11676,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 115093,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 82490,
+          "width": 360,
+          "height": 360,
+          "frames": 120,
+          "fps": 24,
+          "seconds": 5.0
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 965215,
+          "width": 360,
+          "height": 360,
+          "frames": 120,
+          "fps": 24,
+          "seconds": 5.0
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11487,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 110787,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_rear-pull-up_body-weight/back_rear-pull-up_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1022614,
+          "width": 360,
+          "height": 360,
+          "frames": 120,
+          "fps": 24,
+          "seconds": 5.0
+        },
+        {
+          "file": "exercises/back/back_rear-pull-up_body-weight/back_rear-pull-up_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11676,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_rear-pull-up_body-weight/back_rear-pull-up_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 965215,
+          "width": 360,
+          "height": 360,
+          "frames": 120,
+          "fps": 24,
+          "seconds": 5.0
+        },
+        {
+          "file": "exercises/back/back_rear-pull-up_body-weight/back_rear-pull-up_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11487,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "back_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_body-weight_0-3.zip"
+      },
+      "path": "exercises/back/back_rear-pull-up_body-weight"
+    },
+    {
+      "id": "seated-press-parallel-grip",
+      "fileName": "shoulders_seated-shoulder-press-parallel-grip_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Seated Press, Parallel Grip",
+        "de": "Schulterdrücken im Sitzen, neutraler Griff (Kurzhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          },
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          },
+          {
+            "id": "serratus",
+            "en": "Serratus",
+            "de": "Sägemuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical push",
+        "de": "Vertikales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 55253,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 458164,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11959,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 99060,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 52167,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 436194,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11763,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 94778,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_seated-shoulder-press-parallel-grip_dumbbell/shoulders_seated-shoulder-press-parallel-grip_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 458164,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/shoulders/shoulders_seated-shoulder-press-parallel-grip_dumbbell/shoulders_seated-shoulder-press-parallel-grip_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11959,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_seated-shoulder-press-parallel-grip_dumbbell/shoulders_seated-shoulder-press-parallel-grip_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 436194,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/shoulders/shoulders_seated-shoulder-press-parallel-grip_dumbbell/shoulders_seated-shoulder-press-parallel-grip_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11763,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_seated-shoulder-press-parallel-grip_dumbbell"
+    },
+    {
+      "id": "standing-press-parallel-grip",
+      "fileName": "shoulders_standing-palms-in-press_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Standing Press, Parallel Grip",
+        "de": "Schulterdrücken im Stehen, neutraler Griff (Kurzhantel)"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "serratus",
+            "en": "Serratus",
+            "de": "Sägemuskel"
+          },
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical push",
+        "de": "Vertikales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 45869,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 371416,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9524,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 75747,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 45011,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 355080,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9184,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 71279,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_standing-palms-in-press_dumbbell/shoulders_standing-palms-in-press_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 371416,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-palms-in-press_dumbbell/shoulders_standing-palms-in-press_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9524,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-palms-in-press_dumbbell/shoulders_standing-palms-in-press_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 355080,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/shoulders/shoulders_standing-palms-in-press_dumbbell/shoulders_standing-palms-in-press_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9184,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_standing-palms-in-press_dumbbell"
+    },
+    {
+      "id": "bench-seated-dumbbell-press",
+      "fileName": "shoulders_bench-seated-press_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Bench Seated Dumbbell Press",
+        "de": "Kurzhantel-Schulterdrücken auf der Flachbank"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical push",
+        "de": "Vertikales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 58399,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 560107,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12602,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 102873,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 55881,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 551410,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12522,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 98919,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_bench-seated-press_dumbbell/shoulders_bench-seated-press_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 560107,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/shoulders/shoulders_bench-seated-press_dumbbell/shoulders_bench-seated-press_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12602,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_bench-seated-press_dumbbell/shoulders_bench-seated-press_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 551410,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/shoulders/shoulders_bench-seated-press_dumbbell/shoulders_bench-seated-press_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12522,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_bench-seated-press_dumbbell"
+    },
+    {
+      "id": "w-press",
+      "fileName": "shoulders_w-press_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "W Press",
+        "de": "W-Press"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "serratus",
+            "en": "Serratus",
+            "de": "Sägemuskel"
+          },
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical push",
+        "de": "Vertikales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 78019,
+          "width": 360,
+          "height": 360,
+          "frames": 122,
+          "fps": 24,
+          "seconds": 5.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 649231,
+          "width": 360,
+          "height": 360,
+          "frames": 122,
+          "fps": 24,
+          "seconds": 5.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11838,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 98196,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 71262,
+          "width": 360,
+          "height": 360,
+          "frames": 122,
+          "fps": 24,
+          "seconds": 5.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 640800,
+          "width": 360,
+          "height": 360,
+          "frames": 122,
+          "fps": 24,
+          "seconds": 5.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11393,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 89726,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_w-press_dumbbell/shoulders_w-press_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 649231,
+          "width": 360,
+          "height": 360,
+          "frames": 122,
+          "fps": 24,
+          "seconds": 5.08
+        },
+        {
+          "file": "exercises/shoulders/shoulders_w-press_dumbbell/shoulders_w-press_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11838,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_w-press_dumbbell/shoulders_w-press_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 640800,
+          "width": 360,
+          "height": 360,
+          "frames": 122,
+          "fps": 24,
+          "seconds": 5.08
+        },
+        {
+          "file": "exercises/shoulders/shoulders_w-press_dumbbell/shoulders_w-press_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11393,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_w-press_dumbbell"
+    },
+    {
+      "id": "scott-press",
+      "fileName": "shoulders_scott-press_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Scott Press",
+        "de": "Scott-Press"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical push",
+        "de": "Vertikales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 55771,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 527224,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12142,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 102891,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 51173,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 487102,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11974,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 96362,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_scott-press_dumbbell/shoulders_scott-press_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 527224,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/shoulders/shoulders_scott-press_dumbbell/shoulders_scott-press_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12142,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_scott-press_dumbbell/shoulders_scott-press_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 487102,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/shoulders/shoulders_scott-press_dumbbell/shoulders_scott-press_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11974,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_scott-press_dumbbell"
     }
   ]
 }

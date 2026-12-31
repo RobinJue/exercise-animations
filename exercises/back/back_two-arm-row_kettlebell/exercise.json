@@ -1,0 +1,180 @@
+{
+  "id": "kettlebell-bent-over-row",
+  "fileName": "back_two-arm-row_kettlebell",
+  "group": "back",
+  "zipGroup": "back_kettlebell",
+  "name": {
+    "en": "Kettlebell Bent-Over Row",
+    "de": "Kettlebell-Rudern vorgebeugt"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "lats",
+        "en": "Lats",
+        "de": "Latissimus"
+      },
+      {
+        "id": "upper back",
+        "en": "Upper back",
+        "de": "Oberer Rücken"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      },
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "kettlebell",
+      "en": "Kettlebell",
+      "de": "Kettlebell"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal pull",
+    "de": "Horizontales Ziehen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 80659,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 672037,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 11820,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 117468,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 73219,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 597470,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11476,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 111674,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "back_two-arm-row_kettlebell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 672037,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "back_two-arm-row_kettlebell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 11820,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "back_two-arm-row_kettlebell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 597470,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "back_two-arm-row_kettlebell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11476,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+    }
+  ],
+  "zip": {
+    "name": "back_kettlebell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_kettlebell_0-3.zip"
+  }
+}

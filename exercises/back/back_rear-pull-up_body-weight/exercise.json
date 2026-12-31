@@ -1,0 +1,185 @@
+{
+  "id": "rear-pull-up",
+  "fileName": "back_rear-pull-up_body-weight",
+  "group": "back",
+  "zipGroup": "back_body-weight",
+  "name": {
+    "en": "Rear Pull-Up",
+    "de": "Klimmzug in den Nacken"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "lats",
+        "en": "Lats",
+        "de": "Latissimus"
+      },
+      {
+        "id": "upper back",
+        "en": "Upper back",
+        "de": "Oberer Rücken"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      },
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      },
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "pullup-bar",
+      "en": "Pull-up bar",
+      "de": "Klimmzugstange"
+    }
+  ],
+  "movementPattern": {
+    "en": "Vertical pull",
+    "de": "Vertikales Ziehen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 87992,
+      "width": 360,
+      "height": 360,
+      "frames": 120,
+      "fps": 24,
+      "seconds": 5.0
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1022614,
+      "width": 360,
+      "height": 360,
+      "frames": 120,
+      "fps": 24,
+      "seconds": 5.0
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 11676,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 115093,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 82490,
+      "width": 360,
+      "height": 360,
+      "frames": 120,
+      "fps": 24,
+      "seconds": 5.0
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 965215,
+      "width": 360,
+      "height": 360,
+      "frames": 120,
+      "fps": 24,
+      "seconds": 5.0
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11487,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 110787,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "back_rear-pull-up_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1022614,
+      "width": 360,
+      "height": 360,
+      "frames": 120,
+      "fps": 24,
+      "seconds": 5.0
+    },
+    {
+      "file": "back_rear-pull-up_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 11676,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "back_rear-pull-up_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 965215,
+      "width": 360,
+      "height": 360,
+      "frames": 120,
+      "fps": 24,
+      "seconds": 5.0
+    },
+    {
+      "file": "back_rear-pull-up_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11487,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+    }
+  ],
+  "zip": {
+    "name": "back_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_body-weight_0-3.zip"
+  }
+}

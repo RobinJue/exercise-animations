@@ -1,0 +1,185 @@
+{
+  "id": "parallel-grip-lat-pulldown",
+  "fileName": "back_twin-handle-parallel-grip-lat-pulldown_cable",
+  "group": "back",
+  "zipGroup": "back_cable",
+  "name": {
+    "en": "Parallel Grip Lat Pulldown",
+    "de": "Latzug im Parallelgriff"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "lats",
+        "en": "Lats",
+        "de": "Latissimus"
+      },
+      {
+        "id": "upper back",
+        "en": "Upper back",
+        "de": "Oberer Rücken"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      },
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      },
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "pulldown-station",
+      "en": "Lat pulldown machine",
+      "de": "Latzug"
+    }
+  ],
+  "movementPattern": {
+    "en": "Vertical pull",
+    "de": "Vertikales Ziehen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 71074,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 505030,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13239,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 96669,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 59162,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 452620,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13088,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 89695,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "back_twin-handle-parallel-grip-lat-pulldown_cable_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 505030,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "file": "back_twin-handle-parallel-grip-lat-pulldown_cable_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13239,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "back_twin-handle-parallel-grip-lat-pulldown_cable_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 452620,
+      "width": 360,
+      "height": 360,
+      "frames": 113,
+      "fps": 24,
+      "seconds": 4.71
+    },
+    {
+      "file": "back_twin-handle-parallel-grip-lat-pulldown_cable_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13088,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press."
+    }
+  ],
+  "zip": {
+    "name": "back_cable_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip"
+  }
+}
