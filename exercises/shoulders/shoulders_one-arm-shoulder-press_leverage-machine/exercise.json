@@ -1,0 +1,180 @@
+{
+  "id": "lever-one-arm-shoulder-press",
+  "fileName": "shoulders_one-arm-shoulder-press_leverage-machine",
+  "group": "shoulders",
+  "zipGroup": "shoulders_leverage-machine",
+  "name": {
+    "en": "Lever One Arm Shoulder Press",
+    "de": "Einarmiges Schulterdrücken an der Hebelmaschine"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      },
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      },
+      {
+        "id": "traps",
+        "en": "Traps",
+        "de": "Trapezmuskel"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "lever-machine",
+      "en": "Lever machine",
+      "de": "Hebelmaschine"
+    }
+  ],
+  "movementPattern": {
+    "en": "Vertical push",
+    "de": "Vertikales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 60181,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 390533,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 16935,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 119233,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 54838,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 359874,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 17029,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 115619,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_one-arm-shoulder-press_leverage-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 390533,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "shoulders_one-arm-shoulder-press_leverage-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 16935,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_one-arm-shoulder-press_leverage-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 359874,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "shoulders_one-arm-shoulder-press_leverage-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 17029,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_leverage-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_leverage-machine_0-3.zip"
+  }
+}

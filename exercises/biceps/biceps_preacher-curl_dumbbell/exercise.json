@@ -1,0 +1,170 @@
+{
+  "id": "curl-preacher",
+  "fileName": "biceps_preacher-curl_dumbbell",
+  "group": "biceps",
+  "zipGroup": "biceps_dumbbell",
+  "name": {
+    "en": "Preacher Curl",
+    "de": "Preacher-Curl"
+  },
+  "version": "0.0.0",
+  "date": "2026-12-31",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 87516,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 722797,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 15811,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 141070,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 72465,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 571805,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 15018,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 129228,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_preacher-curl_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 722797,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "file": "biceps_preacher-curl_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 15811,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_preacher-curl_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 571805,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "file": "biceps_preacher-curl_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 15018,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2026-12-31",
+      "note": "Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl."
+    }
+  ],
+  "zip": {
+    "name": "biceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+  }
+}

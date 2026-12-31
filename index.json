@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2026-12-31",
-          "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge. Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press.",
+          "note": "One-arm and two-dumbbell overhead triceps extensions, skull crusher and dumbbell lunge. Straight bar, V-bar and parallel grip lat pulldowns, kettlebell bent-over row and rear pull-up. Seated and standing presses with a parallel grip, the bench seated dumbbell press, the W press and the Scott press. Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl.",
           "added": [
             {
               "id": "standing-one-arm-overhead-extension",
@@ -222,6 +222,30 @@
             },
             {
               "id": "scott-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "lever-shoulder-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "lever-one-arm-shoulder-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-lying-leg-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "split-squat",
+              "version": "0.0.0"
+            },
+            {
+              "id": "curl-preacher",
+              "version": "0.0.0"
+            },
+            {
+              "id": "barbell-preacher-curl",
               "version": "0.0.0"
             }
           ],
@@ -21237,6 +21261,1062 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
       },
       "path": "exercises/shoulders/shoulders_scott-press_dumbbell"
+    },
+    {
+      "id": "lever-shoulder-press",
+      "fileName": "shoulders_lever-shoulder-press_leverage-machine",
+      "group": "shoulders",
+      "zipGroup": "shoulders_leverage-machine",
+      "name": {
+        "en": "Lever Shoulder Press",
+        "de": "Schulterdrücken an der Hebelmaschine"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          },
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "lever-machine",
+          "en": "Lever machine",
+          "de": "Hebelmaschine"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical push",
+        "de": "Vertikales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 94102,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 621339,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 17067,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 130729,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 86343,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 560575,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 16939,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 126045,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_lever-shoulder-press_leverage-machine/shoulders_lever-shoulder-press_leverage-machine_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 621339,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/shoulders/shoulders_lever-shoulder-press_leverage-machine/shoulders_lever-shoulder-press_leverage-machine_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 17067,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_lever-shoulder-press_leverage-machine/shoulders_lever-shoulder-press_leverage-machine_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 560575,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/shoulders/shoulders_lever-shoulder-press_leverage-machine/shoulders_lever-shoulder-press_leverage-machine_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 16939,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_leverage-machine_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_leverage-machine_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_lever-shoulder-press_leverage-machine"
+    },
+    {
+      "id": "lever-one-arm-shoulder-press",
+      "fileName": "shoulders_one-arm-shoulder-press_leverage-machine",
+      "group": "shoulders",
+      "zipGroup": "shoulders_leverage-machine",
+      "name": {
+        "en": "Lever One Arm Shoulder Press",
+        "de": "Einarmiges Schulterdrücken an der Hebelmaschine"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          },
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "lever-machine",
+          "en": "Lever machine",
+          "de": "Hebelmaschine"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical push",
+        "de": "Vertikales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 60181,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 390533,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 16935,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 119233,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 54838,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 359874,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 17029,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 115619,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_one-arm-shoulder-press_leverage-machine/shoulders_one-arm-shoulder-press_leverage-machine_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 390533,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/shoulders/shoulders_one-arm-shoulder-press_leverage-machine/shoulders_one-arm-shoulder-press_leverage-machine_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 16935,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_one-arm-shoulder-press_leverage-machine/shoulders_one-arm-shoulder-press_leverage-machine_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 359874,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/shoulders/shoulders_one-arm-shoulder-press_leverage-machine/shoulders_one-arm-shoulder-press_leverage-machine_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 17029,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_leverage-machine_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_leverage-machine_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_one-arm-shoulder-press_leverage-machine"
+    },
+    {
+      "id": "dumbbell-lying-leg-curl",
+      "fileName": "legs_lying-femoral_dumbbell",
+      "group": "legs",
+      "zipGroup": "legs_dumbbell",
+      "name": {
+        "en": "Dumbbell Lying Leg Curl",
+        "de": "Beinbeugen liegend mit Kurzhantel"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "calves",
+            "en": "Calves",
+            "de": "Waden"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "foot-dumbbell",
+          "en": "Dumbbell between the feet",
+          "de": "Kurzhantel zwischen den Füßen"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 48773,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 350600,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12287,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 84303,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 45787,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 323163,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11831,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 79038,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_lying-femoral_dumbbell/legs_lying-femoral_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 350600,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/legs/legs_lying-femoral_dumbbell/legs_lying-femoral_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12287,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_lying-femoral_dumbbell/legs_lying-femoral_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 323163,
+          "width": 360,
+          "height": 360,
+          "frames": 108,
+          "fps": 24,
+          "seconds": 4.5
+        },
+        {
+          "file": "exercises/legs/legs_lying-femoral_dumbbell/legs_lying-femoral_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11831,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl."
+        }
+      ],
+      "zip": {
+        "name": "legs_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_dumbbell_0-3.zip"
+      },
+      "path": "exercises/legs/legs_lying-femoral_dumbbell"
+    },
+    {
+      "id": "split-squat",
+      "fileName": "legs_split-squats_body-weight",
+      "group": "legs",
+      "zipGroup": "legs_body-weight",
+      "name": {
+        "en": "Split Squat",
+        "de": "Split-Kniebeuge"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          },
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          },
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Lunge",
+        "de": "Ausfallschritt"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 73250,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 911770,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11277,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 132666,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 70256,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 858630,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 10834,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 126567,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_split-squats_body-weight/legs_split-squats_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 911770,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/legs/legs_split-squats_body-weight/legs_split-squats_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11277,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_split-squats_body-weight/legs_split-squats_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 858630,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/legs/legs_split-squats_body-weight/legs_split-squats_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10834,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl."
+        }
+      ],
+      "zip": {
+        "name": "legs_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+      },
+      "path": "exercises/legs/legs_split-squats_body-weight"
+    },
+    {
+      "id": "curl-preacher",
+      "fileName": "biceps_preacher-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Preacher Curl",
+        "de": "Preacher-Curl"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 87516,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 722797,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15811,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 141070,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 72465,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 571805,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 15018,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 129228,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_preacher-curl_dumbbell/biceps_preacher-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 722797,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/biceps/biceps_preacher-curl_dumbbell/biceps_preacher-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15811,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_preacher-curl_dumbbell/biceps_preacher-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 571805,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/biceps/biceps_preacher-curl_dumbbell/biceps_preacher-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 15018,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_preacher-curl_dumbbell"
+    },
+    {
+      "id": "barbell-preacher-curl",
+      "fileName": "biceps_preacher-curl_barbell",
+      "group": "biceps",
+      "zipGroup": "biceps_barbell",
+      "name": {
+        "en": "Barbell Preacher Curl",
+        "de": "Preacher-Curl mit der Langhantel"
+      },
+      "version": "0.0.0",
+      "date": "2026-12-31",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 122327,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1166852,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15007,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 155229,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 102502,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 935349,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14061,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 131068,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_preacher-curl_barbell/biceps_preacher-curl_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1166852,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/biceps/biceps_preacher-curl_barbell/biceps_preacher-curl_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15007,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_preacher-curl_barbell/biceps_preacher-curl_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 935349,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/biceps/biceps_preacher-curl_barbell/biceps_preacher-curl_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14061,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2026-12-31",
+          "note": "Lever shoulder press and its one-arm version, dumbbell lying leg curl, split squat, preacher curl and barbell preacher curl."
+        }
+      ],
+      "zip": {
+        "name": "biceps_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_preacher-curl_barbell"
     }
   ]
 }
