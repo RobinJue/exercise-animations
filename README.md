@@ -102,13 +102,13 @@ The figure and the background stay the same in every colour.
 
 <!-- BEGIN formats -->
 <table>
-<tr>
-<td align="center" width="25%"><h3>MP4</h3><sub>looping video<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>11–316 kB<br>in the zips</sub></td>
-<td align="center" width="25%"><h3>GIF</h3><sub>animated<br><b>360 × 360</b><br>24 fps · 2.83–11.42 s loop<br>15–3275 kB<br>repository and zips</sub></td>
-<td align="center" width="25%"><h3>Thumbnail</h3><sub>list rows, heavier lines<br><b>132 × 132</b><br>still<br>6–17 kB<br>repository and zips</sub></td>
-<td align="center" width="25%"><h3>Strip</h3><sub>start · halfway · end<br><b>1080 × 360</b><br>still<br>34–208 kB<br>in the zips</sub></td>
-</tr>
+<tr><th align="left">Format</th><th>Pixels</th><th>File size</th></tr>
+<tr><td><b>MP4</b><br><sub>video</sub></td><td align="center">360×360</td><td align="center">11–316&nbsp;kB</td></tr>
+<tr><td><b>GIF</b><br><sub>animated</sub></td><td align="center">360×360</td><td align="center">15–3275&nbsp;kB</td></tr>
+<tr><td><b>Thumbnail</b><br><sub>for lists</sub></td><td align="center">132×132</td><td align="center">6–17&nbsp;kB</td></tr>
+<tr><td><b>Strip</b><br><sub>3 poses</sub></td><td align="center">1080×360</td><td align="center">34–208&nbsp;kB</td></tr>
 </table>
+<p><sub>MP4 and GIF: 24 fps · 2.83–11.42 s loop.<br>MP4 and Strip: in the zips.<br>GIF and Thumbnail: in the repository and the zips.</sub></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/squat-barbell-man-dark-strip.png"><img src="assets/readme/squat-barbell-man-light-strip.png" alt="Barbell Squat: start, halfway, end" width="100%"></picture></p>
 
