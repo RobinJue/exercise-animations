@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2027-01-01",
-          "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press. Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable. High pulley overhead triceps extension with the rope.",
+          "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press. Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable. High pulley overhead triceps extension with the rope. Band side triceps extension.",
           "added": [
             {
               "id": "calf-raise-leg-press",
@@ -306,6 +306,10 @@
             },
             {
               "id": "high-pulley-overhead-triceps-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "band-side-triceps-extension",
               "version": "0.0.0"
             }
           ],
@@ -881,6 +885,7 @@
       "removed": []
     }
   ],
+  "planned": 1324,
   "exercises": [
     {
       "id": "squat-barbell",
@@ -32727,6 +32732,177 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip"
       },
       "path": "exercises/triceps/triceps_high-pulley-overhead-tricep-extension_cable"
+    },
+    {
+      "id": "band-side-triceps-extension",
+      "fileName": "triceps_side-triceps-extension_band",
+      "group": "triceps",
+      "zipGroup": "triceps_band",
+      "name": {
+        "en": "Band Side Triceps Extension",
+        "de": "Trizepsstrecken zur Seite mit Widerstandsband"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "band-back",
+          "en": "Resistance band",
+          "de": "Widerstandsband"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 60559,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 341145,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11476,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 86013,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 56020,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 335767,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11009,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 80980,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_side-triceps-extension_band/triceps_side-triceps-extension_band_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 341145,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "file": "exercises/triceps/triceps_side-triceps-extension_band/triceps_side-triceps-extension_band_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11476,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_side-triceps-extension_band/triceps_side-triceps-extension_band_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 335767,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "file": "exercises/triceps/triceps_side-triceps-extension_band/triceps_side-triceps-extension_band_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11009,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Band side triceps extension."
+        }
+      ],
+      "zip": {
+        "name": "triceps_band_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_band_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_side-triceps-extension_band"
     }
   ]
 }
