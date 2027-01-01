@@ -1,0 +1,164 @@
+{
+  "id": "standing-calves",
+  "fileName": "legs_standing-calves_body-weight",
+  "group": "legs",
+  "zipGroup": "legs_body-weight",
+  "name": {
+    "en": "Standing Calves",
+    "de": "Wadenheben ohne Gerät"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "calves",
+        "en": "Calves",
+        "de": "Waden"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Calf raise",
+    "de": "Wadenheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 48968,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 721459,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 8559,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 96187,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 45668,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 656981,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 8097,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 88283,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_standing-calves_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 721459,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "legs_standing-calves_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 8559,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_standing-calves_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 656981,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "legs_standing-calves_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 8097,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press."
+    }
+  ],
+  "zip": {
+    "name": "legs_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_body-weight_0-3.zip"
+  }
+}

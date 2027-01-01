@@ -1,0 +1,164 @@
+{
+  "id": "dumbbell-seated-calf-raise",
+  "fileName": "legs_seated-calf-raise_dumbbell",
+  "group": "legs",
+  "zipGroup": "legs_dumbbell",
+  "name": {
+    "en": "Dumbbell Seated Calf Raise",
+    "de": "Wadenheben sitzend mit Kurzhantel"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "calves",
+        "en": "Calves",
+        "de": "Waden"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "thigh-dumbbell",
+      "en": "Dumbbell",
+      "de": "Kurzhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Calf raise",
+    "de": "Wadenheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 49624,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 570908,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13068,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 115032,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 43919,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 482578,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 12477,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 105455,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_seated-calf-raise_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 570908,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "legs_seated-calf-raise_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13068,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_seated-calf-raise_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 482578,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "legs_seated-calf-raise_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 12477,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press."
+    }
+  ],
+  "zip": {
+    "name": "legs_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_dumbbell_0-3.zip"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "smith-toe-raise",
+  "fileName": "legs_toe-raise_smith-machine",
+  "group": "legs",
+  "zipGroup": "legs_smith-machine",
+  "name": {
+    "en": "Smith Toe Raise",
+    "de": "Wadenheben an der Multipresse auf der Stufe"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "calves",
+        "en": "Calves",
+        "de": "Waden"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "smith",
+      "en": "Smith machine",
+      "de": "Multipresse"
+    }
+  ],
+  "movementPattern": {
+    "en": "Calf raise",
+    "de": "Wadenheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 53997,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 658165,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 14124,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 119137,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 53816,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 618871,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14416,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 116627,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_toe-raise_smith-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 658165,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "legs_toe-raise_smith-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 14124,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_toe-raise_smith-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 618871,
+      "width": 360,
+      "height": 360,
+      "frames": 108,
+      "fps": 24,
+      "seconds": 4.5
+    },
+    {
+      "file": "legs_toe-raise_smith-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14416,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press."
+    }
+  ],
+  "zip": {
+    "name": "legs_smith-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_smith-machine_0-3.zip"
+  }
+}

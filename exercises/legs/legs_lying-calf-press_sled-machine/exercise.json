@@ -1,0 +1,164 @@
+{
+  "id": "sled-lying-calf-press",
+  "fileName": "legs_lying-calf-press_sled-machine",
+  "group": "legs",
+  "zipGroup": "legs_sled-machine",
+  "name": {
+    "en": "Sled Lying Calf Press",
+    "de": "Wadenpresse liegend am Schlitten"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "calves",
+        "en": "Calves",
+        "de": "Waden"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "leg-sled",
+      "en": "Leg press machine",
+      "de": "Beinpresse"
+    }
+  ],
+  "movementPattern": {
+    "en": "Calf raise",
+    "de": "Wadenheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 50976,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 577978,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 16228,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 119476,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 48433,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 539991,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 15991,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 113157,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_lying-calf-press_sled-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 577978,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "file": "legs_lying-calf-press_sled-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 16228,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_lying-calf-press_sled-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 539991,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "file": "legs_lying-calf-press_sled-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 15991,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press."
+    }
+  ],
+  "zip": {
+    "name": "legs_sled-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_sled-machine_0-3.zip"
+  }
+}
