@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 181 of 1,324" src="https://img.shields.io/badge/exercises-181%20of%201%2C324-555555">
+<img alt="exercises: 182 of 1,324" src="https://img.shields.io/badge/exercises-182%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="181 of 1,324 exercises (14 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="182 of 1,324 exercises (14 %)" width="100%">
 </picture>
 
 <p align="center"><picture>

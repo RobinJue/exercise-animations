@@ -1,0 +1,164 @@
+{
+  "id": "high-pulley-overhead-triceps-extension",
+  "fileName": "triceps_high-pulley-overhead-tricep-extension_cable",
+  "group": "triceps",
+  "zipGroup": "triceps_cable",
+  "name": {
+    "en": "High Pulley Overhead Triceps Extension",
+    "de": "Trizepsdrücken über Kopf am hohen Kabelzug"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "cable",
+      "en": "Cable machine",
+      "de": "Kabelzug"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm extension",
+    "de": "Armstrecken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 54991,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 360467,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 14808,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 103548,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 48338,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 335037,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14613,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 96847,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_high-pulley-overhead-tricep-extension_cable_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 360467,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "file": "triceps_high-pulley-overhead-tricep-extension_cable_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 14808,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_high-pulley-overhead-tricep-extension_cable_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 335037,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "file": "triceps_high-pulley-overhead-tricep-extension_cable_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14613,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "High pulley overhead triceps extension with the rope."
+    }
+  ],
+  "zip": {
+    "name": "triceps_cable_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip"
+  }
+}
