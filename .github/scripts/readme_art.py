@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-PLANNED = 1324  # exercises the library is meant to hold: the one place this number is written
+PLANNED = 1324  # exercises of the catalogue: the one place this number is written. goal() adds the requested ones
 RED = "#E5484D"
 SOFT_RED = "#F59CA0"  # where the bar's gradient starts
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -31,6 +31,12 @@ def count(index):
     return len(current or index["exercises"])
 
 
+def goal(index):
+    """The exercises the library is meant to hold: PLANNED, and one more for each of its exercises that is not in the
+    catalogue (one made on request); such an entry says "beyondCatalogue" (export_library.py)."""
+    return PLANNED + sum(1 for e in index["exercises"] if e.get("beyondCatalogue"))
+
+
 def percent(n, total=PLANNED):
     """One decimal below 10 %, whole numbers from there on; 100 only when all are there."""
     if n >= total:
@@ -46,14 +52,14 @@ def bar_width(n, total=PLANNED):
     return 0 if n <= 0 else max(BAR_MIN, BAR_WIDTH * min(n, total) / total)
 
 
-def bar_title(n):
-    return f"{n:,} of {PLANNED:,} exercises ({percent(n)} %)"
+def bar_title(n, total=PLANNED):
+    return f"{n:,} of {total:,} exercises ({percent(n, total)} %)"
 
 
-def bar(look, n):
+def bar(look, n, total=PLANNED):
     """A slim pill filled from the left, with a dot at its tip that pulses once the bar has filled."""
-    title = bar_title(n)
-    width, half = bar_width(n), BAR_HEIGHT / 2
+    title = bar_title(n, total)
+    width, half = bar_width(n, total), BAR_HEIGHT / 2
     pill = f'x="{BAR_X}" y="{BAR_Y}" width="{BAR_WIDTH}" height="{BAR_HEIGHT}" rx="{half:g}"'
     fill = ""
     if width:
@@ -81,8 +87,8 @@ def bar(look, n):
             f'<clipPath id="clip"><rect {pill}/></clipPath></defs>\n'
             f'<rect width="880" height="170" rx="20" fill="{look["bg"]}"/>\n'
             f'<text class="i" x="{BAR_X}" y="83"><tspan class="b" font-size="60">{n:,}</tspan>'
-            f'<tspan class="m" font-size="30" dx="12">of {PLANNED:,} exercises</tspan></text>\n'
-            f'<text class="b" x="840" y="83" font-size="60" text-anchor="end" fill="{RED}">{percent(n)} %</text>\n'
+            f'<tspan class="m" font-size="30" dx="12">of {total:,} exercises</tspan></text>\n'
+            f'<text class="b" x="840" y="83" font-size="60" text-anchor="end" fill="{RED}">{percent(n, total)} %</text>\n'
             f'<rect x="{BAR_X + .5}" y="{BAR_Y + .5}" width="{BAR_WIDTH - 1}" height="{BAR_HEIGHT - 1}" '
             f'rx="{half - .5:g}" fill="{look["track"]}" stroke="{look["edge"]}"/>\n'
             f"{fill}</svg>\n")
@@ -137,8 +143,8 @@ def costs(look, data):
     return "\n".join(out + ["</svg>"]) + "\n"
 
 
-def badge(n):
-    message = f"{n:,} of {PLANNED:,}"
+def badge(n, total=PLANNED):
+    message = f"{n:,} of {total:,}"
     return (f'<img alt="exercises: {message}" src="https://img.shields.io/badge/'
             f'exercises-{message.replace(" ", "%20").replace(",", "%2C")}-555555">')
 
@@ -169,14 +175,15 @@ def replace_once(text, pattern, new, what):
 def update(library):
     """Redraws from the library's own files; returns the names of the files that changed."""
     with open(os.path.join(library, "index.json"), encoding="utf-8") as f:
-        n = count(json.load(f))
-    changed = draw(library, "roadmap", bar, n)
+        index = json.load(f)
+    n, total = count(index), goal(index)
+    changed = draw(library, "roadmap", bar, n, total)
     readme = os.path.join(library, "README.md")
     with open(readme, encoding="utf-8") as f:
         text = f.read()
-    text = replace_once(text, r'<img alt="exercises: [^"]*" src="[^"]*">', lambda m: badge(n), "exercises badge")
+    text = replace_once(text, r'<img alt="exercises: [^"]*" src="[^"]*">', lambda m: badge(n, total), "exercises badge")
     text = replace_once(text, r'(<img src="assets/roadmap-light\.svg" alt=")[^"]*',
-                        lambda m: m.group(1) + bar_title(n), "roadmap picture")
+                        lambda m: m.group(1) + bar_title(n, total), "roadmap picture")
     path = os.path.join(library, "data", "api-costs.json")
     if os.path.isfile(path):
         with open(path, encoding="utf-8") as f:

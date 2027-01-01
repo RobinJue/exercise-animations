@@ -12,6 +12,10 @@
 </p>
 
 <p align="center"><sub>2026-12-27 · <a href="CHANGELOG.md">Changelog</a> · <a href="https://github.com/RobinJue/free-exercise-animations/tags">Older versions</a></sub></p>
+
+<p align="center">
+<a href="https://www.robin-juengerich.com/exercise-animations/request"><img alt="Request an exercise" src="https://img.shields.io/badge/Request%20an%20exercise-E5484D?style=for-the-badge"></a>
+</p>
 <!-- END version -->
 
 <!-- BEGIN hero -->
