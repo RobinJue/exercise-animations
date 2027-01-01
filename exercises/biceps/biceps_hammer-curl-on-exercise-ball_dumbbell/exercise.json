@@ -1,0 +1,174 @@
+{
+  "id": "hammer-curl-on-exercise-ball",
+  "fileName": "biceps_hammer-curl-on-exercise-ball_dumbbell",
+  "group": "biceps",
+  "zipGroup": "biceps_dumbbell",
+  "name": {
+    "en": "Hammer Curl on Exercise Ball",
+    "de": "Hammercurl auf dem Gymnastikball"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      },
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 87895,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 583943,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13650,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 120489,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 75996,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 516962,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 12535,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 105416,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_hammer-curl-on-exercise-ball_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 583943,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "file": "biceps_hammer-curl-on-exercise-ball_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13650,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_hammer-curl-on-exercise-ball_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 516962,
+      "width": 360,
+      "height": 360,
+      "frames": 89,
+      "fps": 24,
+      "seconds": 3.71
+    },
+    {
+      "file": "biceps_hammer-curl-on-exercise-ball_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 12535,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+    }
+  ],
+  "zip": {
+    "name": "biceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+  }
+}

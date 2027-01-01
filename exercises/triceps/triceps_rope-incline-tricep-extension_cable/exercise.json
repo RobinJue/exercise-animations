@@ -1,0 +1,164 @@
+{
+  "id": "incline-cable-rope-triceps-extension",
+  "fileName": "triceps_rope-incline-tricep-extension_cable",
+  "group": "triceps",
+  "zipGroup": "triceps_cable",
+  "name": {
+    "en": "Incline Cable Rope Triceps Extension",
+    "de": "Trizepsstrecken am Kabel auf der Schrägbank (Seil)"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "cable",
+      "en": "Cable machine",
+      "de": "Kabelzug"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm extension",
+    "de": "Armstrecken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 38670,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 232052,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 12074,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 77453,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 36729,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 222986,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 12148,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 75525,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_rope-incline-tricep-extension_cable_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 232052,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_rope-incline-tricep-extension_cable_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 12074,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_rope-incline-tricep-extension_cable_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 222986,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_rope-incline-tricep-extension_cable_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 12148,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+    }
+  ],
+  "zip": {
+    "name": "triceps_cable_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip"
+  }
+}

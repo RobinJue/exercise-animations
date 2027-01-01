@@ -1,0 +1,170 @@
+{
+  "id": "chest-fly-band",
+  "fileName": "chest_chest-fly_band",
+  "group": "chest",
+  "zipGroup": "chest_band",
+  "name": {
+    "en": "Resistance Band Chest Fly",
+    "de": "Fliegende mit Widerstandsband"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "band",
+      "en": "Resistance band",
+      "de": "Widerstandsband"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 85606,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 676338,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13770,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 118903,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 76526,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 561453,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13051,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 113236,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "chest_chest-fly_band_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 676338,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "file": "chest_chest-fly_band_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13770,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "chest_chest-fly_band_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 561453,
+      "width": 360,
+      "height": 360,
+      "frames": 106,
+      "fps": 24,
+      "seconds": 4.42
+    },
+    {
+      "file": "chest_chest-fly_band_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13051,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+    }
+  ],
+  "zip": {
+    "name": "chest_band_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_band_0-3.zip"
+  }
+}

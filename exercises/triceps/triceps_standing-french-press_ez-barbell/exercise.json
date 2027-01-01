@@ -1,0 +1,164 @@
+{
+  "id": "standing-ez-bar-french-press",
+  "fileName": "triceps_standing-french-press_ez-barbell",
+  "group": "triceps",
+  "zipGroup": "triceps_ez-barbell",
+  "name": {
+    "en": "Standing EZ-Bar French Press",
+    "de": "French Press stehend (SZ-Stange)"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "ez-bar",
+      "en": "EZ bar",
+      "de": "SZ-Stange"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm extension",
+    "de": "Armstrecken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 43783,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 301544,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 7646,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 64364,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 39949,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 312224,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 7506,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 60283,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_standing-french-press_ez-barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 301544,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_standing-french-press_ez-barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 7646,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_standing-french-press_ez-barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 312224,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_standing-french-press_ez-barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 7506,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+    }
+  ],
+  "zip": {
+    "name": "triceps_ez-barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_ez-barbell_0-3.zip"
+  }
+}

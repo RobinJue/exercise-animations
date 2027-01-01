@@ -1,0 +1,169 @@
+{
+  "id": "seated-ez-bar-triceps-extension",
+  "fileName": "triceps_seated-triceps-extension_ez-barbell",
+  "group": "triceps",
+  "zipGroup": "triceps_ez-barbell",
+  "name": {
+    "en": "Seated EZ-Bar Triceps Extension",
+    "de": "Trizepsdrücken über Kopf (SZ-Stange, sitzend)"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "ez-bar",
+      "en": "EZ bar",
+      "de": "SZ-Stange"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm extension",
+    "de": "Armstrecken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 57231,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 421024,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 11578,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 91632,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 53162,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 407950,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 11870,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 87635,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "triceps_seated-triceps-extension_ez-barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 421024,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_seated-triceps-extension_ez-barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 11578,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "triceps_seated-triceps-extension_ez-barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 407950,
+      "width": 360,
+      "height": 360,
+      "frames": 98,
+      "fps": 24,
+      "seconds": 4.08
+    },
+    {
+      "file": "triceps_seated-triceps-extension_ez-barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 11870,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+    }
+  ],
+  "zip": {
+    "name": "triceps_ez-barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_ez-barbell_0-3.zip"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "dumbbell-incline-raise",
+  "fileName": "shoulders_incline-raise_dumbbell",
+  "group": "shoulders",
+  "zipGroup": "shoulders_dumbbell",
+  "name": {
+    "en": "Dumbbell Incline Raise",
+    "de": "Frontheben auf der Schrägbank (Kurzhanteln)"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      },
+      {
+        "id": "serratus",
+        "en": "Serratus",
+        "de": "Sägemuskel"
+      },
+      {
+        "id": "traps",
+        "en": "Traps",
+        "de": "Trapezmuskel"
+      },
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm raise",
+    "de": "Armheben"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 108927,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 1144081,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 14886,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 135232,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 107508,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 1175200,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 15567,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 136266,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "shoulders_incline-raise_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 1144081,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "file": "shoulders_incline-raise_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 14886,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "shoulders_incline-raise_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 1175200,
+      "width": 360,
+      "height": 360,
+      "frames": 125,
+      "fps": 24,
+      "seconds": 5.21
+    },
+    {
+      "file": "shoulders_incline-raise_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 15567,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+    }
+  ],
+  "zip": {
+    "name": "shoulders_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+  }
+}

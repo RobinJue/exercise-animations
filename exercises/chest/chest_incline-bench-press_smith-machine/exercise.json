@@ -1,0 +1,175 @@
+{
+  "id": "smith-machine-incline-press",
+  "fileName": "chest_incline-bench-press_smith-machine",
+  "group": "chest",
+  "zipGroup": "chest_smith-machine",
+  "name": {
+    "en": "Smith Machine Incline Press",
+    "de": "Schrägbankdrücken (Multipresse)"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "chest",
+        "en": "Chest",
+        "de": "Brust"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      },
+      {
+        "id": "triceps",
+        "en": "Triceps",
+        "de": "Trizeps"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "smith",
+      "en": "Smith machine",
+      "de": "Multipresse"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal push",
+    "de": "Horizontales Drücken"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 63445,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 401601,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 14767,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 109773,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 59808,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 415966,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14725,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 106863,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "chest_incline-bench-press_smith-machine_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 401601,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "chest_incline-bench-press_smith-machine_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 14767,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "chest_incline-bench-press_smith-machine_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 415966,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "chest_incline-bench-press_smith-machine_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14725,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+    }
+  ],
+  "zip": {
+    "name": "chest_smith-machine_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_smith-machine_0-3.zip"
+  }
+}

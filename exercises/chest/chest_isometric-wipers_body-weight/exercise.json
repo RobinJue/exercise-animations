@@ -1,0 +1,175 @@
+{
+  "id": "floor-wipers",
+  "fileName": "chest_isometric-wipers_body-weight",
+  "group": "chest",
+  "zipGroup": "chest_body-weight",
+  "name": {
+    "en": "Floor Wipers",
+    "de": "Scheibenwischer am Boden"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-01",
+  "muscles": {
+    "primary": [
+      {
+        "id": "obliques",
+        "en": "Obliques",
+        "de": "Schräge Bauchmuskeln"
+      },
+      {
+        "id": "core",
+        "en": "Core",
+        "de": "Rumpf"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "abs",
+        "en": "Abs",
+        "de": "Bauchmuskeln"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "none",
+      "en": "Body weight",
+      "de": "Körpergewicht"
+    }
+  ],
+  "movementPattern": {
+    "en": "Trunk flexion",
+    "de": "Rumpfbeugung"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 191948,
+      "width": 360,
+      "height": 360,
+      "frames": 235,
+      "fps": 24,
+      "seconds": 9.79
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 2048111,
+      "width": 360,
+      "height": 360,
+      "frames": 235,
+      "fps": 24,
+      "seconds": 9.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 9830,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 106102,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 193769,
+      "width": 360,
+      "height": 360,
+      "frames": 235,
+      "fps": 24,
+      "seconds": 9.79
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 2047375,
+      "width": 360,
+      "height": 360,
+      "frames": 235,
+      "fps": 24,
+      "seconds": 9.79
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 9924,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 105861,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "chest_isometric-wipers_body-weight_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 2048111,
+      "width": 360,
+      "height": 360,
+      "frames": 235,
+      "fps": 24,
+      "seconds": 9.79
+    },
+    {
+      "file": "chest_isometric-wipers_body-weight_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 9830,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "chest_isometric-wipers_body-weight_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 2047375,
+      "width": 360,
+      "height": 360,
+      "frames": 235,
+      "fps": 24,
+      "seconds": 9.79
+    },
+    {
+      "file": "chest_isometric-wipers_body-weight_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 9924,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-01",
+      "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+    }
+  ],
+  "zip": {
+    "name": "chest_body-weight_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_body-weight_0-3.zip"
+  }
+}

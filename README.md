@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 161 of 1,324" src="https://img.shields.io/badge/exercises-161%20of%201%2C324-555555">
+<img alt="exercises: 181 of 1,324" src="https://img.shields.io/badge/exercises-181%20of%201%2C324-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -43,7 +43,7 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="161 of 1,324 exercises (12 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="181 of 1,324 exercises (14 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
@@ -126,6 +126,7 @@ The figure and the background stay the same in every colour.
 - biceps · cable: [biceps_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_cable_0-3.zip)
 - biceps · dumbbell: [biceps_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip)
 - biceps · resistance-band: [biceps_resistance-band_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_resistance-band_0-3.zip)
+- chest · band: [chest_band_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_band_0-3.zip)
 - chest · barbell: [chest_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_barbell_0-3.zip)
 - chest · body-weight: [chest_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_body-weight_0-3.zip)
 - chest · cable: [chest_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_cable_0-3.zip)
@@ -147,6 +148,7 @@ The figure and the background stay the same in every colour.
 - legs · smith-machine: [legs_smith-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_smith-machine_0-3.zip)
 - legs · weighted: [legs_weighted_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_weighted_0-3.zip)
 - shoulders · barbell: [shoulders_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_barbell_0-3.zip)
+- shoulders · cable: [shoulders_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_cable_0-3.zip)
 - shoulders · dumbbell: [shoulders_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip)
 - shoulders · leverage-machine: [shoulders_leverage-machine_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_leverage-machine_0-3.zip)
 - shoulders · weighted: [shoulders_weighted_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_weighted_0-3.zip)
@@ -154,6 +156,7 @@ The figure and the background stay the same in every colour.
 - triceps · body-weight: [triceps_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_body-weight_0-3.zip)
 - triceps · cable: [triceps_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip)
 - triceps · dumbbell: [triceps_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip)
+- triceps · ez-barbell: [triceps_ez-barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_ez-barbell_0-3.zip)
 
 </details>
 <!-- END formats -->

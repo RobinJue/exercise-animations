@@ -166,7 +166,7 @@
       "additions": [
         {
           "date": "2027-01-01",
-          "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press.",
+          "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press. Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable.",
           "added": [
             {
               "id": "calf-raise-leg-press",
@@ -222,6 +222,86 @@
             },
             {
               "id": "cable-standing-calf-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "cable-front-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "smith-machine-incline-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-pullover",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-incline-raise",
+              "version": "0.0.0"
+            },
+            {
+              "id": "floor-wipers",
+              "version": "0.0.0"
+            },
+            {
+              "id": "oblique-crunch-arms-crossed",
+              "version": "0.0.0"
+            },
+            {
+              "id": "hammer-curl-on-exercise-ball",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-standing-bent-over-two-arm-triceps-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "chest-fly-band",
+              "version": "0.0.0"
+            },
+            {
+              "id": "chest-fly-cable",
+              "version": "0.0.0"
+            },
+            {
+              "id": "seated-ez-bar-triceps-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "standing-ez-bar-french-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "incline-cable-rope-triceps-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "seated-one-arm-kickback",
+              "version": "0.0.0"
+            },
+            {
+              "id": "stork-stance-triceps-kickback",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-forward-lunge-triceps-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "seated-one-arm-overhead-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "seated-reverse-grip-one-arm-overhead-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "standing-one-arm-cable-overhead-extension",
+              "version": "0.0.0"
+            },
+            {
+              "id": "decline-crunch",
               "version": "0.0.0"
             }
           ],
@@ -29044,6 +29124,3440 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_cable_0-3.zip"
       },
       "path": "exercises/legs/legs_standing-calf-raise_cable"
+    },
+    {
+      "id": "cable-front-raise",
+      "fileName": "shoulders_front-raise_cable",
+      "group": "shoulders",
+      "zipGroup": "shoulders_cable",
+      "name": {
+        "en": "Cable Front Raise",
+        "de": "Frontheben am Kabelzug"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 83157,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 628333,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12358,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 106377,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 71815,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 525863,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12111,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 96966,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_cable/shoulders_front-raise_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 628333,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_cable/shoulders_front-raise_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12358,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_cable/shoulders_front-raise_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 525863,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_front-raise_cable/shoulders_front-raise_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12111,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_cable_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_front-raise_cable"
+    },
+    {
+      "id": "smith-machine-incline-press",
+      "fileName": "chest_incline-bench-press_smith-machine",
+      "group": "chest",
+      "zipGroup": "chest_smith-machine",
+      "name": {
+        "en": "Smith Machine Incline Press",
+        "de": "Schrägbankdrücken (Multipresse)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "smith",
+          "en": "Smith machine",
+          "de": "Multipresse"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 63445,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 401601,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14767,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 109773,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 59808,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 415966,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14725,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 106863,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_incline-bench-press_smith-machine/chest_incline-bench-press_smith-machine_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 401601,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/chest/chest_incline-bench-press_smith-machine/chest_incline-bench-press_smith-machine_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14767,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_incline-bench-press_smith-machine/chest_incline-bench-press_smith-machine_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 415966,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/chest/chest_incline-bench-press_smith-machine/chest_incline-bench-press_smith-machine_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14725,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "chest_smith-machine_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_smith-machine_0-3.zip"
+      },
+      "path": "exercises/chest/chest_incline-bench-press_smith-machine"
+    },
+    {
+      "id": "dumbbell-pullover",
+      "fileName": "chest_pullover_dumbbell",
+      "group": "chest",
+      "zipGroup": "chest_dumbbell",
+      "name": {
+        "en": "Dumbbell Pullover",
+        "de": "Kurzhantel-Überzüge"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          },
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          },
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "serratus",
+            "en": "Serratus",
+            "de": "Sägemuskel"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbell-cup",
+          "en": "Dumbbell",
+          "de": "Kurzhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Vertical pull",
+        "de": "Vertikales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 62847,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 460915,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13293,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 103404,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 60133,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 420168,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13458,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 99804,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_pullover_dumbbell/chest_pullover_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 460915,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "file": "exercises/chest/chest_pullover_dumbbell/chest_pullover_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13293,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_pullover_dumbbell/chest_pullover_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 420168,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "file": "exercises/chest/chest_pullover_dumbbell/chest_pullover_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13458,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "chest_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip"
+      },
+      "path": "exercises/chest/chest_pullover_dumbbell"
+    },
+    {
+      "id": "dumbbell-incline-raise",
+      "fileName": "shoulders_incline-raise_dumbbell",
+      "group": "shoulders",
+      "zipGroup": "shoulders_dumbbell",
+      "name": {
+        "en": "Dumbbell Incline Raise",
+        "de": "Frontheben auf der Schrägbank (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          },
+          {
+            "id": "serratus",
+            "en": "Serratus",
+            "de": "Sägemuskel"
+          },
+          {
+            "id": "traps",
+            "en": "Traps",
+            "de": "Trapezmuskel"
+          },
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm raise",
+        "de": "Armheben"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 108927,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1144081,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14886,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 135232,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 107508,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 1175200,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 15567,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 136266,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/shoulders/shoulders_incline-raise_dumbbell/shoulders_incline-raise_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1144081,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_incline-raise_dumbbell/shoulders_incline-raise_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14886,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/shoulders/shoulders_incline-raise_dumbbell/shoulders_incline-raise_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1175200,
+          "width": 360,
+          "height": 360,
+          "frames": 125,
+          "fps": 24,
+          "seconds": 5.21
+        },
+        {
+          "file": "exercises/shoulders/shoulders_incline-raise_dumbbell/shoulders_incline-raise_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 15567,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "shoulders_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/shoulders_dumbbell_0-3.zip"
+      },
+      "path": "exercises/shoulders/shoulders_incline-raise_dumbbell"
+    },
+    {
+      "id": "floor-wipers",
+      "fileName": "chest_isometric-wipers_body-weight",
+      "group": "chest",
+      "zipGroup": "chest_body-weight",
+      "name": {
+        "en": "Floor Wipers",
+        "de": "Scheibenwischer am Boden"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          },
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 191948,
+          "width": 360,
+          "height": 360,
+          "frames": 235,
+          "fps": 24,
+          "seconds": 9.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 2048111,
+          "width": 360,
+          "height": 360,
+          "frames": 235,
+          "fps": 24,
+          "seconds": 9.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 9830,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 106102,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 193769,
+          "width": 360,
+          "height": 360,
+          "frames": 235,
+          "fps": 24,
+          "seconds": 9.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 2047375,
+          "width": 360,
+          "height": 360,
+          "frames": 235,
+          "fps": 24,
+          "seconds": 9.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 9924,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 105861,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_isometric-wipers_body-weight/chest_isometric-wipers_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 2048111,
+          "width": 360,
+          "height": 360,
+          "frames": 235,
+          "fps": 24,
+          "seconds": 9.79
+        },
+        {
+          "file": "exercises/chest/chest_isometric-wipers_body-weight/chest_isometric-wipers_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 9830,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_isometric-wipers_body-weight/chest_isometric-wipers_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 2047375,
+          "width": 360,
+          "height": 360,
+          "frames": 235,
+          "fps": 24,
+          "seconds": 9.79
+        },
+        {
+          "file": "exercises/chest/chest_isometric-wipers_body-weight/chest_isometric-wipers_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 9924,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "chest_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_body-weight_0-3.zip"
+      },
+      "path": "exercises/chest/chest_isometric-wipers_body-weight"
+    },
+    {
+      "id": "oblique-crunch-arms-crossed",
+      "fileName": "core_oblique-crunch_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Oblique Crunch, Arms Crossed",
+        "de": "Schräger Crunch mit verschränkten Armen"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          },
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          },
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 130453,
+          "width": 360,
+          "height": 360,
+          "frames": 180,
+          "fps": 24,
+          "seconds": 7.5
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1593693,
+          "width": 360,
+          "height": 360,
+          "frames": 180,
+          "fps": 24,
+          "seconds": 7.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14755,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 141390,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 125910,
+          "width": 360,
+          "height": 360,
+          "frames": 180,
+          "fps": 24,
+          "seconds": 7.5
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 1517050,
+          "width": 360,
+          "height": 360,
+          "frames": 180,
+          "fps": 24,
+          "seconds": 7.5
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14650,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 136232,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_oblique-crunch_body-weight/core_oblique-crunch_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1593693,
+          "width": 360,
+          "height": 360,
+          "frames": 180,
+          "fps": 24,
+          "seconds": 7.5
+        },
+        {
+          "file": "exercises/core/core_oblique-crunch_body-weight/core_oblique-crunch_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14755,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_oblique-crunch_body-weight/core_oblique-crunch_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 1517050,
+          "width": 360,
+          "height": 360,
+          "frames": 180,
+          "fps": 24,
+          "seconds": 7.5
+        },
+        {
+          "file": "exercises/core/core_oblique-crunch_body-weight/core_oblique-crunch_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14650,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_oblique-crunch_body-weight"
+    },
+    {
+      "id": "hammer-curl-on-exercise-ball",
+      "fileName": "biceps_hammer-curl-on-exercise-ball_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Hammer Curl on Exercise Ball",
+        "de": "Hammercurl auf dem Gymnastikball"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 87895,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 583943,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13650,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 120489,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 75996,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 516962,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12535,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 105416,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_hammer-curl-on-exercise-ball_dumbbell/biceps_hammer-curl-on-exercise-ball_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 583943,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/biceps/biceps_hammer-curl-on-exercise-ball_dumbbell/biceps_hammer-curl-on-exercise-ball_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13650,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_hammer-curl-on-exercise-ball_dumbbell/biceps_hammer-curl-on-exercise-ball_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 516962,
+          "width": 360,
+          "height": 360,
+          "frames": 89,
+          "fps": 24,
+          "seconds": 3.71
+        },
+        {
+          "file": "exercises/biceps/biceps_hammer-curl-on-exercise-ball_dumbbell/biceps_hammer-curl-on-exercise-ball_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12535,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_hammer-curl-on-exercise-ball_dumbbell"
+    },
+    {
+      "id": "dumbbell-standing-bent-over-two-arm-triceps-extension",
+      "fileName": "triceps_standing-bent-over-two-arm-triceps-extension_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Standing Bent Over Two Arm Triceps Extension",
+        "de": "Beidarmiges Trizepsstrecken vorgebeugt (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 71963,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 529027,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13464,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 112665,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 64308,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 466726,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13000,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 103721,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 529027,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13464,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 466726,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13000,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_standing-bent-over-two-arm-triceps-extension_dumbbell"
+    },
+    {
+      "id": "chest-fly-band",
+      "fileName": "chest_chest-fly_band",
+      "group": "chest",
+      "zipGroup": "chest_band",
+      "name": {
+        "en": "Resistance Band Chest Fly",
+        "de": "Fliegende mit Widerstandsband"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "band",
+          "en": "Resistance band",
+          "de": "Widerstandsband"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 85606,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 676338,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13770,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 118903,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 76526,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 561453,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13051,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 113236,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_chest-fly_band/chest_chest-fly_band_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 676338,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "file": "exercises/chest/chest_chest-fly_band/chest_chest-fly_band_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13770,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_chest-fly_band/chest_chest-fly_band_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 561453,
+          "width": 360,
+          "height": 360,
+          "frames": 106,
+          "fps": 24,
+          "seconds": 4.42
+        },
+        {
+          "file": "exercises/chest/chest_chest-fly_band/chest_chest-fly_band_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13051,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "chest_band_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_band_0-3.zip"
+      },
+      "path": "exercises/chest/chest_chest-fly_band"
+    },
+    {
+      "id": "chest-fly-cable",
+      "fileName": "chest_chest-fly_cable",
+      "group": "chest",
+      "zipGroup": "chest_cable",
+      "name": {
+        "en": "Cable Chest Fly",
+        "de": "Fliegende am Kabelzug"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 90976,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 569010,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 16108,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 128210,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 86225,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 535614,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 16739,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 128778,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_chest-fly_cable/chest_chest-fly_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 569010,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/chest/chest_chest-fly_cable/chest_chest-fly_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 16108,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_chest-fly_cable/chest_chest-fly_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 535614,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/chest/chest_chest-fly_cable/chest_chest-fly_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 16739,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "chest_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_cable_0-3.zip"
+      },
+      "path": "exercises/chest/chest_chest-fly_cable"
+    },
+    {
+      "id": "seated-ez-bar-triceps-extension",
+      "fileName": "triceps_seated-triceps-extension_ez-barbell",
+      "group": "triceps",
+      "zipGroup": "triceps_ez-barbell",
+      "name": {
+        "en": "Seated EZ-Bar Triceps Extension",
+        "de": "Trizepsdrücken über Kopf (SZ-Stange, sitzend)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "ez-bar",
+          "en": "EZ bar",
+          "de": "SZ-Stange"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 57231,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 421024,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11578,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 91632,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 53162,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 407950,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11870,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 87635,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_seated-triceps-extension_ez-barbell/triceps_seated-triceps-extension_ez-barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 421024,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-triceps-extension_ez-barbell/triceps_seated-triceps-extension_ez-barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11578,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-triceps-extension_ez-barbell/triceps_seated-triceps-extension_ez-barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 407950,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-triceps-extension_ez-barbell/triceps_seated-triceps-extension_ez-barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11870,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_ez-barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_ez-barbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_seated-triceps-extension_ez-barbell"
+    },
+    {
+      "id": "standing-ez-bar-french-press",
+      "fileName": "triceps_standing-french-press_ez-barbell",
+      "group": "triceps",
+      "zipGroup": "triceps_ez-barbell",
+      "name": {
+        "en": "Standing EZ-Bar French Press",
+        "de": "French Press stehend (SZ-Stange)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "ez-bar",
+          "en": "EZ bar",
+          "de": "SZ-Stange"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 43783,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 301544,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 7646,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 64364,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 39949,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 312224,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 7506,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 60283,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_standing-french-press_ez-barbell/triceps_standing-french-press_ez-barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 301544,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-french-press_ez-barbell/triceps_standing-french-press_ez-barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 7646,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-french-press_ez-barbell/triceps_standing-french-press_ez-barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 312224,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-french-press_ez-barbell/triceps_standing-french-press_ez-barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 7506,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_ez-barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_ez-barbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_standing-french-press_ez-barbell"
+    },
+    {
+      "id": "incline-cable-rope-triceps-extension",
+      "fileName": "triceps_rope-incline-tricep-extension_cable",
+      "group": "triceps",
+      "zipGroup": "triceps_cable",
+      "name": {
+        "en": "Incline Cable Rope Triceps Extension",
+        "de": "Trizepsstrecken am Kabel auf der Schrägbank (Seil)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 38670,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 232052,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12074,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 77453,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 36729,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 222986,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12148,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 75525,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_rope-incline-tricep-extension_cable/triceps_rope-incline-tricep-extension_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 232052,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_rope-incline-tricep-extension_cable/triceps_rope-incline-tricep-extension_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12074,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_rope-incline-tricep-extension_cable/triceps_rope-incline-tricep-extension_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 222986,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_rope-incline-tricep-extension_cable/triceps_rope-incline-tricep-extension_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12148,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_rope-incline-tricep-extension_cable"
+    },
+    {
+      "id": "seated-one-arm-kickback",
+      "fileName": "triceps_seated-one-arm-kickback_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Seated One-Arm Kickback",
+        "de": "Einarmiger Trizeps-Kickback im Sitzen"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 39460,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 253320,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11886,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 73126,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 35097,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 220762,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11288,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 65538,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_seated-one-arm-kickback_dumbbell/triceps_seated-one-arm-kickback_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 253320,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-one-arm-kickback_dumbbell/triceps_seated-one-arm-kickback_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11886,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-one-arm-kickback_dumbbell/triceps_seated-one-arm-kickback_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 220762,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-one-arm-kickback_dumbbell/triceps_seated-one-arm-kickback_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11288,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_seated-one-arm-kickback_dumbbell"
+    },
+    {
+      "id": "stork-stance-triceps-kickback",
+      "fileName": "triceps_tricep-kickback-with-stork-stance_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Stork Stance Triceps Kickback",
+        "de": "Trizeps-Kickback im Einbeinstand"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 69935,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 511030,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13309,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 110249,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 54934,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 414559,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12508,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 97383,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_tricep-kickback-with-stork-stance_dumbbell/triceps_tricep-kickback-with-stork-stance_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 511030,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_tricep-kickback-with-stork-stance_dumbbell/triceps_tricep-kickback-with-stork-stance_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13309,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_tricep-kickback-with-stork-stance_dumbbell/triceps_tricep-kickback-with-stork-stance_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 414559,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_tricep-kickback-with-stork-stance_dumbbell/triceps_tricep-kickback-with-stork-stance_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12508,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_tricep-kickback-with-stork-stance_dumbbell"
+    },
+    {
+      "id": "dumbbell-forward-lunge-triceps-extension",
+      "fileName": "triceps_forward-lunge-triceps-extension_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Forward Lunge Triceps Extension",
+        "de": "Trizepsdrücken im Ausfallschritt"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          },
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 52077,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 292989,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 10763,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 82261,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 44962,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 264394,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 10792,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 76940,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_forward-lunge-triceps-extension_dumbbell/triceps_forward-lunge-triceps-extension_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 292989,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_forward-lunge-triceps-extension_dumbbell/triceps_forward-lunge-triceps-extension_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 10763,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_forward-lunge-triceps-extension_dumbbell/triceps_forward-lunge-triceps-extension_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 264394,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_forward-lunge-triceps-extension_dumbbell/triceps_forward-lunge-triceps-extension_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 10792,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_forward-lunge-triceps-extension_dumbbell"
+    },
+    {
+      "id": "seated-one-arm-overhead-extension",
+      "fileName": "triceps_one-arm-triceps-extension-on-bench_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Seated One-Arm Overhead Extension",
+        "de": "Einarmiges Trizepsdrücken über Kopf sitzend"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 39854,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 240973,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11422,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 77011,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 38272,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 228448,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11697,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 72616,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_one-arm-triceps-extension-on-bench_dumbbell/triceps_one-arm-triceps-extension-on-bench_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 240973,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_one-arm-triceps-extension-on-bench_dumbbell/triceps_one-arm-triceps-extension-on-bench_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11422,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_one-arm-triceps-extension-on-bench_dumbbell/triceps_one-arm-triceps-extension-on-bench_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 228448,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_one-arm-triceps-extension-on-bench_dumbbell/triceps_one-arm-triceps-extension-on-bench_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11697,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_one-arm-triceps-extension-on-bench_dumbbell"
+    },
+    {
+      "id": "seated-reverse-grip-one-arm-overhead-extension",
+      "fileName": "triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Seated Reverse-Grip One-Arm Overhead Extension",
+        "de": "Einarmiges Trizepsdrücken über Kopf sitzend, Untergriff"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 33541,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 216448,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 11531,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 74864,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 31642,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 204301,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 11859,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 72221,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 216448,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 11531,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 204301,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 11859,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_seated-reverse-grip-one-arm-overhead-tricep-extension_dumbbell"
+    },
+    {
+      "id": "standing-one-arm-cable-overhead-extension",
+      "fileName": "triceps_standing-one-arm-triceps-extension_cable",
+      "group": "triceps",
+      "zipGroup": "triceps_cable",
+      "name": {
+        "en": "Standing One-Arm Cable Overhead Extension",
+        "de": "Einarmiges Trizepsdrücken über Kopf am Kabel"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 48598,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 311965,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14302,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 92260,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 43115,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 292942,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14118,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 88159,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_standing-one-arm-triceps-extension_cable/triceps_standing-one-arm-triceps-extension_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 311965,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-one-arm-triceps-extension_cable/triceps_standing-one-arm-triceps-extension_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14302,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-one-arm-triceps-extension_cable/triceps_standing-one-arm-triceps-extension_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 292942,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/triceps/triceps_standing-one-arm-triceps-extension_cable/triceps_standing-one-arm-triceps-extension_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14118,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "triceps_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_cable_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_standing-one-arm-triceps-extension_cable"
+    },
+    {
+      "id": "decline-crunch",
+      "fileName": "core_decline-crunch_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Decline Crunch",
+        "de": "Crunch auf der Schrägbank"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-01",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          },
+          {
+            "id": "core",
+            "en": "Core",
+            "de": "Rumpf"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 47485,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 405572,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13460,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 93389,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 46621,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 407014,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13647,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 94042,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_decline-crunch_body-weight/core_decline-crunch_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 405572,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/core/core_decline-crunch_body-weight/core_decline-crunch_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13460,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_decline-crunch_body-weight/core_decline-crunch_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 407014,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/core/core_decline-crunch_body-weight/core_decline-crunch_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13647,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-01",
+          "note": "Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_decline-crunch_body-weight"
     }
   ]
 }
