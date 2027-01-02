@@ -165,6 +165,74 @@
       "removed": [],
       "additions": [
         {
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn.",
+          "added": [
+            {
+              "id": "barbell-reverse-grip-bent-over-row",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-incline-row",
+              "version": "0.0.0"
+            },
+            {
+              "id": "row-dumbbell-single-arm",
+              "version": "0.0.0"
+            },
+            {
+              "id": "squat-goblet",
+              "version": "0.0.0"
+            },
+            {
+              "id": "concentration-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-close-grip-press",
+              "version": "0.0.0"
+            },
+            {
+              "id": "squeeze-press-dumbbell",
+              "version": "0.0.0"
+            },
+            {
+              "id": "incline-dumbbell-fly",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-kickback-on-exercise-ball",
+              "version": "0.0.0"
+            },
+            {
+              "id": "cable-seated-crunch",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-preacher-hammer-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "dumbbell-alternate-hammer-preacher-curl",
+              "version": "0.0.0"
+            },
+            {
+              "id": "crunch-with-arms-overhead",
+              "version": "0.0.0"
+            },
+            {
+              "id": "cable-standing-crunch-with-rope",
+              "version": "0.0.0"
+            }
+          ],
+          "changed": [
+            {
+              "id": "squat-barbell",
+              "version": "0.0.2"
+            }
+          ]
+        },
+        {
           "date": "2027-01-01",
           "note": "Calf raises and leg presses: leg press and seated calf raise machines, donkey, seated and standing calf raises with dumbbells, barbell, cable and body weight, toe raise and leg press on the Smith machine, lying calf press and alternating leg press. Cable front raise, dumbbell incline raise, Smith machine incline press, dumbbell pullover, band and cable chest fly, floor wipers, arms-crossed oblique crunch, decline crunch, hammer curl on an exercise ball, and triceps kickbacks and extensions with dumbbells, EZ bar and cable. High pulley overhead triceps extension with the rope. Band side triceps extension.",
           "added": [
@@ -885,7 +953,7 @@
       "removed": []
     }
   ],
-  "planned": 1324,
+  "planned": 1325,
   "exercises": [
     {
       "id": "squat-barbell",
@@ -896,8 +964,8 @@
         "en": "Barbell Squat",
         "de": "Kniebeuge (Langhantel)"
       },
-      "version": "0.0.1",
-      "date": "2026-12-27",
+      "version": "0.0.2",
+      "date": "2027-01-02",
       "muscles": {
         "primary": [
           {
@@ -939,7 +1007,7 @@
         {
           "kind": "video",
           "figure": "man",
-          "bytes": 86447,
+          "bytes": 76700,
           "width": 360,
           "height": 360,
           "frames": 89,
@@ -949,7 +1017,7 @@
         {
           "kind": "loop",
           "figure": "man",
-          "bytes": 1011971,
+          "bytes": 794721,
           "width": 360,
           "height": 360,
           "frames": 89,
@@ -959,21 +1027,21 @@
         {
           "kind": "thumbnail",
           "figure": "man",
-          "bytes": 10751,
+          "bytes": 9170,
           "width": 132,
           "height": 132
         },
         {
           "kind": "strip",
           "figure": "man",
-          "bytes": 122047,
+          "bytes": 111857,
           "width": 1080,
           "height": 360
         },
         {
           "kind": "video",
           "figure": "woman",
-          "bytes": 75761,
+          "bytes": 75230,
           "width": 360,
           "height": 360,
           "frames": 89,
@@ -983,7 +1051,7 @@
         {
           "kind": "loop",
           "figure": "woman",
-          "bytes": 855447,
+          "bytes": 806074,
           "width": 360,
           "height": 360,
           "frames": 89,
@@ -993,14 +1061,14 @@
         {
           "kind": "thumbnail",
           "figure": "woman",
-          "bytes": 9948,
+          "bytes": 9382,
           "width": 132,
           "height": 132
         },
         {
           "kind": "strip",
           "figure": "woman",
-          "bytes": 108052,
+          "bytes": 113361,
           "width": 1080,
           "height": 360
         }
@@ -1012,7 +1080,7 @@
           "theme": "light",
           "format": "gif",
           "figure": "man",
-          "bytes": 1011976,
+          "bytes": 794721,
           "width": 360,
           "height": 360,
           "frames": 89,
@@ -1025,7 +1093,7 @@
           "theme": "light",
           "format": "png",
           "figure": "man",
-          "bytes": 10766,
+          "bytes": 9170,
           "width": 132,
           "height": 132
         },
@@ -1035,7 +1103,7 @@
           "theme": "light",
           "format": "gif",
           "figure": "woman",
-          "bytes": 855452,
+          "bytes": 806074,
           "width": 360,
           "height": 360,
           "frames": 89,
@@ -1048,12 +1116,18 @@
           "theme": "light",
           "format": "png",
           "figure": "woman",
-          "bytes": 9963,
+          "bytes": 9382,
           "width": 132,
           "height": 132
         }
       ],
       "history": [
+        {
+          "version": "0.0.2",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        },
         {
           "version": "0.0.1",
           "library": "0.3",
@@ -32903,6 +32977,2452 @@
         "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_band_0-3.zip"
       },
       "path": "exercises/triceps/triceps_side-triceps-extension_band"
+    },
+    {
+      "id": "barbell-reverse-grip-bent-over-row",
+      "fileName": "back_reverse-grip-bent-over-row_barbell",
+      "group": "back",
+      "zipGroup": "back_barbell",
+      "name": {
+        "en": "Barbell Reverse Grip Bent-Over Row",
+        "de": "Langhantelrudern vorgebeugt im Untergriff"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          },
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "barbell",
+          "en": "Barbell",
+          "de": "Langhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal pull",
+        "de": "Horizontales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 90048,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 860825,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13955,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 135632,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 78634,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 787364,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13713,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 127717,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_reverse-grip-bent-over-row_barbell/back_reverse-grip-bent-over-row_barbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 860825,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_reverse-grip-bent-over-row_barbell/back_reverse-grip-bent-over-row_barbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13955,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_reverse-grip-bent-over-row_barbell/back_reverse-grip-bent-over-row_barbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 787364,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_reverse-grip-bent-over-row_barbell/back_reverse-grip-bent-over-row_barbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13713,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "back_barbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_barbell_0-3.zip"
+      },
+      "path": "exercises/back/back_reverse-grip-bent-over-row_barbell"
+    },
+    {
+      "id": "dumbbell-incline-row",
+      "fileName": "back_incline-row_dumbbell",
+      "group": "back",
+      "zipGroup": "back_dumbbell",
+      "name": {
+        "en": "Dumbbell Incline Row",
+        "de": "Kurzhantelrudern in Bauchlage auf der Schrägbank"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal pull",
+        "de": "Horizontales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 74269,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 647940,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14590,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 131744,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 68692,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 599346,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14427,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 126569,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_incline-row_dumbbell/back_incline-row_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 647940,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_incline-row_dumbbell/back_incline-row_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14590,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_incline-row_dumbbell/back_incline-row_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 599346,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_incline-row_dumbbell/back_incline-row_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14427,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "back_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_dumbbell_0-3.zip"
+      },
+      "path": "exercises/back/back_incline-row_dumbbell"
+    },
+    {
+      "id": "row-dumbbell-single-arm",
+      "fileName": "back_single-arm-row_dumbbell",
+      "group": "back",
+      "zipGroup": "back_dumbbell",
+      "name": {
+        "en": "Single-Arm Dumbbell Row",
+        "de": "Einarmiges Kurzhantelrudern auf der Bank"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "lats",
+            "en": "Lats",
+            "de": "Latissimus"
+          },
+          {
+            "id": "upper back",
+            "en": "Upper back",
+            "de": "Oberer Rücken"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          },
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal pull",
+        "de": "Horizontales Ziehen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 81883,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 593664,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15848,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 134699,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 68587,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 443841,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14927,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 115112,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/back/back_single-arm-row_dumbbell/back_single-arm-row_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 593664,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_single-arm-row_dumbbell/back_single-arm-row_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15848,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/back/back_single-arm-row_dumbbell/back_single-arm-row_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 443841,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/back/back_single-arm-row_dumbbell/back_single-arm-row_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14927,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "back_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_dumbbell_0-3.zip"
+      },
+      "path": "exercises/back/back_single-arm-row_dumbbell"
+    },
+    {
+      "id": "squat-goblet",
+      "fileName": "legs_goblet-squat_dumbbell",
+      "group": "legs",
+      "zipGroup": "legs_dumbbell",
+      "name": {
+        "en": "Goblet Squat",
+        "de": "Goblet-Kniebeuge"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "quads",
+            "en": "Quads",
+            "de": "Quadrizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "glutes",
+            "en": "Glutes",
+            "de": "Gesäß"
+          },
+          {
+            "id": "adductors",
+            "en": "Adductors",
+            "de": "Adduktoren"
+          },
+          {
+            "id": "hamstrings",
+            "en": "Hamstrings",
+            "de": "Beinbeuger"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbell-cup",
+          "en": "Dumbbell",
+          "de": "Kurzhantel"
+        }
+      ],
+      "movementPattern": {
+        "en": "Squat",
+        "de": "Kniebeuge"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 79658,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 851746,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 8263,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 107621,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 77184,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 801326,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 8241,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 104622,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/legs/legs_goblet-squat_dumbbell/legs_goblet-squat_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 851746,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/legs/legs_goblet-squat_dumbbell/legs_goblet-squat_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 8263,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/legs/legs_goblet-squat_dumbbell/legs_goblet-squat_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 801326,
+          "width": 360,
+          "height": 360,
+          "frames": 101,
+          "fps": 24,
+          "seconds": 4.21
+        },
+        {
+          "file": "exercises/legs/legs_goblet-squat_dumbbell/legs_goblet-squat_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 8241,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "legs_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_dumbbell_0-3.zip"
+      },
+      "path": "exercises/legs/legs_goblet-squat_dumbbell"
+    },
+    {
+      "id": "concentration-curl",
+      "fileName": "biceps_concentration-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Concentration Curl",
+        "de": "Konzentrationscurl"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 45538,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 359052,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13601,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 96568,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 41415,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 273538,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13480,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 87021,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_concentration-curl_dumbbell/biceps_concentration-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 359052,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/biceps/biceps_concentration-curl_dumbbell/biceps_concentration-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13601,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_concentration-curl_dumbbell/biceps_concentration-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 273538,
+          "width": 360,
+          "height": 360,
+          "frames": 94,
+          "fps": 24,
+          "seconds": 3.92
+        },
+        {
+          "file": "exercises/biceps/biceps_concentration-curl_dumbbell/biceps_concentration-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13480,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_concentration-curl_dumbbell"
+    },
+    {
+      "id": "dumbbell-close-grip-press",
+      "fileName": "triceps_close-grip-press_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Close-Grip Press",
+        "de": "Enges Bankdrücken (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          },
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 79537,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 660794,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15174,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 135410,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 69447,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 644759,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14980,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 129484,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_close-grip-press_dumbbell/triceps_close-grip-press_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 660794,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_close-grip-press_dumbbell/triceps_close-grip-press_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15174,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_close-grip-press_dumbbell/triceps_close-grip-press_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 644759,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/triceps/triceps_close-grip-press_dumbbell/triceps_close-grip-press_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14980,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_close-grip-press_dumbbell"
+    },
+    {
+      "id": "squeeze-press-dumbbell",
+      "fileName": "chest_squeeze-press_dumbbell",
+      "group": "chest",
+      "zipGroup": "chest_dumbbell",
+      "beyondCatalogue": true,
+      "name": {
+        "en": "Dumbbell Squeeze Press",
+        "de": "Squeeze Press (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          },
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Horizontal push",
+        "de": "Horizontales Drücken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 76233,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 626515,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15068,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 132823,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 68073,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 574585,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14991,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 128032,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_squeeze-press_dumbbell/chest_squeeze-press_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 626515,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/chest/chest_squeeze-press_dumbbell/chest_squeeze-press_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15068,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_squeeze-press_dumbbell/chest_squeeze-press_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 574585,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/chest/chest_squeeze-press_dumbbell/chest_squeeze-press_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14991,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "chest_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip"
+      },
+      "path": "exercises/chest/chest_squeeze-press_dumbbell"
+    },
+    {
+      "id": "incline-dumbbell-fly",
+      "fileName": "chest_incline-fly_dumbbell",
+      "group": "chest",
+      "zipGroup": "chest_dumbbell",
+      "name": {
+        "en": "Incline Dumbbell Fly",
+        "de": "Schrägbank-Fliegende (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "chest",
+            "en": "Chest",
+            "de": "Brust"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "shoulders",
+            "en": "Shoulders",
+            "de": "Schultern"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Chest fly",
+        "de": "Fliegende"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 65673,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 602580,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 13331,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 105914,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 58567,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 550632,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 13225,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 101348,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/chest/chest_incline-fly_dumbbell/chest_incline-fly_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 602580,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/chest/chest_incline-fly_dumbbell/chest_incline-fly_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 13331,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/chest/chest_incline-fly_dumbbell/chest_incline-fly_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 550632,
+          "width": 360,
+          "height": 360,
+          "frames": 103,
+          "fps": 24,
+          "seconds": 4.29
+        },
+        {
+          "file": "exercises/chest/chest_incline-fly_dumbbell/chest_incline-fly_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 13225,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "chest_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/chest_dumbbell_0-3.zip"
+      },
+      "path": "exercises/chest/chest_incline-fly_dumbbell"
+    },
+    {
+      "id": "dumbbell-kickback-on-exercise-ball",
+      "fileName": "triceps_kickbacks-on-exercise-ball_dumbbell",
+      "group": "triceps",
+      "zipGroup": "triceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Kickback on Exercise Ball",
+        "de": "Kurzhantel-Kickback auf dem Gymnastikball"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "triceps",
+            "en": "Triceps",
+            "de": "Trizeps"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        },
+        {
+          "id": "bench",
+          "en": "Flat bench",
+          "de": "Flachbank"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm extension",
+        "de": "Armstrecken"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 91087,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 704308,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 18308,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 152772,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 76584,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 621779,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 16743,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 131162,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/triceps/triceps_kickbacks-on-exercise-ball_dumbbell/triceps_kickbacks-on-exercise-ball_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 704308,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_kickbacks-on-exercise-ball_dumbbell/triceps_kickbacks-on-exercise-ball_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 18308,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/triceps/triceps_kickbacks-on-exercise-ball_dumbbell/triceps_kickbacks-on-exercise-ball_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 621779,
+          "width": 360,
+          "height": 360,
+          "frames": 91,
+          "fps": 24,
+          "seconds": 3.79
+        },
+        {
+          "file": "exercises/triceps/triceps_kickbacks-on-exercise-ball_dumbbell/triceps_kickbacks-on-exercise-ball_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 16743,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "triceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/triceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/triceps/triceps_kickbacks-on-exercise-ball_dumbbell"
+    },
+    {
+      "id": "cable-seated-crunch",
+      "fileName": "core_seated-crunch_cable",
+      "group": "core",
+      "zipGroup": "core_cable",
+      "name": {
+        "en": "Cable Seated Crunch",
+        "de": "Crunch am Kabelzug im Sitzen"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 52854,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 508796,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14542,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 108420,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 52576,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 498722,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 15170,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 110884,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_seated-crunch_cable/core_seated-crunch_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 508796,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/core/core_seated-crunch_cable/core_seated-crunch_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14542,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_seated-crunch_cable/core_seated-crunch_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 498722,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/core/core_seated-crunch_cable/core_seated-crunch_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 15170,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "core_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_cable_0-3.zip"
+      },
+      "path": "exercises/core/core_seated-crunch_cable"
+    },
+    {
+      "id": "dumbbell-preacher-hammer-curl",
+      "fileName": "biceps_peacher-hammer-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Preacher Hammer Curl",
+        "de": "Preacher-Hammercurl (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 111288,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 855460,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15992,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 147170,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 98165,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 645426,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14916,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 125969,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_peacher-hammer-curl_dumbbell/biceps_peacher-hammer-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 855460,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/biceps/biceps_peacher-hammer-curl_dumbbell/biceps_peacher-hammer-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15992,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_peacher-hammer-curl_dumbbell/biceps_peacher-hammer-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 645426,
+          "width": 360,
+          "height": 360,
+          "frames": 118,
+          "fps": 24,
+          "seconds": 4.92
+        },
+        {
+          "file": "exercises/biceps/biceps_peacher-hammer-curl_dumbbell/biceps_peacher-hammer-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14916,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_peacher-hammer-curl_dumbbell"
+    },
+    {
+      "id": "dumbbell-alternate-hammer-preacher-curl",
+      "fileName": "biceps_alternate-hammer-preacher-curl_dumbbell",
+      "group": "biceps",
+      "zipGroup": "biceps_dumbbell",
+      "name": {
+        "en": "Dumbbell Alternate Hammer Preacher Curl",
+        "de": "Preacher-Hammercurl im Wechsel (Kurzhanteln)"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "biceps",
+            "en": "Biceps",
+            "de": "Bizeps"
+          },
+          {
+            "id": "forearms",
+            "en": "Forearms",
+            "de": "Unterarme"
+          }
+        ],
+        "secondary": []
+      },
+      "equipment": [
+        {
+          "id": "dumbbells",
+          "en": "Dumbbells",
+          "de": "Kurzhanteln"
+        }
+      ],
+      "movementPattern": {
+        "en": "Arm curl",
+        "de": "Armbeugen"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 131389,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 1077859,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 15691,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 125424,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 122682,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 726755,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 15074,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 109520,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/biceps/biceps_alternate-hammer-preacher-curl_dumbbell/biceps_alternate-hammer-preacher-curl_dumbbell_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 1077859,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "file": "exercises/biceps/biceps_alternate-hammer-preacher-curl_dumbbell/biceps_alternate-hammer-preacher-curl_dumbbell_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 15691,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/biceps/biceps_alternate-hammer-preacher-curl_dumbbell/biceps_alternate-hammer-preacher-curl_dumbbell_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 726755,
+          "width": 360,
+          "height": 360,
+          "frames": 232,
+          "fps": 24,
+          "seconds": 9.67
+        },
+        {
+          "file": "exercises/biceps/biceps_alternate-hammer-preacher-curl_dumbbell/biceps_alternate-hammer-preacher-curl_dumbbell_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 15074,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "biceps_dumbbell_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+      },
+      "path": "exercises/biceps/biceps_alternate-hammer-preacher-curl_dumbbell"
+    },
+    {
+      "id": "crunch-with-arms-overhead",
+      "fileName": "core_crunch-hands-overhead_body-weight",
+      "group": "core",
+      "zipGroup": "core_body-weight",
+      "name": {
+        "en": "Crunch with Arms Overhead",
+        "de": "Crunch mit gestreckten Armen über dem Kopf"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "none",
+          "en": "Body weight",
+          "de": "Körpergewicht"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 65786,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 783221,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 12201,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 118098,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 60571,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 726700,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 12250,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 113419,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_crunch-hands-overhead_body-weight/core_crunch-hands-overhead_body-weight_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 783221,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/core/core_crunch-hands-overhead_body-weight/core_crunch-hands-overhead_body-weight_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 12201,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_crunch-hands-overhead_body-weight/core_crunch-hands-overhead_body-weight_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 726700,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/core/core_crunch-hands-overhead_body-weight/core_crunch-hands-overhead_body-weight_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 12250,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "core_body-weight_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_body-weight_0-3.zip"
+      },
+      "path": "exercises/core/core_crunch-hands-overhead_body-weight"
+    },
+    {
+      "id": "cable-standing-crunch-with-rope",
+      "fileName": "core_standing-crunch-with-rope-attachment_cable",
+      "group": "core",
+      "zipGroup": "core_cable",
+      "name": {
+        "en": "Cable Standing Crunch with Rope",
+        "de": "Crunch am Kabelzug im Stehen mit Seil"
+      },
+      "version": "0.0.0",
+      "date": "2027-01-02",
+      "muscles": {
+        "primary": [
+          {
+            "id": "abs",
+            "en": "Abs",
+            "de": "Bauchmuskeln"
+          }
+        ],
+        "secondary": [
+          {
+            "id": "obliques",
+            "en": "Obliques",
+            "de": "Schräge Bauchmuskeln"
+          }
+        ]
+      },
+      "equipment": [
+        {
+          "id": "cable",
+          "en": "Cable machine",
+          "de": "Kabelzug"
+        }
+      ],
+      "movementPattern": {
+        "en": "Trunk flexion",
+        "de": "Rumpfbeugung"
+      },
+      "formats": [
+        {
+          "kind": "video",
+          "figure": "man",
+          "bytes": 51792,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "man",
+          "bytes": 519871,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "man",
+          "bytes": 14565,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "man",
+          "bytes": 110545,
+          "width": 1080,
+          "height": 360
+        },
+        {
+          "kind": "video",
+          "figure": "woman",
+          "bytes": 51954,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "loop",
+          "figure": "woman",
+          "bytes": 501702,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "kind": "thumbnail",
+          "figure": "woman",
+          "bytes": 14712,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "kind": "strip",
+          "figure": "woman",
+          "bytes": 110256,
+          "width": 1080,
+          "height": 360
+        }
+      ],
+      "files": [
+        {
+          "file": "exercises/core/core_standing-crunch-with-rope-attachment_cable/core_standing-crunch-with-rope-attachment_cable_man.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "man",
+          "bytes": 519871,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/core/core_standing-crunch-with-rope-attachment_cable/core_standing-crunch-with-rope-attachment_cable_man_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "man",
+          "bytes": 14565,
+          "width": 132,
+          "height": 132
+        },
+        {
+          "file": "exercises/core/core_standing-crunch-with-rope-attachment_cable/core_standing-crunch-with-rope-attachment_cable_woman.gif",
+          "kind": "loop",
+          "theme": "light",
+          "format": "gif",
+          "figure": "woman",
+          "bytes": 501702,
+          "width": 360,
+          "height": 360,
+          "frames": 98,
+          "fps": 24,
+          "seconds": 4.08
+        },
+        {
+          "file": "exercises/core/core_standing-crunch-with-rope-attachment_cable/core_standing-crunch-with-rope-attachment_cable_woman_thumb.png",
+          "kind": "thumbnail",
+          "theme": "light",
+          "format": "png",
+          "figure": "woman",
+          "bytes": 14712,
+          "width": 132,
+          "height": 132
+        }
+      ],
+      "history": [
+        {
+          "version": "0.0.0",
+          "library": "0.3",
+          "date": "2027-01-02",
+          "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+        }
+      ],
+      "zip": {
+        "name": "core_cable_0-3.zip",
+        "release": "v0.3",
+        "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/core_cable_0-3.zip"
+      },
+      "path": "exercises/core/core_standing-crunch-with-rope-attachment_cable"
     }
   ]
 }

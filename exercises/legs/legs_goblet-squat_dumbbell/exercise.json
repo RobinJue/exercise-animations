@@ -1,0 +1,180 @@
+{
+  "id": "squat-goblet",
+  "fileName": "legs_goblet-squat_dumbbell",
+  "group": "legs",
+  "zipGroup": "legs_dumbbell",
+  "name": {
+    "en": "Goblet Squat",
+    "de": "Goblet-Kniebeuge"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-02",
+  "muscles": {
+    "primary": [
+      {
+        "id": "quads",
+        "en": "Quads",
+        "de": "Quadrizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "glutes",
+        "en": "Glutes",
+        "de": "Gesäß"
+      },
+      {
+        "id": "adductors",
+        "en": "Adductors",
+        "de": "Adduktoren"
+      },
+      {
+        "id": "hamstrings",
+        "en": "Hamstrings",
+        "de": "Beinbeuger"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbell-cup",
+      "en": "Dumbbell",
+      "de": "Kurzhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Squat",
+    "de": "Kniebeuge"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 79658,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 851746,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 8263,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 107621,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 77184,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 801326,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 8241,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 104622,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "legs_goblet-squat_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 851746,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "file": "legs_goblet-squat_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 8263,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "legs_goblet-squat_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 801326,
+      "width": 360,
+      "height": 360,
+      "frames": 101,
+      "fps": 24,
+      "seconds": 4.21
+    },
+    {
+      "file": "legs_goblet-squat_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 8241,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-02",
+      "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+    }
+  ],
+  "zip": {
+    "name": "legs_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/legs_dumbbell_0-3.zip"
+  }
+}

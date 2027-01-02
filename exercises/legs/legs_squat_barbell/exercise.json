@@ -7,8 +7,8 @@
     "en": "Barbell Squat",
     "de": "Kniebeuge (Langhantel)"
   },
-  "version": "0.0.1",
-  "date": "2026-12-27",
+  "version": "0.0.2",
+  "date": "2027-01-02",
   "muscles": {
     "primary": [
       {
@@ -50,7 +50,7 @@
     {
       "kind": "video",
       "figure": "man",
-      "bytes": 86447,
+      "bytes": 76700,
       "width": 360,
       "height": 360,
       "frames": 89,
@@ -60,7 +60,7 @@
     {
       "kind": "loop",
       "figure": "man",
-      "bytes": 1011971,
+      "bytes": 794721,
       "width": 360,
       "height": 360,
       "frames": 89,
@@ -70,21 +70,21 @@
     {
       "kind": "thumbnail",
       "figure": "man",
-      "bytes": 10751,
+      "bytes": 9170,
       "width": 132,
       "height": 132
     },
     {
       "kind": "strip",
       "figure": "man",
-      "bytes": 122047,
+      "bytes": 111857,
       "width": 1080,
       "height": 360
     },
     {
       "kind": "video",
       "figure": "woman",
-      "bytes": 75761,
+      "bytes": 75230,
       "width": 360,
       "height": 360,
       "frames": 89,
@@ -94,7 +94,7 @@
     {
       "kind": "loop",
       "figure": "woman",
-      "bytes": 855447,
+      "bytes": 806074,
       "width": 360,
       "height": 360,
       "frames": 89,
@@ -104,14 +104,14 @@
     {
       "kind": "thumbnail",
       "figure": "woman",
-      "bytes": 9948,
+      "bytes": 9382,
       "width": 132,
       "height": 132
     },
     {
       "kind": "strip",
       "figure": "woman",
-      "bytes": 108052,
+      "bytes": 113361,
       "width": 1080,
       "height": 360
     }
@@ -123,7 +123,7 @@
       "theme": "light",
       "format": "gif",
       "figure": "man",
-      "bytes": 1011976,
+      "bytes": 794721,
       "width": 360,
       "height": 360,
       "frames": 89,
@@ -136,7 +136,7 @@
       "theme": "light",
       "format": "png",
       "figure": "man",
-      "bytes": 10766,
+      "bytes": 9170,
       "width": 132,
       "height": 132
     },
@@ -146,7 +146,7 @@
       "theme": "light",
       "format": "gif",
       "figure": "woman",
-      "bytes": 855452,
+      "bytes": 806074,
       "width": 360,
       "height": 360,
       "frames": 89,
@@ -159,12 +159,18 @@
       "theme": "light",
       "format": "png",
       "figure": "woman",
-      "bytes": 9963,
+      "bytes": 9382,
       "width": 132,
       "height": 132
     }
   ],
   "history": [
+    {
+      "version": "0.0.2",
+      "library": "0.3",
+      "date": "2027-01-02",
+      "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+    },
     {
       "version": "0.0.1",
       "library": "0.3",

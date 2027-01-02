@@ -6,7 +6,7 @@
 <!-- BEGIN version -->
 <p align="center">
 <a href="CHANGELOG.md"><img alt="version: 0.3" src="https://img.shields.io/badge/version-0.3-E5484D"></a>
-<img alt="exercises: 183 of 1,324" src="https://img.shields.io/badge/exercises-183%20of%201%2C324-555555">
+<img alt="exercises: 197 of 1,325" src="https://img.shields.io/badge/exercises-197%20of%201%2C325-555555">
 <a href="#licence"><img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-555555"></a>
 <img alt="status: preview" src="https://img.shields.io/badge/status-preview-999999">
 </p>
@@ -47,12 +47,12 @@
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-<img src="assets/roadmap-light.svg" alt="183 of 1,324 exercises (14 %)" width="100%">
+<img src="assets/roadmap-light.svg" alt="197 of 1,325 exercises (15 %)" width="100%">
 </picture>
 
 <p align="center"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
-<img src="assets/numbers-light.svg" alt="1,324 exercises × 2 figures × 64 files = 169,472 files, about 28 GB" width="100%">
+<img src="assets/numbers-light.svg" alt="1,325 exercises × 2 figures × 64 files = 169,600 files, about 28 GB" width="100%">
 </picture></p>
 
 <details>
@@ -109,7 +109,7 @@ The figure and the background stay the same in every colour.
 <tr><th align="left">Format</th><th>Pixels</th><th>File size</th></tr>
 <tr><td><b>MP4</b><br><sub>video</sub></td><td align="center">360×360</td><td align="center">11–316&nbsp;kB</td></tr>
 <tr><td><b>GIF</b><br><sub>animated</sub></td><td align="center">360×360</td><td align="center">15–3275&nbsp;kB</td></tr>
-<tr><td><b>Thumbnail</b><br><sub>for lists</sub></td><td align="center">132×132</td><td align="center">6–18&nbsp;kB</td></tr>
+<tr><td><b>Thumbnail</b><br><sub>for lists</sub></td><td align="center">132×132</td><td align="center">6–19&nbsp;kB</td></tr>
 <tr><td><b>Strip</b><br><sub>3 poses</sub></td><td align="center">1080×360</td><td align="center">34–208&nbsp;kB</td></tr>
 </table>
 <p><sub>MP4 and GIF: 24 fps · 2.83–11.42 s loop.<br>MP4 and Strip: in the zips.<br>GIF and Thumbnail: in the repository and the zips.</sub></p>
@@ -124,6 +124,7 @@ The figure and the background stay the same in every colour.
 - back · barbell: [back_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_barbell_0-3.zip)
 - back · body-weight: [back_body-weight_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_body-weight_0-3.zip)
 - back · cable: [back_cable_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_cable_0-3.zip)
+- back · dumbbell: [back_dumbbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_dumbbell_0-3.zip)
 - back · kettlebell: [back_kettlebell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_kettlebell_0-3.zip)
 - biceps · band: [biceps_band_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_band_0-3.zip)
 - biceps · barbell: [biceps_barbell_0-3.zip](https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_barbell_0-3.zip)

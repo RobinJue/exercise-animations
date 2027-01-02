@@ -1,0 +1,175 @@
+{
+  "id": "concentration-curl",
+  "fileName": "biceps_concentration-curl_dumbbell",
+  "group": "biceps",
+  "zipGroup": "biceps_dumbbell",
+  "name": {
+    "en": "Concentration Curl",
+    "de": "Konzentrationscurl"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-02",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    },
+    {
+      "id": "bench",
+      "en": "Flat bench",
+      "de": "Flachbank"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 45538,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 359052,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13601,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 96568,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 41415,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 273538,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13480,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 87021,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_concentration-curl_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 359052,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "biceps_concentration-curl_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13601,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_concentration-curl_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 273538,
+      "width": 360,
+      "height": 360,
+      "frames": 94,
+      "fps": 24,
+      "seconds": 3.92
+    },
+    {
+      "file": "biceps_concentration-curl_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13480,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-02",
+      "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+    }
+  ],
+  "zip": {
+    "name": "biceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+  }
+}

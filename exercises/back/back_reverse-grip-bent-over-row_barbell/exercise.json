@@ -1,0 +1,180 @@
+{
+  "id": "barbell-reverse-grip-bent-over-row",
+  "fileName": "back_reverse-grip-bent-over-row_barbell",
+  "group": "back",
+  "zipGroup": "back_barbell",
+  "name": {
+    "en": "Barbell Reverse Grip Bent-Over Row",
+    "de": "Langhantelrudern vorgebeugt im Untergriff"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-02",
+  "muscles": {
+    "primary": [
+      {
+        "id": "upper back",
+        "en": "Upper back",
+        "de": "Oberer Rücken"
+      },
+      {
+        "id": "lats",
+        "en": "Lats",
+        "de": "Latissimus"
+      }
+    ],
+    "secondary": [
+      {
+        "id": "shoulders",
+        "en": "Shoulders",
+        "de": "Schultern"
+      },
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "id": "barbell",
+      "en": "Barbell",
+      "de": "Langhantel"
+    }
+  ],
+  "movementPattern": {
+    "en": "Horizontal pull",
+    "de": "Horizontales Ziehen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 90048,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 860825,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 13955,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 135632,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 78634,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 787364,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 13713,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 127717,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "back_reverse-grip-bent-over-row_barbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 860825,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "back_reverse-grip-bent-over-row_barbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 13955,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "back_reverse-grip-bent-over-row_barbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 787364,
+      "width": 360,
+      "height": 360,
+      "frames": 103,
+      "fps": 24,
+      "seconds": 4.29
+    },
+    {
+      "file": "back_reverse-grip-bent-over-row_barbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 13713,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-02",
+      "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+    }
+  ],
+  "zip": {
+    "name": "back_barbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/back_barbell_0-3.zip"
+  }
+}

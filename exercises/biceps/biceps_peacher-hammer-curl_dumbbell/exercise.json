@@ -1,0 +1,169 @@
+{
+  "id": "dumbbell-preacher-hammer-curl",
+  "fileName": "biceps_peacher-hammer-curl_dumbbell",
+  "group": "biceps",
+  "zipGroup": "biceps_dumbbell",
+  "name": {
+    "en": "Dumbbell Preacher Hammer Curl",
+    "de": "Preacher-Hammercurl (Kurzhanteln)"
+  },
+  "version": "0.0.0",
+  "date": "2027-01-02",
+  "muscles": {
+    "primary": [
+      {
+        "id": "biceps",
+        "en": "Biceps",
+        "de": "Bizeps"
+      },
+      {
+        "id": "forearms",
+        "en": "Forearms",
+        "de": "Unterarme"
+      }
+    ],
+    "secondary": []
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "en": "Dumbbells",
+      "de": "Kurzhanteln"
+    }
+  ],
+  "movementPattern": {
+    "en": "Arm curl",
+    "de": "Armbeugen"
+  },
+  "formats": [
+    {
+      "kind": "video",
+      "figure": "man",
+      "bytes": 111288,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "loop",
+      "figure": "man",
+      "bytes": 855460,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "man",
+      "bytes": 15992,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "man",
+      "bytes": 147170,
+      "width": 1080,
+      "height": 360
+    },
+    {
+      "kind": "video",
+      "figure": "woman",
+      "bytes": 98165,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "loop",
+      "figure": "woman",
+      "bytes": 645426,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "kind": "thumbnail",
+      "figure": "woman",
+      "bytes": 14916,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "kind": "strip",
+      "figure": "woman",
+      "bytes": 125969,
+      "width": 1080,
+      "height": 360
+    }
+  ],
+  "files": [
+    {
+      "file": "biceps_peacher-hammer-curl_dumbbell_man.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "man",
+      "bytes": 855460,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "file": "biceps_peacher-hammer-curl_dumbbell_man_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "man",
+      "bytes": 15992,
+      "width": 132,
+      "height": 132
+    },
+    {
+      "file": "biceps_peacher-hammer-curl_dumbbell_woman.gif",
+      "kind": "loop",
+      "theme": "light",
+      "format": "gif",
+      "figure": "woman",
+      "bytes": 645426,
+      "width": 360,
+      "height": 360,
+      "frames": 118,
+      "fps": 24,
+      "seconds": 4.92
+    },
+    {
+      "file": "biceps_peacher-hammer-curl_dumbbell_woman_thumb.png",
+      "kind": "thumbnail",
+      "theme": "light",
+      "format": "png",
+      "figure": "woman",
+      "bytes": 14916,
+      "width": 132,
+      "height": 132
+    }
+  ],
+  "history": [
+    {
+      "version": "0.0.0",
+      "library": "0.3",
+      "date": "2027-01-02",
+      "note": "Dumbbell rows, goblet squat, concentration curl, close-grip and squeeze press, incline fly, kickback on a ball, crunches and preacher hammer curls. Barbell squat redrawn."
+    }
+  ],
+  "zip": {
+    "name": "biceps_dumbbell_0-3.zip",
+    "release": "v0.3",
+    "url": "https://github.com/RobinJue/free-exercise-animations/releases/download/v0.3/biceps_dumbbell_0-3.zip"
+  }
+}
