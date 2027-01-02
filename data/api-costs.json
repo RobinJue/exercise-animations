@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "total": 3625.91,
-  "estimate": 3641.22,
+  "date": "2027-01-02",
+  "total": 3959.51,
+  "estimate": 4619.28,
   "models": [
     {
       "model": "Sonnet 5.6",
-      "usd": 2663.79
+      "usd": 2969.8
     },
     {
       "model": "Fable 5.2",
@@ -16,12 +16,12 @@
       "usd": 404.34
     },
     {
-      "model": "Haiku 5.5",
-      "usd": 15.18
+      "model": "Opus 5.6",
+      "usd": 40.53
     },
     {
-      "model": "Opus 5.6",
-      "usd": 12.95
+      "model": "Haiku 5.5",
+      "usd": 15.2
     }
   ]
 }
